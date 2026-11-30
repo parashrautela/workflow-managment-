@@ -4,6 +4,7 @@ import FounderApp from './apps/FounderApp';
 import ClientApp from './apps/ClientApp';
 import EmployeeApp from './apps/EmployeeApp';
 import { Toaster } from './components/ui/toaster';
+import { Analytics } from '@vercel/analytics/react';
 import './styles/index.css';
 import './styles/iksha.css';
 import './styles/controls.css';
@@ -22,6 +23,8 @@ if (rootElement) {
         <FounderApp />
       )}
       <Toaster />
+      {/* Client links are /c/<token>; never send the token to analytics. */}
+      <Analytics beforeSend={(event) => ({ ...event, url: event.url.replace(/\/c\/[^/?#]+/, '/c/[token]') })} />
     </React.StrictMode>,
   );
 }
