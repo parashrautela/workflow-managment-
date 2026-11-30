@@ -14,6 +14,7 @@ test('titles list the most specific part first and skip empty parts', () => {
 
 test('every founder section has its own title', () => {
   const titles = {
+    today: 'Today | Studio Iksha',
     projects: 'Projects | Studio Iksha',
     actions: 'Actions needed | Studio Iksha',
     groups: 'Telegram groups | Studio Iksha',
@@ -22,7 +23,7 @@ test('every founder section has its own title', () => {
     chats: 'Project chats | Studio Iksha',
     assistant: 'Assistant | Studio Iksha',
     employees: 'Employees | Studio Iksha',
-    activity: 'Activity | Studio Iksha',
+    drive: 'Google Drive | Studio Iksha',
     trash: 'Trash | Studio Iksha',
   };
   for (const [section, title] of Object.entries(titles)) {

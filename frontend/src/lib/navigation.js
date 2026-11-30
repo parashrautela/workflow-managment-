@@ -10,6 +10,7 @@ const fields = {
   conversationId: 'conversation',
 };
 const sections = new Set([
+  'today',
   'actions',
   'projects',
   'groups',
@@ -18,7 +19,7 @@ const sections = new Set([
   'chats',
   'assistant',
   'employees',
-  'activity',
+  'drive',
   'trash',
 ]);
 const tabs = new Set([
@@ -35,15 +36,16 @@ const tabs = new Set([
 // One list of founder sections, read by the sidebar, the breadcrumb, the page title and the phone tabs.
 // `phone` is the short label used in the phone tab bar. Names are decided: one name per page everywhere.
 export const founderSections = [
-  { id: 'actions', label: 'Actions needed', phone: 'Actions', group: 'main' },
+  { id: 'today', label: 'Today', phone: 'Today', group: 'main', mobileOnly: true },
+  { id: 'actions', label: 'Actions needed', group: 'main' },
   { id: 'decisions', label: 'Client queries', phone: 'Queries', group: 'main' },
   { id: 'meetings', label: 'Meetings', group: 'main' },
-  { id: 'chats', label: 'Project chats', group: 'main' },
+  { id: 'chats', label: 'Project chats', phone: 'Chats', group: 'main' },
   { id: 'assistant', label: 'Assistant', group: 'main' },
   { id: 'projects', label: 'Projects', phone: 'Projects', group: 'workspace' },
   { id: 'groups', label: 'Telegram groups', group: 'workspace' },
   { id: 'employees', label: 'Employees', group: 'workspace' },
-  { id: 'activity', label: 'Activity', group: 'workspace' },
+  { id: 'drive', label: 'Google Drive', group: 'workspace' },
   { id: 'trash', label: 'Trash', group: 'workspace' },
 ];
 export const founderSectionLabel = (id) =>

@@ -5,6 +5,8 @@ import { createMeetingRoutes, initializeMeetings } from './meetings.js';
 import { loginEmail, reserveGoogleAccess, migrateGoogleOnlyAccess } from './google-access.js';
 import { createGoogleAuthRoutes } from './google-auth.js';
 import { createMcpRoutes, founderTools } from './mcp.js';
+import { createDriveClient, createDriveRoutes } from './google-drive.js';
+import { createDriveSync, currentStageId, initializeDrive } from './drive-sync.js';
 import { answerWithAi } from './founder-ai.js';
 import {createStageLinksRoutes} from './stage-links-routes.js';
 import { createStageOrderRoutes } from './stage-order-routes.js';
@@ -58,6 +60,7 @@ let state = stateStore.state;
 if (initializePilot(state)) await stateStore.save(state);
 if (initializeMeetings(state)) await stateStore.save(state);
 if (migrateGoogleOnlyAccess(state, process.env.INITIAL_FOUNDER_EMAIL || '')) await stateStore.save(state);
+if (initializeDrive(state)) await stateStore.save(state);
 console.log(`Project data store connected: ${stateStore.kind}.`);
 let saveQueue = Promise.resolve();
 const publishingRequests = new Set();
@@ -162,13 +165,32 @@ function founder(req) {
   const sid = cookieValue(req, 'iksha_founder');
   return state.founderSessions.find((item) => safeEqual(item.idHash, hash(sid)) && item.expiresAt > Date.now() && state.googleAccounts.some(account => account.id === item.googleAccountId && account.subject && account.kind === 'founder' && account.status === 'Approved'));
 }
+// Birthday screen: only for the Google emails in BIRTHDAY_EMAILS (comma-separated), once each, until BIRTHDAY_UNTIL.
+const birthdayEmails = (process.env.BIRTHDAY_EMAILS || '').split(',').map((email) => email.trim().toLowerCase()).filter(Boolean);
+const BIRTHDAY_NAME = 'Gousic';
+const BIRTHDAY_UNTIL = Date.parse('2026-12-08T00:00:00+05:30');
+function birthdayEmail(req) {
+  const session = founder(req);
+  const employee = !session && employeeSession(req);
+  const account = state.googleAccounts.find((row) => (session ? row.id === session.googleAccountId : employee && row.kind === 'employee' && row.status === 'Approved' && row.employeeId === employee.id));
+  const email = account?.email?.toLowerCase();
+  return email && birthdayEmails.includes(email) && Date.now() < BIRTHDAY_UNTIL ? email : '';
+}
+// The birthday track lives in the app's own database (uploaded once by a listed account with PUT
+// /api/birthday/audio), never in this public repo. Each upload gets a new id; state remembers the latest.
+async function sendBirthdayAudio(res) {
+  const audio = state.birthdayAudioId && await stateStore.getAttachment(state.birthdayAudioId).catch(() => null);
+  if (!audio) return sendFile(res, 'frontend/assets/birthday/birthday-music.mp3'); // local dev copy (git-ignored); 404 in production
+  res.writeHead(200, { 'content-type': 'audio/mpeg', 'cache-control': 'private, no-store' });
+  res.end(Buffer.from(audio));
+}
 function clientSession(req) {
   const sid = cookieValue(req, 'iksha_client');
   return state.clientSessions.find((item) => safeEqual(item.idHash, hash(sid)) && item.expiresAt > Date.now());
 }
 function sendFile(res, filename) {
   const ext = path.extname(filename);
-  const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.webmanifest': 'application/manifest+json' };
+  const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.mp3': 'audio/mpeg', '.webmanifest': 'application/manifest+json' };
   readFile(path.join(root, filename)).then((content) => { res.writeHead(200, { 'content-type': types[ext] || 'application/octet-stream', 'cache-control': 'no-cache' }); res.end(content); }).catch(() => { res.writeHead(404); res.end('Not found'); });
 }
 async function answerProjectQuestion(project, question) {
@@ -326,7 +348,7 @@ const notifyQuery = createQueryNotifier({ save, checkpoint, callBotBridge, sendU
   const result = await response.json();
   return response.ok && result.ok ? result : { ok: false, deliveryStatus: result.ok === false && response.status < 500 ? 'Failed' : 'Unknown' };
 } });
-const collaborationRoutes = createCollaborationRoutes({notifyQuery,getState:()=>state, founder, employeeSession, body, json, save, audit, callBotBridge, stateStore, checkpoint});
+const collaborationRoutes = createCollaborationRoutes({notifyQuery,getState:()=>state, founder, employeeSession, body, json, save, audit, callBotBridge, stateStore, checkpoint, kickDrive:()=>driveSync.kick()});
 const meetingRoutes = createMeetingRoutes({getState:()=>state, founder, employeeSession, body, json, save, audit, callBotBridge, checkpoint});
 const pilotRoutes = createPilotRoutes({ notifyQuery, getState: () => state, founder, employeeSession, body, json, save, audit, projectView, callBotBridge });
 const stageLinksRoutes=createStageLinksRoutes({getState:()=>state,founder,body,json,save,audit,callBotBridge});
@@ -334,6 +356,17 @@ const stageOrderRoutes = createStageOrderRoutes({ getState: () => state, founder
 const operationsRoutes = createOperationsRoutes({getState:()=>state,founder,employeeSession,body,json,save,audit,callBotBridge,integrationSecret,checkpoint});
 const googleAuthRoutes = createGoogleAuthRoutes({getState:()=>state,founder,body,json,save,audit,cookie,production});
 const mcpRoutes = createMcpRoutes({getState:()=>state,handleRequest,json,body});
+// A group file's bytes come from Telegram through the bot; a task file's from the app's own store.
+async function loadDriveBytes(source) {
+  if (source.attachmentId) return stateStore.getAttachment(source.attachmentId);
+  if (!botBridgeUrl || !integrationSecret) return (await loadTelegramAttachment(source, process.env.GROUP_BOT_TOKEN)).bytes;
+  const stored = await callBotBridge('/api/integrations/web/resources/content', { groupChatId: source.groupChatId, submissionId: source.submissionId }).catch((error) => { throw new ApiError(error.message, error.botStatus || 502); });
+  if (typeof stored.bytes !== 'string' || stored.bytes.length > 27000000) throw new ApiError('File is too large to fetch from Telegram.', 413);
+  return Buffer.from(stored.bytes, 'base64');
+}
+const driveClient = createDriveClient();
+const driveSync = createDriveSync({ getState: () => state, inLine, save, client: driveClient, loadBytes: loadDriveBytes });
+const driveRoutes = createDriveRoutes({getState:()=>state,body,json,save,audit,client:driveClient,onReady:()=>driveSync.kick()});
 async function handleRequest(req, res) {
   let before = structuredClone(state);
   externalRollbackState = null;
@@ -344,6 +377,32 @@ async function handleRequest(req, res) {
     if (!['GET','HEAD'].includes(req.method) && url.pathname.startsWith('/api/') && !url.pathname.startsWith('/api/integrations/') && req.headers.origin && req.headers.origin !== (process.env.PUBLIC_URL?.replace(/\/$/, '') || `http://${req.headers.host}`)) return json(res,403,{error:'Origin is not allowed.'});
     if (await googleAuthRoutes(req,res,url)) return;
     if (await mcpRoutes(req,res,url)) return;
+    if (req.method === 'GET' && url.pathname === '/api/birthday') {
+      const email = birthdayEmail(req);
+      const show = email && (url.searchParams.has('replay') || !state.birthdaySeen.includes(email));
+      return json(res, 200, show ? { name: BIRTHDAY_NAME } : {});
+    }
+    if (req.method === 'POST' && url.pathname === '/api/birthday/seen') {
+      const email = birthdayEmail(req);
+      if (email && !state.birthdaySeen.includes(email)) { state.birthdaySeen.push(email); await save(); }
+      return json(res, 200, { ok: true });
+    }
+    if (req.method === 'GET' && url.pathname === '/api/birthday/audio') { // under /api so Vercel forwards it to this server
+      if (!birthdayEmail(req)) { res.writeHead(404); return res.end('Not found'); }
+      return sendBirthdayAudio(res);
+    }
+    if (req.method === 'PUT' && url.pathname === '/api/birthday/audio') {
+      if (!birthdayEmail(req)) return json(res, 404, { error: 'Not found.' });
+      const chunks = []; let size = 0;
+      for await (const chunk of req) { size += chunk.length; if (size > 8_000_000) return json(res, 413, { error: 'Request too large.' }); chunks.push(chunk); }
+      const bytes = Buffer.concat(chunks);
+      const isMp3 = bytes.subarray(0, 3).toString('latin1') === 'ID3' || (bytes[0] === 0xff && (bytes[1] & 0xe0) === 0xe0);
+      if (!isMp3) return json(res, 400, { error: 'Upload an MP3 file.' });
+      const id = `birthday-audio-${Date.now()}`;
+      await stateStore.putAttachment(id, bytes);
+      state.birthdayAudioId = id; await save();
+      return json(res, 200, { ok: true, bytes: bytes.length });
+    }
     if (req.method === 'POST' && url.pathname === '/api/integrations/telegram/connect') {
       const supplied=(req.headers.authorization || '').replace(/^Bearer /i,'');
       if(!integrationSecret || !safeEqual(supplied,integrationSecret))return json(res,401,{error:'Integration authentication required.'});
@@ -365,12 +424,13 @@ async function handleRequest(req, res) {
       if(!project)return json(res,409,{error:'Link this Telegram project first.'});
       const member=state.telegramGroups.find((group)=>group.groupChatId===groupId)?.members.find((item)=>item.telegramUserId===String(input.TelegramUserID) && item.membershipStatus==='Active' && item.assignedRole);
       if(!member)return json(res,403,{error:'Resource sender is not an assigned member.'});
-      if(!/^\d+$/.test(String(input.SourceMessageID || '')) || ![groupId,...state.telegramMigrations.filter(row=>row.to===groupId).map(row=>row.from)].some(id=>input.SubmissionID===`RES-${id}-${input.SourceMessageID}`) || !shortText(input.FileName,200) || !['Photo','Document'].includes(input.ResourceType) || !shortText(input.TelegramFileID,300))return json(res,400,{error:'Invalid project resource.'});
+      if(!/^\d+$/.test(String(input.SourceMessageID || '')) || ![groupId,...state.telegramMigrations.filter(row=>row.to===groupId).map(row=>row.from)].some(id=>input.SubmissionID===`RES-${id}-${input.SourceMessageID}`) || !shortText(input.FileName,200) || !['Photo','Document','Video'].includes(input.ResourceType) || !shortText(input.TelegramFileID,300))return json(res,400,{error:'Invalid project resource.'});
       let file=state.projectFiles.find((item)=>item.id===input.SubmissionID);
       if(file && file.projectId!==project.id)return json(res,409,{error:'File identity belongs to another project.'});
-      if(!file){file={id:input.SubmissionID,projectId:project.id};state.projectFiles.push(file);}
-      Object.assign(file,{name:input.FileName,type:input.ResourceType,fileId:input.TelegramFileID,mimeType:shortText(input.MimeType,200) || '',submittedBy:shortText(input.SubmittedByName,160) || 'Team member',submittedAt:shortText(input.SubmittedAt,40) || new Date().toISOString(),status:input.DriveStatus==='Stored'?'Stored':'Pending',error:shortText(input.DriveError,300) || '',driveFileId:shortText(input.DriveFileID,200) || ''});
-      await save();return json(res,200,{ok:true});
+      // The web app owns the Drive copy; the stage is the one current when the file arrives.
+      if(!file){file={id:input.SubmissionID,projectId:project.id,status:'Pending',error:'',stageId:currentStageId(state,project)};state.projectFiles.push(file);}
+      Object.assign(file,{name:input.FileName,type:input.ResourceType,fileId:input.TelegramFileID,mimeType:shortText(input.MimeType,200) || '',submittedBy:shortText(input.SubmittedByName,160) || 'Team member',submittedAt:shortText(input.SubmittedAt,40) || new Date().toISOString(),caption:shortText(input.Caption,1000) || ''});
+      await save();driveSync.kick();return json(res,200,{ok:true});
     }
     if (req.method === 'POST' && url.pathname === '/api/integrations/telegram/requests') {
       const supplied = (req.headers.authorization || '').replace(/^Bearer /i, '');
@@ -474,6 +534,7 @@ async function handleRequest(req, res) {
     }
     if (url.pathname.startsWith('/api/employee/')) return json(res, 404, { error: 'Not found.' });
     if (url.pathname.startsWith('/api/founder/') && !founder(req)) return json(res, 401, { error: 'Founder session required.' });
+    if (await driveRoutes(req,res,url)) return;
     const projectWorkflows=url.pathname.match(/^\/api\/founder\/projects\/([^/]+)\/workflows$/);
     if(req.method==='GET' && projectWorkflows){
       const project=state.projects.find((item)=>item.id===projectWorkflows[1]);if(!project)return json(res,404,{error:'Project not found.'});
@@ -952,7 +1013,7 @@ async function handleRequest(req, res) {
     if (req.method === 'GET' && url.pathname === '/sw.js') return sendFile(res, 'frontend/sw.js');
     if (req.method === 'GET' && url.pathname === '/manifest.webmanifest') return sendFile(res, 'frontend/manifest.webmanifest');
     if (req.method === 'GET' && ['/icons/icon-192.png', '/icons/icon-512.png', '/icons/apple-touch-icon.png'].includes(url.pathname)) return sendFile(res, `frontend${url.pathname}`);
-    if (req.method === 'GET' && url.pathname === '/assets/studio-iksha-access.png') return sendFile(res, 'frontend/assets/studio-iksha-access.png');
+    if (req.method === 'GET' && ['/assets/sign-in-sky.jpg', '/assets/sign-in-app.png', '/assets/sign-in-logo.svg', '/assets/google-g.png'].includes(url.pathname)) return sendFile(res, `frontend${url.pathname}`);
     if (req.method === 'GET' && url.pathname.startsWith('/c/')) return sendFile(res, 'frontend/client.html');
     res.writeHead(404); res.end('Not found');
   } catch (error) {
@@ -964,7 +1025,11 @@ async function handleRequest(req, res) {
 }
 // Single writer prevents overlapping mutations and makes persistence rollback deterministic.
 let requestQueue = Promise.resolve();
+// Runs work on the same single line as requests, for the Drive worker's short reads and writes.
+function inLine(fn) { const run = requestQueue.catch(() => {}).then(() => { externalRollbackState = null; return fn(); }); requestQueue = run; return run; }
 const server = http.createServer((req,res) => { requestQueue = requestQueue.catch(() => {}).then(() => handleRequest(req,res)); });
 server.listen(port, () => console.log(`Studio Iksha V1 listening on http://localhost:${port}`));
+// Drive uploads run off the request line; new files also start one straight away.
+if (process.env.NODE_ENV !== 'test') { setInterval(() => driveSync.run(), 60000).unref(); driveSync.kick(); }
 
 if (process.env.NODE_ENV !== 'test') { const timer=setInterval(()=>{requestQueue=requestQueue.catch(()=>{}).then(async()=>{externalRollbackState=null;try{await meetingRoutes.tick();}catch{console.warn('Meeting notification check failed.');}try{await operationsRoutes.tick();}catch{console.warn('Morning digest check failed.');}});},60000);timer.unref(); }

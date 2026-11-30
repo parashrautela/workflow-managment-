@@ -1,10 +1,12 @@
 import { toast } from '@/components/ui/toaster';
+import { BirthdayOverlay } from '@/features/birthday/BirthdayOverlay';
 import { CalendarDays } from 'lucide-react';
 import { MeetingsView } from '@/features/meetings/Meetings';
 import { ProjectConversations } from '@/features/collaboration/ProjectConversations';
 import { needsQueryAttention } from '@/features/queries/lib/queryStatus';
 import { WorkQueue } from '@/features/operations/WorkQueue';
-import React, { useEffect, useState } from 'react';
+import { GoogleDrive } from '@/features/drive/GoogleDrive';
+import React, { useEffect, useRef, useState } from 'react';
 import {
   useNavigation,
   navigate,
@@ -21,16 +23,18 @@ import {
   Building2,
   Check,
   CheckCircle2,
-  Clock3,
   FolderKanban,
-  History,
+  HardDrive,
+  Inbox,
   LogOut,
   Menu,
   MessageSquare,
+  MessagesSquare,
   Plus,
   Search,
   Send,
   Sparkles,
+  Sun,
   Trash2,
   Users,
   UserPlus,
@@ -39,7 +43,6 @@ import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
 import { Avatar, AvatarFallback } from '@/components/ui/avatar';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
-import { RefreshButton } from '@/components/ui/refresh-button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import {
   Dialog,
@@ -62,14 +65,13 @@ import {
 } from '@/components/ui/sheet';
 import { Skeleton } from '@/components/ui/skeleton';
 import { Textarea } from '@/components/ui/textarea';
-import { GooeyNewButton } from '@/components/GooeyNewButton';
 import { EmployeeDialog, EmployeeManager } from '@/features/people/EmployeeManager';
 import { FounderAssistant } from '@/features/assistant/FounderAssistant';
+import { MobileToday } from '@/features/today/MobileToday';
 import { DecisionInbox } from '@/features/queries/DecisionInbox';
 import { TelegramGroups } from '@/features/telegram/TelegramGroups';
 import { ProjectDetailView } from '@/features/projects/ProjectDetailView';
 import { ProjectDirectoryView } from '@/features/projects/ProjectDirectoryView';
-import { Time } from '@/components/ui/time';
 import { Empty } from '@/components/ui/empty';
 
 const api = async (url, options = {}) => {
@@ -109,80 +111,6 @@ const phaseOptions = [
 ];
 const statusOptions = ['Setup', 'On track', 'At risk', 'On hold', 'Completed'];
 
-// Activity rows read as "who did what", from whatever the activity API returns.
-const activityWho = {
-  client_link_claimed: 'Client',
-  client_link_created: 'Founder',
-  decision_request_received: 'Client',
-  telegram_project_discovered: 'Telegram',
-};
-const activityWhat = {
-  client_assigned: 'assigned a client',
-  client_link_claimed: 'opened the client link',
-  client_link_created: 'created a client link',
-  decision_request_comment: 'commented on a client query',
-  decision_request_received: 'sent a query',
-  decision_request_resolved: 'resolved a client query',
-  employee_assigned: 'assigned a team member',
-  employee_created: 'added an employee',
-  employee_updated: 'updated an employee',
-  founder_invited: 'invited a founder',
-  google_access_requested: 'requested access',
-  member_added: 'added a team member',
-  project_closed: 'closed the project',
-  project_created: 'created the project',
-  project_member_removed: 'removed a team member',
-  project_moved_to_trash: 'moved the project to trash',
-  project_restored: 'restored the project',
-  project_reopened: 'reopened the project',
-  project_spaces_updated: 'updated the project spaces',
-  query_accepted: 'accepted a client query',
-  reply_suggested: 'drafted a reply',
-  schedule_changed: 'changed the schedule',
-  stage_added: 'added a stage',
-  stage_connections_updated: 'updated stage links',
-  stage_order_changed: 'reordered stages',
-  stage_renamed: 'renamed a stage',
-  stage_task_added: 'added a task to a stage',
-  task_created: 'created a task',
-  task_deleted: 'deleted a task',
-  task_message: 'posted in a task thread',
-  task_message_published: 'sent a task update',
-  task_plan_edited: 'edited a task plan',
-  task_updated: 'updated a task',
-  team_message: 'posted in the project chat',
-  telegram_project_discovered: 'found a new Telegram group',
-  workflow_started: 'started the workflow',
-};
-function describeActivity(item, { projects, employees }) {
-  const details = item.details || {};
-  const action = item.action || '';
-  const person = (id) => employees.find((employee) => employee.id === id)?.name;
-  const who =
-    details.sender ||
-    person(details.actorId) ||
-    activityWho[action] ||
-    (action.startsWith('google_access_') ? 'A teammate' : 'Founder');
-  let what =
-    activityWhat[action] ||
-    (action.startsWith('query_') ? `${action.slice(6).replace(/_/g, ' ')} a client query` : '') ||
-    action.replace(/_/g, ' ');
-  if (action === 'project_closed') {
-    what = details.outcome === 'Completed' ? 'marked the project complete' : 'abandoned the project';
-  }
-  if (action === 'project_update') {
-    const changes = details.changes;
-    const fields = Array.isArray(changes) ? changes : Object.keys(changes || {});
-    what = fields.length ? `changed ${fields.join(', ')}` : 'edited project details';
-  }
-  if (action === 'stage_renamed' && details.name) what = `renamed a stage to ${details.name}`;
-  if (action === 'project_created' && details.name) what = `created ${details.name}`;
-  const target = person(details.employeeId || details.memberId);
-  if (target && /member|employee/.test(action)) what += `: ${target}`;
-  const project = projects.find((p) => p.id === item.projectId)?.name;
-  return { who, what, project };
-}
-
 function Brand({ compact = false }) {
   return <IkshaBrand compact={compact} />;
 }
@@ -217,7 +145,6 @@ export default function FounderApp() {
   const currentTab = navigationState.section;
   const selectedProjectId = navigationState.projectId;
   const viewMode = selectedProjectId ? 'detail' : 'directory';
-  const [activities, setActivities] = useState([]);
   const [workPerson, setWorkPerson] = useState('founder');
   const [searchQuery, setSearchQuery] = useState('');
   const [sidebarOpen, setSidebarOpen] = useState(false);
@@ -283,15 +210,6 @@ export default function FounderApp() {
       setDecisionRequests(data.requests || []);
     } catch {
       // Preserve the last loaded queries during temporary connection failures.
-    }
-  };
-
-  const loadActivities = async () => {
-    try {
-      const data = await api('/api/founder/activity');
-      setActivities(data.activity || []);
-    } catch {
-      setActivities([]);
     }
   };
 
@@ -364,12 +282,26 @@ export default function FounderApp() {
     setSidebarOpen(false);
   };
 
+  const initializedMobileLandingRef = useRef(false);
+  useEffect(() => {
+    if (authState !== 'signed-in' || initializedMobileLandingRef.current) return;
+    initializedMobileLandingRef.current = true;
+    const isPhoneOrTablet = window.matchMedia?.('(max-width: 1023px)').matches;
+    const params = new URLSearchParams(window.location.search);
+    if (
+      isPhoneOrTablet &&
+      !params.get('section') &&
+      !params.get('project') &&
+      !params.get('task') &&
+      !params.get('query') &&
+      !params.get('conversation')
+    ) {
+      navigate({ section: 'today' }, { replace: true });
+    }
+  }, [authState]);
+
   useEffect(() => {
     if (authState !== 'signed-in') return;
-    if (currentTab === 'activity') {
-      loadActivities();
-      loadEmployees();
-    }
     if (currentTab === 'employees') loadEmployees();
     if (currentTab === 'trash') loadTrash();
     if (currentTab === 'decisions') loadDecisionRequests();
@@ -377,7 +309,12 @@ export default function FounderApp() {
   }, [currentTab, authState]);
 
   const handleSelectProjectFromDir = (projectId) => {
-    navigate({ section: 'projects', projectId });
+    const isMobile = window.matchMedia?.('(max-width: 1023px)').matches;
+    navigate({
+      section: 'projects',
+      projectId,
+      ...(isMobile ? { projectTab: 'tasks' } : {}),
+    });
     setSidebarOpen(false);
   };
 
@@ -501,15 +438,16 @@ export default function FounderApp() {
   }
 
   const sectionIcons = {
+    today: Sun,
     actions: CheckCircle2,
-    decisions: MessageSquare,
+    decisions: Inbox,
     meetings: CalendarDays,
-    chats: MessageSquare,
+    chats: MessagesSquare,
     assistant: Sparkles,
     projects: FolderKanban,
     groups: Send,
     employees: Users,
-    activity: Clock3,
+    drive: HardDrive,
     trash: Trash2,
   };
   const sectionBadges = { decisions: pendingDecisionsCount };
@@ -559,7 +497,9 @@ export default function FounderApp() {
       <div className="iksha-nav-scroll -mx-1 min-h-0 flex-1 space-y-3 overflow-y-auto px-1 py-1">
         <nav aria-label="Workspace" className="grid gap-3">
           <SidebarGroup>
-            {founderSections.filter((s) => s.group === 'main').map(renderSectionItem)}
+            {founderSections
+              .filter((s) => s.group === 'main' && !s.mobileOnly)
+              .map(renderSectionItem)}
           </SidebarGroup>
           <SidebarGroup>
             <SidebarGroupLabel>Workspace</SidebarGroupLabel>
@@ -613,8 +553,50 @@ export default function FounderApp() {
     </div>
   );
 
+  // Mobile overflow drawer: secondary shortcuts + desktop-oriented admin tools (no project tree clutter).
+  const mobileNavigation = (
+    <div className="iksha-navigation flex h-full min-h-0 flex-col">
+      <Brand compact />
+      <div className="iksha-nav-scroll -mx-1 min-h-0 flex-1 space-y-4 overflow-y-auto px-1 py-1">
+        <nav aria-label="Workspace overflow" className="grid gap-4">
+          <SidebarGroup>
+            <SidebarGroupLabel>More</SidebarGroupLabel>
+            {founderSections
+              .filter((s) => ['actions', 'meetings', 'assistant'].includes(s.id))
+              .map(renderSectionItem)}
+          </SidebarGroup>
+          <Separator />
+          <SidebarGroup>
+            <SidebarGroupLabel>Admin &amp; workspace</SidebarGroupLabel>
+            {founderSections
+              .filter((s) => ['employees', 'groups', 'drive', 'trash'].includes(s.id))
+              .map(renderSectionItem)}
+          </SidebarGroup>
+        </nav>
+      </div>
+
+      <div className="flex items-center gap-3 border-t pt-3">
+        <InitialAvatar name={founderProfile?.name || 'Project founder'} />
+        <div className="min-w-0 flex-1">
+          <p className="truncate text-xs font-semibold">{founderProfile?.name || 'Project founder'}</p>
+          <p className="truncate text-xs text-muted-foreground">
+            {founderProfile?.email || 'Workspace founder'}
+          </p>
+        </div>
+        <Button variant="ghost" size="icon" aria-label="Sign out" onClick={handleLogout}>
+          <LogOut />
+        </Button>
+      </div>
+    </div>
+  );
+
+  const isFullHeightTab = currentTab === 'assistant' || currentTab === 'chats';
+
   return (
-    <div className="iksha-workspace app-glow min-h-dvh bg-background pb-20 lg:pb-0">
+    <div
+      className={`iksha-workspace app-glow min-h-dvh bg-background ${isFullHeightTab ? '' : 'iksha-mobile-shell'}`}
+    >
+      <BirthdayOverlay />
       {/* Desktop Sidebar Navigation */}
       <aside className="iksha-sidebar fixed inset-y-0 left-0 hidden w-64 px-3 py-3 lg:block">
         {navigation}
@@ -625,9 +607,9 @@ export default function FounderApp() {
         <SheetContent side="left" className="w-[min(88vw,19rem)] gap-0 px-3 py-3">
           <SheetHeader className="sr-only">
             <SheetTitle>Workspace navigation</SheetTitle>
-            <SheetDescription>Choose a project or section</SheetDescription>
+            <SheetDescription>Overflow views and workspace administration</SheetDescription>
           </SheetHeader>
-          {navigation}
+          {mobileNavigation}
         </SheetContent>
       </Sheet>
 
@@ -689,12 +671,33 @@ export default function FounderApp() {
           {/* Main Content Area */}
           <main
             className={
-              currentTab === 'assistant'
-                ? 'h-[calc(100dvh-9rem)] lg:h-[calc(100dvh-5rem)]'
-                : 'mx-auto w-full max-w-6xl space-y-6 px-4 py-6 sm:px-8 sm:py-8'
+              isFullHeightTab
+                ? 'iksha-mobile-fullheight'
+                : 'mx-auto w-full max-w-6xl space-y-6 px-4 py-5 sm:px-8 sm:py-8'
             }
           >
-            {currentTab === 'assistant' ? (
+            {currentTab === 'today' ? (
+              <MobileToday
+                projects={projects}
+                decisionRequests={decisionRequests}
+                founderProfile={founderProfile}
+                onOpenActions={(personId = 'founder') => {
+                  setWorkPerson(personId);
+                  openTab('actions');
+                }}
+                onOpenMeetings={() => openTab('meetings')}
+                onOpenQueries={(queryId = '') =>
+                  queryId ? navigate({ section: 'decisions', queryId }) : openTab('decisions')
+                }
+                onOpenChat={(projectId = '') =>
+                  projectId
+                    ? navigate({ section: 'chats', conversationId: projectId })
+                    : openTab('chats')
+                }
+                onOpenProject={(projectId) => handleSelectProjectFromDir(projectId)}
+                onOpenAssistant={() => openTab('assistant')}
+              />
+            ) : currentTab === 'assistant' ? (
               <FounderAssistant />
             ) : currentTab === 'meetings' ? (
               <MeetingsView />
@@ -780,51 +783,8 @@ export default function FounderApp() {
                   />
                 )}
               </div>
-            ) : currentTab === 'activity' ? (
-              <>
-                <div className="flex items-start justify-between gap-3">
-                  <div>
-                    <h1>Activity</h1>
-                    <p className="mt-1 text-sm text-muted-foreground">
-                      Recent updates across your projects.
-                    </p>
-                  </div>
-                  <RefreshButton onRefresh={loadActivities} />
-                </div>
-                <Card>
-                  <CardContent className="divide-y">
-                    {activities.length ? (
-                      activities.map((item, index) => {
-                        const { who, what, project } = describeActivity(item, {
-                          projects,
-                          employees,
-                        });
-                        return (
-                          <div key={item.id || index} className="flex gap-3 py-4 first:pt-0">
-                            <InitialAvatar name={who} className="size-8" />
-                            <div className="min-w-0 flex-1">
-                              <p className="text-sm">
-                                <strong className="font-semibold">{who}</strong> {what}
-                              </p>
-                              <p className="mt-1 flex flex-wrap items-center gap-2 text-xs text-muted-foreground">
-                                {project && <span className="truncate">{project}</span>}
-                                <Time value={item.at} />
-                              </p>
-                            </div>
-                          </div>
-                        );
-                      })
-                    ) : (
-                      <Empty
-                        className="border-0"
-                        icon={History}
-                        title="No activity yet"
-                        description="Project changes appear here as they happen."
-                      />
-                    )}
-                  </CardContent>
-                </Card>
-              </>
+            ) : currentTab === 'drive' ? (
+              <GoogleDrive />
             ) : currentTab === 'projects' && viewMode === 'directory' ? (
               /* Actionable 21: Obvious All Projects Directory Screen */
               <ProjectDirectoryView
@@ -872,37 +832,42 @@ export default function FounderApp() {
         </div>
       </div>
 
-      {/* Mobile Sticky Navigation Footer (Actionable 22: Responsive mobile usability) */}
+      {/* Mobile Sticky Navigation Footer: fixed 4 core destinations */}
       <nav
-        className={`safe-bottom fixed inset-x-0 bottom-0 z-30 grid ${selectedProject ? 'grid-cols-4' : 'grid-cols-3'} items-center overflow-visible border-t bg-card/95 px-2 pt-3 backdrop-blur lg:hidden`}
+        className="safe-bottom fixed inset-x-0 bottom-0 z-30 grid grid-cols-4 items-center border-t bg-card/95 px-2 pt-2 backdrop-blur lg:hidden"
         aria-label="Mobile navigation"
       >
-        {['projects', 'decisions', 'actions'].map((id) => {
+        {['today', 'decisions', 'chats', 'projects'].map((id) => {
           const Icon = sectionIcons[id];
-          const label = founderSections.find((section) => section.id === id).phone;
+          const section = founderSections.find((item) => item.id === id);
+          const label = section?.phone || section?.label || id;
+          const active = currentTab === id;
           return (
             <Button
               key={id}
               variant="ghost"
-              className={`relative h-12 flex-col gap-1 text-xs ${currentTab === id ? 'text-primary font-semibold' : 'text-muted-foreground'}`}
-              aria-current={currentTab === id ? 'page' : undefined}
+              className={`relative h-12 min-h-12 w-full flex-col gap-1 px-1 text-xs ${
+                active ? 'text-primary font-semibold' : 'text-muted-foreground'
+              }`}
+              aria-current={active ? 'page' : undefined}
               onClick={() => openTab(id)}
             >
-              <Icon className="size-4" />
-              {label}
+              <span className="relative inline-flex">
+                <Icon className="size-4" aria-hidden="true" />
+                {id === 'decisions' && pendingDecisionsCount > 0 && (
+                  <span
+                    aria-hidden="true"
+                    className="size-2 rounded-full bg-warning-fill absolute -top-0.5 -right-1"
+                  />
+                )}
+              </span>
+              <span>{label}</span>
               {id === 'decisions' && pendingDecisionsCount > 0 && (
-                <span className="size-1.5 rounded-full bg-warning-fill absolute top-2 right-6" />
+                <span className="sr-only">{pendingDecisionsCount} pending</span>
               )}
             </Button>
           );
         })}
-        <GooeyNewButton
-          hasProject={!!selectedProject}
-          onAddMember={() => {
-            setMemberDialogLabel('Add team member');
-            setMemberOpen(true);
-          }}
-        />
       </nav>
 
       {/* Add Employee Modal */}

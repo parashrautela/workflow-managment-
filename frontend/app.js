@@ -20,7 +20,7 @@ var __toESM = (mod, isNodeMode, target) => (target = mod != null ? __create(__ge
 	value: mod,
 	enumerable: true
 }) : target, mod));
-// node_modules/react/cjs/react.production.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/react/cjs/react.production.js
 /**
 * @license React
 * react.production.js
@@ -406,11 +406,11 @@ var require_react_production = /* @__PURE__ */ __commonJSMin(((exports) => {
 	};
 	exports.version = "19.3.0";
 }));
-// node_modules/react/index.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/react/index.js
 var require_react = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	module.exports = require_react_production();
 }));
-// node_modules/scheduler/cjs/scheduler.production.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/scheduler/cjs/scheduler.production.js
 /**
 * @license React
 * scheduler.production.js
@@ -664,11 +664,11 @@ var require_scheduler_production = /* @__PURE__ */ __commonJSMin(((exports) => {
 		};
 	};
 }));
-// node_modules/scheduler/index.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/scheduler/index.js
 var require_scheduler = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	module.exports = require_scheduler_production();
 }));
-// node_modules/react-dom/cjs/react-dom.production.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/react-dom/cjs/react-dom.production.js
 /**
 * @license React
 * react-dom.production.js
@@ -820,7 +820,7 @@ var require_react_dom_production = /* @__PURE__ */ __commonJSMin(((exports) => {
 	};
 	exports.version = "19.3.0";
 }));
-// node_modules/react-dom/index.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/react-dom/index.js
 var require_react_dom = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	function checkDCE() {
 		if (typeof __REACT_DEVTOOLS_GLOBAL_HOOK__ === "undefined" || typeof __REACT_DEVTOOLS_GLOBAL_HOOK__.checkDCE !== "function") return;
@@ -833,7 +833,7 @@ var require_react_dom = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	checkDCE();
 	module.exports = require_react_dom_production();
 }));
-// node_modules/react-dom/cjs/react-dom-client.production.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/react-dom/cjs/react-dom-client.production.js
 /**
 * @license React
 * react-dom-client.production.js
@@ -11407,7 +11407,7 @@ var require_react_dom_client_production = /* @__PURE__ */ __commonJSMin(((export
 		return new ReactDOMRoot(options);
 	};
 }));
-// node_modules/react-dom/client.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/react-dom/client.js
 var require_client = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	function checkDCE() {
 		if (typeof __REACT_DEVTOOLS_GLOBAL_HOOK__ === "undefined" || typeof __REACT_DEVTOOLS_GLOBAL_HOOK__.checkDCE !== "function") return;
@@ -11420,7 +11420,7 @@ var require_client = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	checkDCE();
 	module.exports = require_react_dom_client_production();
 }));
-// node_modules/lucide-react/dist/esm/shared/src/utils/toKebabCase.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/shared/src/utils/toKebabCase.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
@@ -11428,7 +11428,7 @@ var require_client = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 * See the LICENSE file in the root directory of this source tree.
 */
 var toKebabCase = (string) => string?.replace(/([a-z0-9])([A-Z])/g, "$1-$2").toLowerCase();
-// node_modules/lucide-react/dist/esm/shared/src/utils/toLucideIconData.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/shared/src/utils/toLucideIconData.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
@@ -11444,7 +11444,7 @@ function toLucideIconData(iconName, iconNode, aliases = []) {
 		...aliases.length > 0 ? { aliases } : {}
 	};
 }
-// node_modules/lucide-react/dist/esm/shared/src/utils/toCamelCase.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/shared/src/utils/toCamelCase.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
@@ -11465,7 +11465,7 @@ var toCamelCase = (string) => {
 	}
 	return out;
 };
-// node_modules/lucide-react/dist/esm/shared/src/utils/toPascalCase.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/shared/src/utils/toPascalCase.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
@@ -11476,7 +11476,7 @@ var toPascalCase = (string) => {
 	const camelCase = toCamelCase(string);
 	return camelCase.charAt(0).toUpperCase() + camelCase.slice(1);
 };
-// node_modules/lucide-react/dist/esm/shared/src/utils/mergeClasses.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/shared/src/utils/mergeClasses.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
@@ -11486,7 +11486,7 @@ var toPascalCase = (string) => {
 var mergeClasses = (...classes) => classes.filter((className, index, array) => {
 	return Boolean(className) && className.trim() !== "" && array.indexOf(className) === index;
 }).join(" ").trim();
-// node_modules/lucide-react/dist/esm/shared/src/build/defaultAttributes.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/shared/src/build/defaultAttributes.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
@@ -11504,7 +11504,7 @@ var defaultAttributes = {
 	"stroke-linecap": "round",
 	"stroke-linejoin": "round"
 };
-// node_modules/lucide-react/dist/esm/shared/src/build/buildLucideIconNode.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/shared/src/build/buildLucideIconNode.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
@@ -11558,7 +11558,7 @@ function buildLucideIconNode(icon, params = {}) {
 		})
 	];
 }
-// node_modules/lucide-react/dist/esm/shared/src/build/buildLucideIconForReact.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/shared/src/build/buildLucideIconForReact.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
@@ -11578,7 +11578,7 @@ function buildLucideIconForReact(icon, params = {}) {
 		}
 	});
 }
-// node_modules/lucide-react/dist/esm/shared/src/utils/hasA11yProp.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/shared/src/utils/hasA11yProp.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
@@ -11589,7 +11589,7 @@ var hasA11yProp = (props) => {
 	for (const prop in props) if (prop.startsWith("aria-") || prop === "role" || prop === "title") return true;
 	return false;
 };
-// node_modules/lucide-react/dist/esm/context.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/context.mjs
 var import_react = /* @__PURE__ */ __toESM(require_react(), 1);
 /**
 * @license lucide-react v1.48.0 - ISC
@@ -11599,7 +11599,7 @@ var import_react = /* @__PURE__ */ __toESM(require_react(), 1);
 */
 var LucideContext = (0, import_react.createContext)({});
 var useLucideContext = () => (0, import_react.useContext)(LucideContext);
-// node_modules/lucide-react/dist/esm/Icon.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/Icon.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
@@ -11629,7 +11629,7 @@ var Icon = (0, import_react.forwardRef)(({ color, size, width, height, strokeWid
 		...svgAttributes
 	}, [...builtIconNode.map(([tag, attrs]) => (0, import_react.createElement)(tag, attrs)), ...Array.isArray(children) ? children : [children]]);
 });
-// node_modules/lucide-react/dist/esm/createLucideIcon.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/createLucideIcon.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
@@ -11647,14 +11647,14 @@ function createLucideIcon(iconDataOrName, iconNode = [], aliases = []) {
 	if (iconData.name) Component.displayName = toPascalCase(iconData.name);
 	return Component;
 }
-// node_modules/lucide-react/dist/esm/icons/arrow-left.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/arrow-left.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$63 = {
+var __iconData$66 = {
 	name: "arrow-left",
 	size: 24,
 	node: [["path", {
@@ -11665,16 +11665,16 @@ var __iconData$63 = {
 		key: "x3x0zl"
 	}]]
 };
-__iconData$63.node;
-var ArrowLeft = createLucideIcon(__iconData$63);
-// node_modules/lucide-react/dist/esm/icons/arrow-right.mjs
+__iconData$66.node;
+var ArrowLeft = createLucideIcon(__iconData$66);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/arrow-right.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$62 = {
+var __iconData$65 = {
 	name: "arrow-right",
 	size: 24,
 	node: [["path", {
@@ -11685,16 +11685,16 @@ var __iconData$62 = {
 		key: "xquz4c"
 	}]]
 };
-__iconData$62.node;
-var ArrowRight = createLucideIcon(__iconData$62);
-// node_modules/lucide-react/dist/esm/icons/arrow-up-right.mjs
+__iconData$65.node;
+var ArrowRight = createLucideIcon(__iconData$65);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/arrow-up-right.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$61 = {
+var __iconData$64 = {
 	name: "arrow-up-right",
 	size: 24,
 	node: [["path", {
@@ -11705,16 +11705,16 @@ var __iconData$61 = {
 		key: "1vkiza"
 	}]]
 };
-__iconData$61.node;
-var ArrowUpRight = createLucideIcon(__iconData$61);
-// node_modules/lucide-react/dist/esm/icons/arrow-up.mjs
+__iconData$64.node;
+var ArrowUpRight = createLucideIcon(__iconData$64);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/arrow-up.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$60 = {
+var __iconData$63 = {
 	name: "arrow-up",
 	size: 24,
 	node: [["path", {
@@ -11725,16 +11725,16 @@ var __iconData$60 = {
 		key: "x0mq9r"
 	}]]
 };
-__iconData$60.node;
-var ArrowUp = createLucideIcon(__iconData$60);
-// node_modules/lucide-react/dist/esm/icons/building-complex.mjs
+__iconData$63.node;
+var ArrowUp = createLucideIcon(__iconData$63);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/building-complex.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$59 = {
+var __iconData$62 = {
 	name: "building-complex",
 	size: 24,
 	node: [
@@ -11761,16 +11761,16 @@ var __iconData$59 = {
 	],
 	aliases: ["building-2"]
 };
-__iconData$59.node;
-var BuildingComplex = createLucideIcon(__iconData$59);
-// node_modules/lucide-react/dist/esm/icons/calendar-days.mjs
+__iconData$62.node;
+var BuildingComplex = createLucideIcon(__iconData$62);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/calendar-days.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$58 = {
+var __iconData$61 = {
 	name: "calendar-days",
 	size: 24,
 	node: [
@@ -11820,16 +11820,16 @@ var __iconData$58 = {
 		}]
 	]
 };
-__iconData$58.node;
-var CalendarDays = createLucideIcon(__iconData$58);
-// node_modules/lucide-react/dist/esm/icons/calendar.mjs
+__iconData$61.node;
+var CalendarDays = createLucideIcon(__iconData$61);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/calendar.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$57 = {
+var __iconData$60 = {
 	name: "calendar",
 	size: 24,
 	node: [
@@ -11855,16 +11855,16 @@ var __iconData$57 = {
 		}]
 	]
 };
-__iconData$57.node;
-var Calendar = createLucideIcon(__iconData$57);
-// node_modules/lucide-react/dist/esm/icons/check.mjs
+__iconData$60.node;
+var Calendar = createLucideIcon(__iconData$60);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/check.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$56 = {
+var __iconData$59 = {
 	name: "check",
 	size: 24,
 	node: [["path", {
@@ -11872,16 +11872,16 @@ var __iconData$56 = {
 		key: "1gmf2c"
 	}]]
 };
-__iconData$56.node;
-var Check = createLucideIcon(__iconData$56);
-// node_modules/lucide-react/dist/esm/icons/chevron-down.mjs
+__iconData$59.node;
+var Check = createLucideIcon(__iconData$59);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/chevron-down.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$55 = {
+var __iconData$58 = {
 	name: "chevron-down",
 	size: 24,
 	node: [["path", {
@@ -11889,16 +11889,16 @@ var __iconData$55 = {
 		key: "qrunsl"
 	}]]
 };
-__iconData$55.node;
-var ChevronDown = createLucideIcon(__iconData$55);
-// node_modules/lucide-react/dist/esm/icons/chevron-right.mjs
+__iconData$58.node;
+var ChevronDown = createLucideIcon(__iconData$58);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/chevron-right.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$54 = {
+var __iconData$57 = {
 	name: "chevron-right",
 	size: 24,
 	node: [["path", {
@@ -11906,16 +11906,16 @@ var __iconData$54 = {
 		key: "mthhwq"
 	}]]
 };
-__iconData$54.node;
-var ChevronRight = createLucideIcon(__iconData$54);
-// node_modules/lucide-react/dist/esm/icons/chevron-up.mjs
+__iconData$57.node;
+var ChevronRight = createLucideIcon(__iconData$57);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/chevron-up.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$53 = {
+var __iconData$56 = {
 	name: "chevron-up",
 	size: 24,
 	node: [["path", {
@@ -11923,16 +11923,16 @@ var __iconData$53 = {
 		key: "153udz"
 	}]]
 };
-__iconData$53.node;
-var ChevronUp = createLucideIcon(__iconData$53);
-// node_modules/lucide-react/dist/esm/icons/circle-alert.mjs
+__iconData$56.node;
+var ChevronUp = createLucideIcon(__iconData$56);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/circle-alert.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$52 = {
+var __iconData$55 = {
 	name: "circle-alert",
 	size: 24,
 	node: [
@@ -11959,16 +11959,16 @@ var __iconData$52 = {
 	],
 	aliases: ["alert-circle"]
 };
-__iconData$52.node;
-var CircleAlert = createLucideIcon(__iconData$52);
-// node_modules/lucide-react/dist/esm/icons/circle-check.mjs
+__iconData$55.node;
+var CircleAlert = createLucideIcon(__iconData$55);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/circle-check.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$51 = {
+var __iconData$54 = {
 	name: "circle-check",
 	size: 24,
 	node: [["circle", {
@@ -11982,16 +11982,16 @@ var __iconData$51 = {
 	}]],
 	aliases: ["check-circle-2"]
 };
-__iconData$51.node;
-var CircleCheck = createLucideIcon(__iconData$51);
-// node_modules/lucide-react/dist/esm/icons/circle-pause.mjs
+__iconData$54.node;
+var CircleCheck = createLucideIcon(__iconData$54);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/circle-pause.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$50 = {
+var __iconData$53 = {
 	name: "circle-pause",
 	size: 24,
 	node: [
@@ -12018,16 +12018,16 @@ var __iconData$50 = {
 	],
 	aliases: ["pause-circle"]
 };
-__iconData$50.node;
-var CirclePause = createLucideIcon(__iconData$50);
-// node_modules/lucide-react/dist/esm/icons/circle-question-mark.mjs
+__iconData$53.node;
+var CirclePause = createLucideIcon(__iconData$53);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/circle-question-mark.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$49 = {
+var __iconData$52 = {
 	name: "circle-question-mark",
 	size: 24,
 	node: [
@@ -12048,16 +12048,16 @@ var __iconData$49 = {
 	],
 	aliases: ["help-circle", "circle-help"]
 };
-__iconData$49.node;
-var CircleQuestionMark = createLucideIcon(__iconData$49);
-// node_modules/lucide-react/dist/esm/icons/circle-x.mjs
+__iconData$52.node;
+var CircleQuestionMark = createLucideIcon(__iconData$52);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/circle-x.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$48 = {
+var __iconData$51 = {
 	name: "circle-x",
 	size: 24,
 	node: [
@@ -12078,16 +12078,16 @@ var __iconData$48 = {
 	],
 	aliases: ["x-circle"]
 };
-__iconData$48.node;
-var CircleX = createLucideIcon(__iconData$48);
-// node_modules/lucide-react/dist/esm/icons/circle.mjs
+__iconData$51.node;
+var CircleX = createLucideIcon(__iconData$51);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/circle.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$47 = {
+var __iconData$50 = {
 	name: "circle",
 	size: 24,
 	node: [["circle", {
@@ -12097,16 +12097,16 @@ var __iconData$47 = {
 		key: "1mglay"
 	}]]
 };
-__iconData$47.node;
-var Circle = createLucideIcon(__iconData$47);
-// node_modules/lucide-react/dist/esm/icons/clock-3.mjs
+__iconData$50.node;
+var Circle = createLucideIcon(__iconData$50);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/clock-3.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$46 = {
+var __iconData$49 = {
 	name: "clock-3",
 	size: 24,
 	node: [["circle", {
@@ -12119,16 +12119,16 @@ var __iconData$46 = {
 		key: "135r8i"
 	}]]
 };
-__iconData$46.node;
-var Clock3 = createLucideIcon(__iconData$46);
-// node_modules/lucide-react/dist/esm/icons/clock.mjs
+__iconData$49.node;
+var Clock3 = createLucideIcon(__iconData$49);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/clock.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$45 = {
+var __iconData$48 = {
 	name: "clock",
 	size: 24,
 	node: [["circle", {
@@ -12141,16 +12141,16 @@ var __iconData$45 = {
 		key: "mmk7yg"
 	}]]
 };
-__iconData$45.node;
-var Clock = createLucideIcon(__iconData$45);
-// node_modules/lucide-react/dist/esm/icons/copy.mjs
+__iconData$48.node;
+var Clock = createLucideIcon(__iconData$48);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/copy.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$44 = {
+var __iconData$47 = {
 	name: "copy",
 	size: 24,
 	node: [["rect", {
@@ -12166,16 +12166,16 @@ var __iconData$44 = {
 		key: "zix9uf"
 	}]]
 };
-__iconData$44.node;
-var Copy = createLucideIcon(__iconData$44);
-// node_modules/lucide-react/dist/esm/icons/ellipsis-vertical.mjs
+__iconData$47.node;
+var Copy = createLucideIcon(__iconData$47);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/ellipsis-vertical.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$43 = {
+var __iconData$46 = {
 	name: "ellipsis-vertical",
 	size: 24,
 	node: [
@@ -12200,16 +12200,16 @@ var __iconData$43 = {
 	],
 	aliases: ["more-vertical"]
 };
-__iconData$43.node;
-var EllipsisVertical = createLucideIcon(__iconData$43);
-// node_modules/lucide-react/dist/esm/icons/external-link.mjs
+__iconData$46.node;
+var EllipsisVertical = createLucideIcon(__iconData$46);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/external-link.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$42 = {
+var __iconData$45 = {
 	name: "external-link",
 	size: 24,
 	node: [
@@ -12227,16 +12227,16 @@ var __iconData$42 = {
 		}]
 	]
 };
-__iconData$42.node;
-var ExternalLink = createLucideIcon(__iconData$42);
-// node_modules/lucide-react/dist/esm/icons/file-text.mjs
+__iconData$45.node;
+var ExternalLink = createLucideIcon(__iconData$45);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/file-text.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$41 = {
+var __iconData$44 = {
 	name: "file-text",
 	size: 24,
 	node: [
@@ -12262,16 +12262,16 @@ var __iconData$41 = {
 		}]
 	]
 };
-__iconData$41.node;
-var FileText = createLucideIcon(__iconData$41);
-// node_modules/lucide-react/dist/esm/icons/flag.mjs
+__iconData$44.node;
+var FileText = createLucideIcon(__iconData$44);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/flag.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$40 = {
+var __iconData$43 = {
 	name: "flag",
 	size: 24,
 	node: [["path", {
@@ -12279,16 +12279,16 @@ var __iconData$40 = {
 		key: "1jaruq"
 	}]]
 };
-__iconData$40.node;
-var Flag = createLucideIcon(__iconData$40);
-// node_modules/lucide-react/dist/esm/icons/folder-kanban.mjs
+__iconData$43.node;
+var Flag = createLucideIcon(__iconData$43);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/folder-kanban.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$39 = {
+var __iconData$42 = {
 	name: "folder-kanban",
 	size: 24,
 	node: [
@@ -12310,16 +12310,16 @@ var __iconData$39 = {
 		}]
 	]
 };
-__iconData$39.node;
-var FolderKanban = createLucideIcon(__iconData$39);
-// node_modules/lucide-react/dist/esm/icons/folder-open.mjs
+__iconData$42.node;
+var FolderKanban = createLucideIcon(__iconData$42);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/folder-open.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$38 = {
+var __iconData$41 = {
 	name: "folder-open",
 	size: 24,
 	node: [["path", {
@@ -12327,16 +12327,16 @@ var __iconData$38 = {
 		key: "usdka0"
 	}]]
 };
-__iconData$38.node;
-var FolderOpen = createLucideIcon(__iconData$38);
-// node_modules/lucide-react/dist/esm/icons/funnel.mjs
+__iconData$41.node;
+var FolderOpen = createLucideIcon(__iconData$41);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/funnel.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$37 = {
+var __iconData$40 = {
 	name: "funnel",
 	size: 24,
 	node: [["path", {
@@ -12345,16 +12345,16 @@ var __iconData$37 = {
 	}]],
 	aliases: ["filter"]
 };
-__iconData$37.node;
-var Funnel = createLucideIcon(__iconData$37);
-// node_modules/lucide-react/dist/esm/icons/grip-vertical.mjs
+__iconData$40.node;
+var Funnel = createLucideIcon(__iconData$40);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/grip-vertical.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$36 = {
+var __iconData$39 = {
 	name: "grip-vertical",
 	size: 24,
 	node: [
@@ -12396,16 +12396,47 @@ var __iconData$36 = {
 		}]
 	]
 };
-__iconData$36.node;
-var GripVertical = createLucideIcon(__iconData$36);
-// node_modules/lucide-react/dist/esm/icons/hourglass.mjs
+__iconData$39.node;
+var GripVertical = createLucideIcon(__iconData$39);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/hard-drive.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$35 = {
+var __iconData$38 = {
+	name: "hard-drive",
+	size: 24,
+	node: [
+		["path", {
+			d: "M10 16h.01",
+			key: "1bzywj"
+		}],
+		["path", {
+			d: "M2.212 11.577a2 2 0 0 0-.212.896V18a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5.527a2 2 0 0 0-.212-.896L18.55 5.11A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z",
+			key: "18tbho"
+		}],
+		["path", {
+			d: "M21.946 12.013H2.054",
+			key: "zqlbp7"
+		}],
+		["path", {
+			d: "M6 16h.01",
+			key: "1pmjb7"
+		}]
+	]
+};
+__iconData$38.node;
+var HardDrive = createLucideIcon(__iconData$38);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/hourglass.mjs
+/**
+* @license lucide-react v1.48.0 - ISC
+*
+* This source code is licensed under the ISC license.
+* See the LICENSE file in the root directory of this source tree.
+*/
+var __iconData$37 = {
 	name: "hourglass",
 	size: 24,
 	node: [
@@ -12427,16 +12458,36 @@ var __iconData$35 = {
 		}]
 	]
 };
-__iconData$35.node;
-var Hourglass = createLucideIcon(__iconData$35);
-// node_modules/lucide-react/dist/esm/icons/layers.mjs
+__iconData$37.node;
+var Hourglass = createLucideIcon(__iconData$37);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/inbox.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$34 = {
+var __iconData$36 = {
+	name: "inbox",
+	size: 24,
+	node: [["polyline", {
+		points: "22 12 16 12 14 15 10 15 8 12 2 12",
+		key: "o97t9d"
+	}], ["path", {
+		d: "M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z",
+		key: "oot6mr"
+	}]]
+};
+__iconData$36.node;
+var Inbox = createLucideIcon(__iconData$36);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/layers.mjs
+/**
+* @license lucide-react v1.48.0 - ISC
+*
+* This source code is licensed under the ISC license.
+* See the LICENSE file in the root directory of this source tree.
+*/
+var __iconData$35 = {
 	name: "layers",
 	size: 24,
 	node: [
@@ -12455,16 +12506,16 @@ var __iconData$34 = {
 	],
 	aliases: ["layers-3"]
 };
-__iconData$34.node;
-var Layers = createLucideIcon(__iconData$34);
-// node_modules/lucide-react/dist/esm/icons/link-2.mjs
+__iconData$35.node;
+var Layers = createLucideIcon(__iconData$35);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/link-2.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$33 = {
+var __iconData$34 = {
 	name: "link-2",
 	size: 24,
 	node: [
@@ -12485,16 +12536,16 @@ var __iconData$33 = {
 		}]
 	]
 };
-__iconData$33.node;
-var Link2 = createLucideIcon(__iconData$33);
-// node_modules/lucide-react/dist/esm/icons/list-checks.mjs
+__iconData$34.node;
+var Link2 = createLucideIcon(__iconData$34);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/list-checks.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$32 = {
+var __iconData$33 = {
 	name: "list-checks",
 	size: 24,
 	node: [
@@ -12520,16 +12571,16 @@ var __iconData$32 = {
 		}]
 	]
 };
-__iconData$32.node;
-var ListChecks = createLucideIcon(__iconData$32);
-// node_modules/lucide-react/dist/esm/icons/list-plus.mjs
+__iconData$33.node;
+var ListChecks = createLucideIcon(__iconData$33);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/list-plus.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$31 = {
+var __iconData$32 = {
 	name: "list-plus",
 	size: 24,
 	node: [
@@ -12555,16 +12606,16 @@ var __iconData$31 = {
 		}]
 	]
 };
-__iconData$31.node;
-var ListPlus = createLucideIcon(__iconData$31);
-// node_modules/lucide-react/dist/esm/icons/loader-circle.mjs
+__iconData$32.node;
+var ListPlus = createLucideIcon(__iconData$32);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/loader-circle.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$30 = {
+var __iconData$31 = {
 	name: "loader-circle",
 	size: 24,
 	node: [["path", {
@@ -12573,16 +12624,16 @@ var __iconData$30 = {
 	}]],
 	aliases: ["loader-2"]
 };
-__iconData$30.node;
-var LoaderCircle = createLucideIcon(__iconData$30);
-// node_modules/lucide-react/dist/esm/icons/lock-keyhole.mjs
+__iconData$31.node;
+var LoaderCircle = createLucideIcon(__iconData$31);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/lock-keyhole.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$29 = {
+var __iconData$30 = {
 	name: "lock-keyhole",
 	size: 24,
 	node: [
@@ -12606,16 +12657,16 @@ var __iconData$29 = {
 		}]
 	]
 };
-__iconData$29.node;
-var LockKeyhole = createLucideIcon(__iconData$29);
-// node_modules/lucide-react/dist/esm/icons/log-out.mjs
+__iconData$30.node;
+var LockKeyhole = createLucideIcon(__iconData$30);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/log-out.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$28 = {
+var __iconData$29 = {
 	name: "log-out",
 	size: 24,
 	node: [
@@ -12633,16 +12684,16 @@ var __iconData$28 = {
 		}]
 	]
 };
-__iconData$28.node;
-var LogOut = createLucideIcon(__iconData$28);
-// node_modules/lucide-react/dist/esm/icons/map-pin.mjs
+__iconData$29.node;
+var LogOut = createLucideIcon(__iconData$29);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/map-pin.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$27 = {
+var __iconData$28 = {
 	name: "map-pin",
 	size: 24,
 	node: [["path", {
@@ -12655,16 +12706,16 @@ var __iconData$27 = {
 		key: "ilqhr7"
 	}]]
 };
-__iconData$27.node;
-var MapPin = createLucideIcon(__iconData$27);
-// node_modules/lucide-react/dist/esm/icons/maximize-2.mjs
+__iconData$28.node;
+var MapPin = createLucideIcon(__iconData$28);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/maximize-2.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$26 = {
+var __iconData$27 = {
 	name: "maximize-2",
 	size: 24,
 	node: [
@@ -12686,16 +12737,16 @@ var __iconData$26 = {
 		}]
 	]
 };
-__iconData$26.node;
-var Maximize2 = createLucideIcon(__iconData$26);
-// node_modules/lucide-react/dist/esm/icons/menu.mjs
+__iconData$27.node;
+var Maximize2 = createLucideIcon(__iconData$27);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/menu.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$25 = {
+var __iconData$26 = {
 	name: "menu",
 	size: 24,
 	node: [
@@ -12713,16 +12764,16 @@ var __iconData$25 = {
 		}]
 	]
 };
-__iconData$25.node;
-var Menu$1 = createLucideIcon(__iconData$25);
-// node_modules/lucide-react/dist/esm/icons/message-square.mjs
+__iconData$26.node;
+var Menu$1 = createLucideIcon(__iconData$26);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/message-square.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$24 = {
+var __iconData$25 = {
 	name: "message-square",
 	size: 24,
 	node: [["path", {
@@ -12730,9 +12781,29 @@ var __iconData$24 = {
 		key: "18887p"
 	}]]
 };
+__iconData$25.node;
+var MessageSquare$1 = createLucideIcon(__iconData$25);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/messages-square.mjs
+/**
+* @license lucide-react v1.48.0 - ISC
+*
+* This source code is licensed under the ISC license.
+* See the LICENSE file in the root directory of this source tree.
+*/
+var __iconData$24 = {
+	name: "messages-square",
+	size: 24,
+	node: [["path", {
+		d: "M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z",
+		key: "1n2ejm"
+	}], ["path", {
+		d: "M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1",
+		key: "1qfcsi"
+	}]]
+};
 __iconData$24.node;
-var MessageSquare = createLucideIcon(__iconData$24);
-// node_modules/lucide-react/dist/esm/icons/mic.mjs
+var MessagesSquare = createLucideIcon(__iconData$24);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/mic.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
@@ -12763,7 +12834,7 @@ var __iconData$23 = {
 };
 __iconData$23.node;
 var Mic = createLucideIcon(__iconData$23);
-// node_modules/lucide-react/dist/esm/icons/minus.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/minus.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
@@ -12780,7 +12851,7 @@ var __iconData$22 = {
 };
 __iconData$22.node;
 var Minus = createLucideIcon(__iconData$22);
-// node_modules/lucide-react/dist/esm/icons/octagon.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/octagon.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
@@ -12797,7 +12868,7 @@ var __iconData$21 = {
 };
 __iconData$21.node;
 var Octagon = createLucideIcon(__iconData$21);
-// node_modules/lucide-react/dist/esm/icons/paperclip.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/paperclip.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
@@ -12814,7 +12885,7 @@ var __iconData$20 = {
 };
 __iconData$20.node;
 var Paperclip = createLucideIcon(__iconData$20);
-// node_modules/lucide-react/dist/esm/icons/pause.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/pause.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
@@ -12842,7 +12913,7 @@ var __iconData$19 = {
 };
 __iconData$19.node;
 var Pause = createLucideIcon(__iconData$19);
-// node_modules/lucide-react/dist/esm/icons/pencil.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/pencil.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
@@ -12862,7 +12933,7 @@ var __iconData$18 = {
 };
 __iconData$18.node;
 var Pencil = createLucideIcon(__iconData$18);
-// node_modules/lucide-react/dist/esm/icons/play.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/play.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
@@ -12879,7 +12950,7 @@ var __iconData$17 = {
 };
 __iconData$17.node;
 var Play = createLucideIcon(__iconData$17);
-// node_modules/lucide-react/dist/esm/icons/plus.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/plus.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
@@ -12899,7 +12970,7 @@ var __iconData$16 = {
 };
 __iconData$16.node;
 var Plus = createLucideIcon(__iconData$16);
-// node_modules/lucide-react/dist/esm/icons/refresh-cw.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/refresh-cw.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
@@ -12930,7 +13001,7 @@ var __iconData$15 = {
 };
 __iconData$15.node;
 var RefreshCw = createLucideIcon(__iconData$15);
-// node_modules/lucide-react/dist/esm/icons/rotate-ccw-clock.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/search.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
@@ -12938,34 +13009,6 @@ var RefreshCw = createLucideIcon(__iconData$15);
 * See the LICENSE file in the root directory of this source tree.
 */
 var __iconData$14 = {
-	name: "rotate-ccw-clock",
-	size: 24,
-	node: [
-		["path", {
-			d: "M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8",
-			key: "1357e3"
-		}],
-		["path", {
-			d: "M3 3v5h5",
-			key: "1xhq8a"
-		}],
-		["path", {
-			d: "M12 7v5l4 2",
-			key: "1fdv2h"
-		}]
-	],
-	aliases: ["history"]
-};
-__iconData$14.node;
-var RotateCcwClock = createLucideIcon(__iconData$14);
-// node_modules/lucide-react/dist/esm/icons/search.mjs
-/**
-* @license lucide-react v1.48.0 - ISC
-*
-* This source code is licensed under the ISC license.
-* See the LICENSE file in the root directory of this source tree.
-*/
-var __iconData$13 = {
 	name: "search",
 	size: 24,
 	node: [["path", {
@@ -12978,16 +13021,16 @@ var __iconData$13 = {
 		key: "4ej97u"
 	}]]
 };
-__iconData$13.node;
-var Search = createLucideIcon(__iconData$13);
-// node_modules/lucide-react/dist/esm/icons/send.mjs
+__iconData$14.node;
+var Search = createLucideIcon(__iconData$14);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/send.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$12 = {
+var __iconData$13 = {
 	name: "send",
 	size: 24,
 	node: [["path", {
@@ -12998,16 +13041,16 @@ var __iconData$12 = {
 		key: "12cjpa"
 	}]]
 };
-__iconData$12.node;
-var Send = createLucideIcon(__iconData$12);
-// node_modules/lucide-react/dist/esm/icons/settings-2.mjs
+__iconData$13.node;
+var Send = createLucideIcon(__iconData$13);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/settings-2.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$11 = {
+var __iconData$12 = {
 	name: "settings-2",
 	size: 24,
 	node: [
@@ -13033,16 +13076,16 @@ var __iconData$11 = {
 		}]
 	]
 };
-__iconData$11.node;
-var Settings2 = createLucideIcon(__iconData$11);
-// node_modules/lucide-react/dist/esm/icons/shield-check.mjs
+__iconData$12.node;
+var Settings2 = createLucideIcon(__iconData$12);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/shield-check.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$10 = {
+var __iconData$11 = {
 	name: "shield-check",
 	size: 24,
 	node: [["path", {
@@ -13053,9 +13096,60 @@ var __iconData$10 = {
 		key: "dzmm74"
 	}]]
 };
+__iconData$11.node;
+var ShieldCheck = createLucideIcon(__iconData$11);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/sliders-horizontal.mjs
+/**
+* @license lucide-react v1.48.0 - ISC
+*
+* This source code is licensed under the ISC license.
+* See the LICENSE file in the root directory of this source tree.
+*/
+var __iconData$10 = {
+	name: "sliders-horizontal",
+	size: 24,
+	node: [
+		["path", {
+			d: "M10 5H3",
+			key: "1qgfaw"
+		}],
+		["path", {
+			d: "M12 19H3",
+			key: "yhmn1j"
+		}],
+		["path", {
+			d: "M14 3v4",
+			key: "1sua03"
+		}],
+		["path", {
+			d: "M16 17v4",
+			key: "1q0r14"
+		}],
+		["path", {
+			d: "M21 12h-9",
+			key: "1o4lsq"
+		}],
+		["path", {
+			d: "M21 19h-5",
+			key: "1rlt1p"
+		}],
+		["path", {
+			d: "M21 5h-7",
+			key: "1oszz2"
+		}],
+		["path", {
+			d: "M8 10v4",
+			key: "tgpxqk"
+		}],
+		["path", {
+			d: "M8 12H3",
+			key: "a7s4jb"
+		}]
+	]
+};
 __iconData$10.node;
-var ShieldCheck = createLucideIcon(__iconData$10);
-// node_modules/lucide-react/dist/esm/icons/sparkles.mjs
+var SlidersHorizontal = createLucideIcon(__iconData$10);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/sparkles.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
@@ -13089,7 +13183,7 @@ var __iconData$9 = {
 };
 __iconData$9.node;
 var Sparkles = createLucideIcon(__iconData$9);
-// node_modules/lucide-react/dist/esm/icons/trash.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/sun.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
@@ -13097,6 +13191,59 @@ var Sparkles = createLucideIcon(__iconData$9);
 * See the LICENSE file in the root directory of this source tree.
 */
 var __iconData$8 = {
+	name: "sun",
+	size: 24,
+	node: [
+		["circle", {
+			cx: "12",
+			cy: "12",
+			r: "4",
+			key: "4exip2"
+		}],
+		["path", {
+			d: "M12 2v2",
+			key: "tus03m"
+		}],
+		["path", {
+			d: "M12 20v2",
+			key: "1lh1kg"
+		}],
+		["path", {
+			d: "m4.93 4.93 1.41 1.41",
+			key: "149t6j"
+		}],
+		["path", {
+			d: "m17.66 17.66 1.41 1.41",
+			key: "ptbguv"
+		}],
+		["path", {
+			d: "M2 12h2",
+			key: "1t8f8n"
+		}],
+		["path", {
+			d: "M20 12h2",
+			key: "1q8mjw"
+		}],
+		["path", {
+			d: "m6.34 17.66-1.41 1.41",
+			key: "1m8zz5"
+		}],
+		["path", {
+			d: "m19.07 4.93-1.41 1.41",
+			key: "1shlcs"
+		}]
+	]
+};
+__iconData$8.node;
+var Sun = createLucideIcon(__iconData$8);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/trash.mjs
+/**
+* @license lucide-react v1.48.0 - ISC
+*
+* This source code is licensed under the ISC license.
+* See the LICENSE file in the root directory of this source tree.
+*/
+var __iconData$7 = {
 	name: "trash",
 	size: 24,
 	node: [
@@ -13123,16 +13270,16 @@ var __iconData$8 = {
 	],
 	aliases: ["trash-2"]
 };
-__iconData$8.node;
-var Trash = createLucideIcon(__iconData$8);
-// node_modules/lucide-react/dist/esm/icons/triangle-alert.mjs
+__iconData$7.node;
+var Trash = createLucideIcon(__iconData$7);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/triangle-alert.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$7 = {
+var __iconData$6 = {
 	name: "triangle-alert",
 	size: 24,
 	node: [
@@ -13151,16 +13298,16 @@ var __iconData$7 = {
 	],
 	aliases: ["alert-triangle"]
 };
-__iconData$7.node;
-var TriangleAlert = createLucideIcon(__iconData$7);
-// node_modules/lucide-react/dist/esm/icons/undo-2.mjs
+__iconData$6.node;
+var TriangleAlert = createLucideIcon(__iconData$6);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/undo-2.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$6 = {
+var __iconData$5 = {
 	name: "undo-2",
 	size: 24,
 	node: [["path", {
@@ -13171,16 +13318,16 @@ var __iconData$6 = {
 		key: "f3b9sd"
 	}]]
 };
-__iconData$6.node;
-var Undo2 = createLucideIcon(__iconData$6);
-// node_modules/lucide-react/dist/esm/icons/user-plus.mjs
+__iconData$5.node;
+var Undo2 = createLucideIcon(__iconData$5);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/user-plus.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$5 = {
+var __iconData$4 = {
 	name: "user-plus",
 	size: 24,
 	node: [
@@ -13210,32 +13357,9 @@ var __iconData$5 = {
 		}]
 	]
 };
-__iconData$5.node;
-var UserPlus = createLucideIcon(__iconData$5);
-// node_modules/lucide-react/dist/esm/icons/user-round.mjs
-/**
-* @license lucide-react v1.48.0 - ISC
-*
-* This source code is licensed under the ISC license.
-* See the LICENSE file in the root directory of this source tree.
-*/
-var __iconData$4 = {
-	name: "user-round",
-	size: 24,
-	node: [["circle", {
-		cx: "12",
-		cy: "8",
-		r: "5",
-		key: "1hypcn"
-	}], ["path", {
-		d: "M20 21a8 8 0 0 0-16 0",
-		key: "rfgkzh"
-	}]],
-	aliases: ["user-2"]
-};
 __iconData$4.node;
-var UserRound = createLucideIcon(__iconData$4);
-// node_modules/lucide-react/dist/esm/icons/user-x.mjs
+var UserPlus = createLucideIcon(__iconData$4);
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/user-x.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
@@ -13274,7 +13398,7 @@ var __iconData$3 = {
 };
 __iconData$3.node;
 var UserX = createLucideIcon(__iconData$3);
-// node_modules/lucide-react/dist/esm/icons/user.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/user.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
@@ -13296,7 +13420,7 @@ var __iconData$2 = {
 };
 __iconData$2.node;
 var User = createLucideIcon(__iconData$2);
-// node_modules/lucide-react/dist/esm/icons/users.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/users.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
@@ -13329,7 +13453,7 @@ var __iconData$1 = {
 };
 __iconData$1.node;
 var Users = createLucideIcon(__iconData$1);
-// node_modules/lucide-react/dist/esm/icons/x.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/lucide-react/dist/esm/icons/x.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
 *
@@ -13349,7 +13473,7 @@ var __iconData = {
 };
 __iconData.node;
 var X$1 = createLucideIcon(__iconData);
-// node_modules/react/cjs/react-jsx-runtime.production.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/react/cjs/react-jsx-runtime.production.js
 /**
 * @license React
 * react-jsx-runtime.production.js
@@ -13383,7 +13507,7 @@ var require_react_jsx_runtime_production = /* @__PURE__ */ __commonJSMin(((expor
 	exports.jsx = jsxProd;
 	exports.jsxs = jsxProd;
 }));
-// node_modules/react/jsx-runtime.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/react/jsx-runtime.js
 var require_jsx_runtime = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	module.exports = require_react_jsx_runtime_production();
 }));
@@ -13422,7 +13546,648 @@ function Toaster() {
 		}, item.id))
 	});
 }
-// node_modules/clsx/dist/clsx.mjs
+// frontend/src/lib/api.js
+var ApiError = class extends Error {
+	constructor(message, status = 400, data = {}) {
+		super(message);
+		this.name = "ApiError";
+		this.status = status;
+		this.data = data;
+	}
+};
+/**
+* Core HTTP fetch wrapper with same-origin credentials and JSON payload support
+*/
+async function request$1(url, options = {}) {
+	const method = options.method || "GET";
+	const headers = {
+		Accept: "application/json",
+		...options.headers || {}
+	};
+	if (options.body && typeof options.body === "object" && !(options.body instanceof FormData)) {
+		headers["content-type"] = "application/json";
+		options.body = JSON.stringify(options.body);
+	}
+	const fetchOptions = {
+		credentials: "same-origin",
+		...options,
+		method,
+		headers
+	};
+	let response;
+	try {
+		response = await fetch(url, fetchOptions);
+	} catch (netErr) {
+		throw new ApiError(netErr.message || "Network connection failure. Please check your connection.", 0);
+	}
+	const data = (response.headers.get("content-type") || "").includes("application/json") ? await response.json().catch(() => ({})) : {};
+	if (!response.ok) {
+		const errorMsg = data.error || data.message || `Request failed with status ${response.status}`;
+		if (response.status === 401) {
+			if (!url.endsWith("/login") && !url.startsWith("/api/auth/") && typeof window !== "undefined") window.dispatchEvent(new CustomEvent("studio-iksha:unauthorized", { detail: { url } }));
+			throw new ApiError(errorMsg, 401, data);
+		}
+		if (response.status === 403) throw new ApiError(errorMsg || "Restricted action: You do not have permission to perform this update.", 403, data);
+		if (response.status === 404) throw new ApiError(errorMsg || "Record or access is no longer available in your workspace.", 404, data);
+		if (response.status === 409) throw new ApiError(errorMsg || "Conflict with current project or task state.", 409, data);
+		if (response.status === 429) throw new ApiError("Too many requests from this address. Please wait a moment before trying again.", 429, data);
+		if (response.status === 502) throw new ApiError(errorMsg || "Upstream delivery error from external service (Telegram/Bot).", 502, data);
+		throw new ApiError(errorMsg, response.status, data);
+	}
+	return data;
+}
+var get$2 = (url, options = {}) => request$1(url, {
+	method: "GET",
+	...options
+});
+var post$2 = (url, body, options = {}) => request$1(url, {
+	method: "POST",
+	body,
+	...options
+});
+var patch$1 = (url, body, options = {}) => request$1(url, {
+	method: "PATCH",
+	body,
+	...options
+});
+var del = (url, options = {}) => request$1(url, {
+	method: "DELETE",
+	...options
+});
+function generateIdempotencyKey(prefix = "reply") {
+	if (typeof crypto !== "undefined" && crypto.randomUUID) return `${prefix}-${crypto.randomUUID()}`;
+	return `${prefix}-${Date.now()}-${Math.random().toString(36).slice(2, 9)}`;
+}
+var DEFAULT_PILOT_WORKFLOWS = [{
+	id: "PILOT-DESIGN-V1",
+	name: "Design pilot",
+	category: "Design",
+	estimatedDays: 6,
+	stages: [
+		{
+			id: "stage-resources",
+			name: "Resources",
+			durationDays: 1,
+			tasks: ["Collect site plans and client references"]
+		},
+		{
+			id: "stage-design",
+			name: "Design",
+			durationDays: 3,
+			tasks: ["Prepare concept and review with client"]
+		},
+		{
+			id: "stage-delivery",
+			name: "Delivery",
+			durationDays: 2,
+			tasks: ["Deliver approved drawings"]
+		}
+	]
+}, {
+	id: "PILOT-PAINTING-V1",
+	name: "Painting pilot",
+	category: "Finishing",
+	estimatedDays: 6,
+	stages: [
+		{
+			id: "stage-paint-resources",
+			name: "Resources",
+			durationDays: 1,
+			tasks: ["Collect site photos and measurements"]
+		},
+		{
+			id: "stage-prep",
+			name: "Preparation",
+			durationDays: 2,
+			tasks: ["Prepare walls and approve colour sample"]
+		},
+		{
+			id: "stage-paint",
+			name: "Painting",
+			durationDays: 3,
+			tasks: ["Apply coats and inspect finish"]
+		}
+	]
+}];
+/**
+* Fetch available workflow templates (GET /api/{founder|employee}/workflows)
+*/
+async function fetchWorkflows(namespace = "founder", projectId = "") {
+	try {
+		const data = await get$2(projectId ? `/api/${namespace}/projects/${projectId}/workflows` : `/api/${namespace}/workflows`);
+		if (data.workflows && data.workflows.length > 0) return data.workflows;
+	} catch (err) {
+		if (err.status === 404 && !projectId) return DEFAULT_PILOT_WORKFLOWS;
+		throw err;
+	}
+	return projectId ? [] : DEFAULT_PILOT_WORKFLOWS;
+}
+/**
+* Assign client name and Telegram User ID (POST /api/founder/projects/:id/client)
+*/
+async function assignClient(projectId, { clientName, clientTelegramId = "" }) {
+	try {
+		return await post$2(`/api/founder/projects/${projectId}/client`, {
+			clientName: clientName.trim(),
+			clientTelegramId: clientTelegramId.trim()
+		});
+	} catch (err) {
+		if (err.status === 404) {
+			const res = await patch$1(`/api/founder/projects/${projectId}`, { clientName: clientName.trim() });
+			return { project: res.project || res };
+		}
+		throw err;
+	}
+}
+/**
+* Start project workflow pipeline (POST /api/founder/projects/:id/workflow/start)
+*/
+async function startWorkflow(projectId, { workflowId, startDate, assigneeId }) {
+	return await post$2(`/api/founder/projects/${projectId}/workflow/start`, {
+		workflowId,
+		startDate: startDate || void 0,
+		assigneeId: assigneeId || void 0
+	});
+}
+/**
+* Fetch complete project workspace (GET /api/{founder|employee}/projects/:id/workspace)
+*/
+async function fetchProjectWorkspace(projectId, namespace = "founder") {
+	return await get$2(`/api/${namespace}/projects/${projectId}/workspace`);
+}
+/**
+* List tasks for a project (GET /api/{founder|employee}/projects/:id/tasks)
+*/
+async function fetchTasks(projectId, namespace = "founder") {
+	return await get$2(`/api/${namespace}/projects/${projectId}/tasks`);
+}
+/**
+* Create task (POST /api/founder/projects/:id/tasks) - Founder only
+*/
+async function createTask(projectId, taskData) {
+	return await post$2(`/api/founder/projects/${projectId}/tasks`, {
+		title: taskData.title.trim(),
+		description: taskData.description ? taskData.description.trim() : "",
+		assigneeId: taskData.assigneeId !== void 0 ? taskData.assigneeId : void 0,
+		deadline: taskData.deadline || void 0,
+		stageId: taskData.stageId || void 0,
+		status: taskData.status || "Open"
+	});
+}
+/**
+* Update task (PATCH /api/{founder|employee}/tasks/:id)
+*/
+/**
+* Preview a founder timeline change (POST /api/founder/projects/:id/schedule/preview).
+* The bot checks dependencies against the Google Sheet and lists every task that would move.
+*/
+async function previewSchedule(projectId, moves, options = {}) {
+	return await post$2(`/api/founder/projects/${projectId}/schedule/preview`, {
+		moves,
+		...options
+	});
+}
+/**
+* Save a founder timeline change to the Google Sheet (POST /api/founder/projects/:id/schedule/apply).
+*/
+async function applySchedule(projectId, moves, options = {}) {
+	return await post$2(`/api/founder/projects/${projectId}/schedule/apply`, {
+		moves,
+		...options
+	});
+}
+async function updateTask(taskId, updates, namespace = "founder") {
+	return await patch$1(`/api/${namespace}/tasks/${taskId}`, updates);
+}
+/**
+* Delete task (DELETE /api/founder/tasks/:id) - Founder only soft delete
+*/
+async function deleteTask(taskId) {
+	return await del(`/api/founder/tasks/${taskId}`);
+}
+/**
+* Fetch task messages (GET /api/{founder|employee}/tasks/:id/messages?after=...&limit=100)
+*/
+async function fetchTaskMessages(taskId, after = "", limit = 100, namespace = "founder") {
+	const query = new URLSearchParams();
+	if (after) query.set("after", after);
+	if (limit) query.set("limit", String(limit));
+	return await get$2(`/api/${namespace}/tasks/${taskId}/messages${query.toString() ? `?${query.toString()}` : ""}`);
+}
+/**
+* Mark read cursor for task (POST /api/{founder|employee}/tasks/:id/read)
+*/
+async function markTaskRead(taskId, lastMessageId, namespace = "founder") {
+	if (!lastMessageId) return { ok: true };
+	return await post$2(`/api/${namespace}/tasks/${taskId}/read`, { lastMessageId });
+}
+/**
+* List client queries (GET /api/{founder|employee}/decision-requests)
+*/
+async function fetchDecisionRequests(namespace = "founder") {
+	return await get$2(`/api/${namespace}/decision-requests`);
+}
+/**
+* Add private internal comment (POST /api/{founder|employee}/decision-requests/:id/comment)
+*/
+async function addDecisionComment(requestId, text, namespace = "founder") {
+	return await post$2(`/api/${namespace}/decision-requests/${encodeURIComponent(requestId)}/comment`, { text: text.trim() });
+}
+/**
+* Reject query (POST /api/founder/decision-requests/:id/reject) - Founder only
+*/
+async function rejectDecisionRequest(requestId, reason) {
+	return await post$2(`/api/founder/decision-requests/${encodeURIComponent(requestId)}/reject`, { reason: reason.trim() });
+}
+/**
+* Convert query to task (POST /api/founder/decision-requests/:id/convert) - Founder only
+*/
+async function convertDecisionRequest(requestId, taskFields) {
+	return await post$2(`/api/founder/decision-requests/${encodeURIComponent(requestId)}/convert`, taskFields);
+}
+/**
+* Publish final reply to Telegram (POST /api/founder/decision-requests/:id/publish) - Founder only
+*/
+async function publishDecisionReply(requestId, { response, idempotencyKey }) {
+	const key = idempotencyKey || generateIdempotencyKey(`reply-${requestId}`);
+	return await post$2(`/api/founder/decision-requests/${encodeURIComponent(requestId)}/publish`, {
+		response: response.trim(),
+		idempotencyKey: key
+	});
+}
+/**
+* Authenticated media/attachment URL for Telegram photos & documents
+*/
+function getAttachmentUrl(requestId, index = 0, namespace = "founder") {
+	return `/api/${namespace}/decision-requests/${encodeURIComponent(requestId)}/attachments/${index}`;
+}
+/** Transcribe a voice note with the AI provider (POST /api/founder/decision-requests/:id/attachments/:index/transcript). Opt-in per studio. */
+async function transcribeVoiceNote(requestId, index) {
+	return await post$2(`/api/founder/decision-requests/${encodeURIComponent(requestId)}/attachments/${index}/transcript`, {});
+}
+/**
+* Remove project member (DELETE /api/founder/projects/:id/members/:memberId)
+*/
+async function removeProjectMember(projectId, memberId) {
+	return await del(`/api/founder/projects/${projectId}/members/${memberId}`);
+}
+/**
+* Disable employee account (POST /api/founder/employees/:employeeId/disable)
+*/
+/** Edit an employee's profile (PATCH /api/founder/employees/:id). */
+async function updateEmployee(employeeId, fields) {
+	return await request$1(`/api/founder/employees/${employeeId}`, {
+		method: "PATCH",
+		body: fields
+	});
+}
+/** Ask for an AI-suggested reply to a client query, built from project records (POST /api/founder/decision-requests/:id/suggest-reply). Sends nothing. */
+async function suggestDecisionReply(requestId, instruction = "", outcome = "") {
+	return await post$2(`/api/founder/decision-requests/${encodeURIComponent(requestId)}/suggest-reply`, {
+		...instruction ? { instruction } : {},
+		...outcome ? { outcome } : {}
+	});
+}
+async function enableEmployee(employeeId) {
+	return await post$2(`/api/founder/employees/${encodeURIComponent(employeeId)}/enable`, {});
+}
+async function disableEmployee(employeeId) {
+	return await post$2(`/api/founder/employees/${employeeId}/disable`, {});
+}
+/**
+* Founder-built plans: add one or more stages of six tasks (POST /api/founder/projects/:id/stages/preview|apply).
+* Pass { stage } or { stages: [...] }. The bot works out every date; preview writes nothing.
+*/
+async function previewStages(projectId, input) {
+	return await post$2(`/api/founder/projects/${projectId}/stages/preview`, input);
+}
+async function applyStages(projectId, input) {
+	return await post$2(`/api/founder/projects/${projectId}/stages/apply`, input);
+}
+/** Add one task inside a stage, after another task of it (POST .../stages/insert-task/preview|apply). */
+async function previewInsertTask(projectId, task) {
+	return await post$2(`/api/founder/projects/${projectId}/stages/insert-task/preview`, { task });
+}
+async function applyInsertTask(projectId, task) {
+	return await post$2(`/api/founder/projects/${projectId}/stages/insert-task/apply`, { task });
+}
+/** The founders' default plan (INTERIOR 1) as six-task stages, for review before creating it. */
+async function fetchDefaultPlan(projectId) {
+	return await get$2(`/api/founder/projects/${projectId}/default-plan`);
+}
+/**
+* Accept a query: link it to a task and delay/redo/complete it, or add a new stage for it.
+* target: { kind: 'task', taskId, action: { type, days } } | { kind: 'new-stage', stage, linkTaskKey }
+* Preview sends nothing. Confirming a decision sends its reviewed status update to the source query.
+*/
+async function previewAcceptDecision(requestId, target) {
+	return await post$2(`/api/founder/decision-requests/${encodeURIComponent(requestId)}/accept-preview`, { target });
+}
+async function acceptDecisionRequest(requestId, target, notificationText) {
+	return await post$2(`/api/founder/decision-requests/${encodeURIComponent(requestId)}/accept`, {
+		target,
+		notificationText
+	});
+}
+var previewTaskPlan = (taskId, input) => post$2(`/api/founder/tasks/${taskId}/plan/preview`, input);
+var applyTaskPlan = (taskId, input) => post$2(`/api/founder/tasks/${taskId}/plan/apply`, input);
+var renameWorkType = (projectId, stageId, input) => post$2(`/api/founder/projects/${projectId}/stages/${stageId}/rename/apply`, input);
+// frontend/src/features/birthday/BirthdayOverlay.jsx
+var RAYS = [
+	{
+		x: 91,
+		y: 249,
+		gx: 101,
+		gy: 230,
+		delay: 0
+	},
+	{
+		x: 1341,
+		y: 269,
+		delay: 120
+	},
+	{
+		x: 263,
+		y: 377,
+		delay: 260
+	},
+	{
+		x: 1209,
+		y: 352,
+		delay: 380
+	},
+	{
+		x: 401,
+		y: 518,
+		delay: 520
+	},
+	{
+		x: 1089,
+		y: 480,
+		delay: 640
+	}
+];
+var LEAVE_MS = 900;
+var AUDIO_URL = "/api/birthday/audio";
+var BARS = [
+	[
+		20,
+		26,
+		56
+	],
+	[
+		27,
+		29,
+		52
+	],
+	[
+		35,
+		30,
+		52
+	],
+	[
+		43,
+		26,
+		56
+	],
+	[
+		51,
+		30,
+		52
+	],
+	[
+		59,
+		27,
+		55
+	],
+	[
+		67,
+		24,
+		58
+	],
+	[
+		75,
+		30,
+		51
+	]
+];
+var blobUrl = (url) => fetch(url).then((res) => res.ok ? res.blob() : Promise.reject(new Error(url))).then((blob) => URL.createObjectURL(blob));
+function Layered({ className, children }) {
+	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
+		className,
+		children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+			className: "bday-glow",
+			"aria-hidden": "true",
+			children
+		}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+			className: "bday-face",
+			children
+		})]
+	});
+}
+function BirthdayOverlay() {
+	const [name, setName] = (0, import_react.useState)("");
+	(0, import_react.useEffect)(() => {
+		request$1(`/api/birthday${new URLSearchParams(window.location.search).has("birthday") ? "?replay=1" : ""}`).then((data) => setName(data.name || "")).catch(() => {});
+	}, []);
+	return name ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(BirthdaySequence, { name }) : null;
+}
+function BirthdaySequence({ name }) {
+	const [state, setState] = (0, import_react.useState)("open");
+	const button = (0, import_react.useRef)(null);
+	const player = (0, import_react.useRef)(null);
+	const [sound, setSound] = (0, import_react.useState)(false);
+	const [running, setRunning] = (0, import_react.useState)(false);
+	const startedAt = (0, import_react.useRef)(0);
+	(0, import_react.useEffect)(() => {
+		let alive = true;
+		let url;
+		const fallback = setTimeout(() => setRunning(true), 4e3);
+		blobUrl(AUDIO_URL).then((loaded) => {
+			url = loaded;
+			if (!alive) return URL.revokeObjectURL(url);
+			const audio = new Audio(url);
+			audio.onplay = () => setSound(true);
+			audio.onpause = () => setSound(false);
+			audio.addEventListener("playing", () => setRunning(true), { once: true });
+			player.current = audio;
+			return audio.play();
+		}).catch(() => setRunning(true));
+		return () => {
+			alive = false;
+			clearTimeout(fallback);
+			player.current?.pause();
+			if (url) URL.revokeObjectURL(url);
+		};
+	}, []);
+	(0, import_react.useEffect)(() => {
+		if (running) startedAt.current = performance.now();
+	}, [running]);
+	const toggleSound = () => {
+		const audio = player.current;
+		if (!audio) return;
+		if (sound) return audio.pause();
+		if (audio.currentTime === 0 && startedAt.current) audio.currentTime = (performance.now() - startedAt.current) / 1e3;
+		audio.play().catch(() => {});
+	};
+	(0, import_react.useEffect)(() => {
+		if (state !== "open") return void 0;
+		button.current?.focus({ preventScroll: true });
+		const onKey = (event) => event.key === "Escape" && setState("leaving");
+		window.addEventListener("keydown", onKey);
+		return () => window.removeEventListener("keydown", onKey);
+	}, [state]);
+	(0, import_react.useEffect)(() => {
+		if (state !== "leaving") return void 0;
+		request$1("/api/birthday/seen", { method: "POST" }).catch(() => {});
+		const audio = player.current;
+		const from = audio?.volume ?? 0;
+		let tick = 0;
+		const fade = setInterval(() => {
+			tick += 1;
+			if (audio) audio.volume = Math.max(0, from * (1 - tick / 18));
+		}, LEAVE_MS / 18);
+		const timer = setTimeout(() => setState("closed"), LEAVE_MS);
+		return () => {
+			clearTimeout(timer);
+			clearInterval(fade);
+		};
+	}, [state]);
+	if (state === "closed") return null;
+	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+		className: `bday${running ? " is-running" : ""}${state === "leaving" ? " is-leaving" : ""}`,
+		role: "dialog",
+		"aria-modal": "true",
+		"aria-labelledby": "bday-title",
+		children: [
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "bday-veil" }),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+				className: "bday-sky",
+				"aria-hidden": "true",
+				children: [
+					RAYS.map((ray, index) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
+						style: { "--d": `${ray.delay}ms` },
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("i", {
+							className: "bday-ray bday-ray-solid",
+							style: {
+								left: `${ray.x / 14.4}vw`,
+								top: `${ray.y / 9.19}vh`
+							}
+						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("i", {
+							className: "bday-ray bday-ray-curtain",
+							style: {
+								left: `${(ray.gx ?? ray.x) / 14.4}vw`,
+								top: `${(ray.gy ?? ray.y) / 9.19}vh`
+							}
+						})]
+					}, index)),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("i", { className: "bday-pool bday-pool-left" }),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("i", { className: "bday-pool bday-pool-right" })
+				]
+			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "bday-black" }),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+				className: "bday-stars",
+				"aria-hidden": "true"
+			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+				type: "button",
+				className: `bday-music${sound ? "" : " is-off"}`,
+				"aria-label": sound ? "Pause birthday music" : "Play birthday music",
+				title: sound ? "Pause music" : "Play music",
+				onClick: toggleSound,
+				children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("svg", {
+					width: "94",
+					height: "82",
+					viewBox: "0 0 94 82",
+					fill: "none",
+					"aria-hidden": "true",
+					children: [
+						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("defs", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("linearGradient", {
+							id: "bday-badge-edge",
+							x1: "47",
+							y1: "82",
+							x2: "47",
+							y2: "0",
+							gradientUnits: "userSpaceOnUse",
+							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("stop", { stopColor: "#373636" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("stop", {
+								offset: "1",
+								stopColor: "#B1B1B1"
+							})]
+						}), BARS.map(([x, top, bottom], i) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("linearGradient", {
+							id: `bday-bar-${i}`,
+							x1: x + .5,
+							y1: bottom,
+							x2: x + .5,
+							y2: top,
+							gradientUnits: "userSpaceOnUse",
+							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("stop", { stopColor: "#7F7F7F" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("stop", {
+								offset: "1",
+								stopColor: "#B1B1B1"
+							})]
+						}, i))] }),
+						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("rect", {
+							x: "0.5",
+							y: "0.5",
+							width: "93",
+							height: "81",
+							fill: "white",
+							fillOpacity: "0.1",
+							stroke: "url(#bday-badge-edge)"
+						}),
+						BARS.map(([x, top, bottom], i) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", {
+							className: "bday-bar",
+							d: `M${x} ${top}V${bottom}`,
+							stroke: `url(#bday-bar-${i})`,
+							style: { "--i": i }
+						}, i))
+					]
+				})
+			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+				className: "bday-content",
+				children: [
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+						className: "bday-date",
+						children: "It’s 27 November"
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("h2", {
+						id: "bday-title",
+						className: "bday-title",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Layered, {
+							className: "bday-line bday-line-1",
+							children: "Happy Birthday"
+						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Layered, {
+							className: "bday-line bday-line-2",
+							children: name
+						})]
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
+						className: "bday-note",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Layered, {
+							className: "bday-line bday-note-line",
+							children: "Approval pending: another year of being the nicest person on every call."
+						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Layered, {
+							className: "bday-line bday-note-line bday-note-punch",
+							children: "We’ve already approved it."
+						})]
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+						ref: button,
+						type: "button",
+						className: "bday-leave",
+						onClick: () => setState("leaving"),
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "Enough celebration, let’s get " }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+							className: "bday-leave-link",
+							children: "Back to work→"
+						})]
+					})
+				]
+			})
+		]
+	});
+}
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/clsx/dist/clsx.mjs
 function r(e) {
 	var t, f, n = "";
 	if ("string" == typeof e || "number" == typeof e) n += e;
@@ -13436,7 +14201,7 @@ function clsx() {
 	for (var e, t, f = 0, n = "", o = arguments.length; f < o; f++) (e = arguments[f]) && (t = r(e)) && (n && (n += " "), n += t);
 	return n;
 }
-// node_modules/class-variance-authority/dist/index.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/class-variance-authority/dist/index.mjs
 /**
 * Copyright 2022 Joe Bell. All rights reserved.
 *
@@ -13488,7 +14253,7 @@ var cva = (base, config) => (props) => {
 		] : acc;
 	}, []), props === null || props === void 0 ? void 0 : props.class, props === null || props === void 0 ? void 0 : props.className);
 };
-// node_modules/tailwind-merge/dist/bundle-mjs.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/tailwind-merge/dist/bundle-mjs.mjs
 /**
 * Concatenates two arrays faster than the array spread operator.
 */
@@ -16950,7 +17715,7 @@ var twMerge = /*#__PURE__*/ createTailwindMerge(getDefaultConfig);
 function cn$1(...inputs) {
 	return twMerge(clsx(inputs));
 }
-// node_modules/@radix-ui/react-compose-refs/dist/index.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/@radix-ui/react-compose-refs/dist/index.mjs
 var __defProp$27 = Object.defineProperty;
 var __name$27 = (target, value) => __defProp$27(target, "name", {
 	value,
@@ -16983,7 +17748,7 @@ function useComposedRefs(...refs) {
 	return import_react.useCallback(composeRefs(...refs), refs);
 }
 __name$27(useComposedRefs, "useComposedRefs");
-// node_modules/@radix-ui/react-slot/dist/index.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/@radix-ui/react-slot/dist/index.mjs
 var __defProp$26 = Object.defineProperty;
 var __name$26 = (target, value) => __defProp$26(target, "name", {
 	value,
@@ -17095,7 +17860,7 @@ var createSlottableError = /* @__PURE__ */ __name$26((ownerName) => {
 	return `${ownerName} failed to slot onto its \`Slottable\`. Expected \`Slottable\` to receive a single React element child.`;
 }, "createSlottableError");
 var use = import_react[" use ".trim().toString()];
-// node_modules/@radix-ui/react-primitive/dist/index.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/@radix-ui/react-primitive/dist/index.mjs
 var import_react_dom = /* @__PURE__ */ __toESM(require_react_dom(), 1);
 var __defProp$25 = Object.defineProperty;
 var __name$25 = (target, value) => __defProp$25(target, "name", {
@@ -17141,7 +17906,7 @@ function dispatchDiscreteCustomEvent(target, event) {
 	if (target) import_react_dom.flushSync(() => target.dispatchEvent(event));
 }
 __name$25(dispatchDiscreteCustomEvent, "dispatchDiscreteCustomEvent");
-// node_modules/@radix-ui/react-context/dist/index.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/@radix-ui/react-context/dist/index.mjs
 var __defProp$24 = Object.defineProperty;
 var __name$24 = (target, value) => __defProp$24(target, "name", {
 	value,
@@ -17242,7 +18007,7 @@ function composeContextScopes(...scopes) {
 	return createScope;
 }
 __name$24(composeContextScopes, "composeContextScopes");
-// node_modules/@radix-ui/react-collection/dist/index.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/@radix-ui/react-collection/dist/index.mjs
 var __defProp$23 = Object.defineProperty;
 var __name$23 = (target, value) => __defProp$23(target, "name", {
 	value,
@@ -17770,7 +18535,7 @@ function getChildListObserver(callback) {
 	});
 }
 __name$23(getChildListObserver, "getChildListObserver");
-// node_modules/@radix-ui/primitive/dist/index.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/@radix-ui/primitive/dist/index.mjs
 var __defProp$22 = Object.defineProperty;
 var __name$22 = (target, value) => __defProp$22(target, "name", {
 	value,
@@ -17812,9 +18577,9 @@ function isFrame(element) {
 	return element.tagName === "IFRAME";
 }
 __name$22(isFrame, "isFrame");
-// node_modules/@radix-ui/react-use-layout-effect/dist/index.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/@radix-ui/react-use-layout-effect/dist/index.mjs
 var useLayoutEffect2 = globalThis?.document ? import_react.useLayoutEffect : () => {};
-// node_modules/@radix-ui/react-use-effect-event/dist/index.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/@radix-ui/react-use-effect-event/dist/index.mjs
 var __defProp$21 = Object.defineProperty;
 var __name$21 = (target, value) => __defProp$21(target, "name", {
 	value,
@@ -17836,7 +18601,7 @@ function useEffectEvent(callback) {
 	return import_react.useMemo(() => ((...args) => ref.current?.(...args)), []);
 }
 __name$21(useEffectEvent, "useEffectEvent");
-// node_modules/@radix-ui/react-use-controllable-state/dist/index.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/@radix-ui/react-use-controllable-state/dist/index.mjs
 var __defProp$20 = Object.defineProperty;
 var __name$20 = (target, value) => __defProp$20(target, "name", {
 	value,
@@ -17849,16 +18614,7 @@ function useControllableState({ prop, defaultProp, onChange = /* @__PURE__ */ __
 		onChange
 	});
 	const isControlled = prop !== void 0;
-	const value = isControlled ? prop : uncontrolledProp;
-	{
-		const isControlledRef = import_react.useRef(prop !== void 0);
-		import_react.useEffect(() => {
-			const wasControlled = isControlledRef.current;
-			if (wasControlled !== isControlled) console.warn(`${caller} is changing from ${wasControlled ? "controlled" : "uncontrolled"} to ${isControlled ? "controlled" : "uncontrolled"}. Components should not switch from controlled to uncontrolled (or vice versa). Decide between using a controlled or uncontrolled value for the lifetime of the component.`);
-			isControlledRef.current = isControlled;
-		}, [isControlled, caller]);
-	}
-	return [value, import_react.useCallback((nextValue) => {
+	return [isControlled ? prop : uncontrolledProp, import_react.useCallback((nextValue) => {
 		if (isControlled) {
 			const value2 = isFunction(nextValue) ? nextValue(prop) : nextValue;
 			if (value2 !== prop) onChangeRef.current?.(value2);
@@ -17900,14 +18656,6 @@ function useControllableStateReducer(reducer, userArgs, initialArg, init) {
 	const { prop: controlledState, defaultProp, onChange: onChangeProp, caller } = userArgs;
 	const isControlled = controlledState !== void 0;
 	const onChange = useEffectEvent(onChangeProp);
-	{
-		const isControlledRef = import_react.useRef(controlledState !== void 0);
-		import_react.useEffect(() => {
-			const wasControlled = isControlledRef.current;
-			if (wasControlled !== isControlled) console.warn(`${caller} is changing from ${wasControlled ? "controlled" : "uncontrolled"} to ${isControlled ? "controlled" : "uncontrolled"}. Components should not switch from controlled to uncontrolled (or vice versa). Decide between using a controlled or uncontrolled value for the lifetime of the component.`);
-			isControlledRef.current = isControlled;
-		}, [isControlled, caller]);
-	}
 	const args = [{
 		...initialArg,
 		state: defaultProp
@@ -17954,7 +18702,7 @@ function useControllableStateReducer(reducer, userArgs, initialArg, init) {
 	return [state, dispatch];
 }
 __name$20(useControllableStateReducer, "useControllableStateReducer");
-// node_modules/@radix-ui/react-presence/dist/index.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/@radix-ui/react-presence/dist/index.mjs
 var __defProp$19 = Object.defineProperty;
 var __name$19 = (target, value) => __defProp$19(target, "name", {
 	value,
@@ -18095,7 +18843,7 @@ function getElementRef(element) {
 	return element.props.ref || element.ref;
 }
 __name$19(getElementRef, "getElementRef");
-// node_modules/@radix-ui/react-id/dist/index.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/@radix-ui/react-id/dist/index.mjs
 var __defProp$18 = Object.defineProperty;
 var __name$18 = (target, value) => __defProp$18(target, "name", {
 	value,
@@ -18103,15 +18851,15 @@ var __name$18 = (target, value) => __defProp$18(target, "name", {
 });
 var useReactId = import_react[" useId ".trim().toString()] || (() => void 0);
 var count$1 = 0;
-function useId$2(deterministicId) {
+function useId$1(deterministicId) {
 	const [id, setId] = import_react.useState(useReactId());
 	useLayoutEffect2(() => {
 		if (!deterministicId) setId((reactId) => reactId ?? String(count$1++));
 	}, [deterministicId]);
 	return deterministicId || (id ? `radix-${id}` : "");
 }
-__name$18(useId$2, "useId");
-// node_modules/@radix-ui/react-direction/dist/index.mjs
+__name$18(useId$1, "useId");
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/@radix-ui/react-direction/dist/index.mjs
 var __defProp$17 = Object.defineProperty;
 var __name$17 = (target, value) => __defProp$17(target, "name", {
 	value,
@@ -18123,7 +18871,7 @@ function useDirection(localDir) {
 	return localDir || globalDir || "ltr";
 }
 __name$17(useDirection, "useDirection");
-// node_modules/@radix-ui/react-use-callback-ref/dist/index.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/@radix-ui/react-use-callback-ref/dist/index.mjs
 var __defProp$16 = Object.defineProperty;
 var __name$16 = (target, value) => __defProp$16(target, "name", {
 	value,
@@ -18137,7 +18885,7 @@ function useCallbackRef$1(callback) {
 	return import_react.useMemo(() => ((...args) => callbackRef.current?.(...args)), []);
 }
 __name$16(useCallbackRef$1, "useCallbackRef");
-// node_modules/@radix-ui/react-dismissable-layer/dist/index.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/@radix-ui/react-dismissable-layer/dist/index.mjs
 var __defProp$15 = Object.defineProperty;
 var __name$15 = (target, value) => __defProp$15(target, "name", {
 	value,
@@ -18400,7 +19148,7 @@ function handleAndDispatchCustomEvent(name, handler, detail, { discrete }) {
 	else target.dispatchEvent(event);
 }
 __name$15(handleAndDispatchCustomEvent, "handleAndDispatchCustomEvent");
-// node_modules/@radix-ui/react-focus-scope/dist/index.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/@radix-ui/react-focus-scope/dist/index.mjs
 var __defProp$14 = Object.defineProperty;
 var __name$14 = (target, value) => __defProp$14(target, "name", {
 	value,
@@ -18605,7 +19353,7 @@ function removeLinks(items) {
 	return items.filter((item) => item.tagName !== "A");
 }
 __name$14(removeLinks, "removeLinks");
-// node_modules/@radix-ui/react-portal/dist/index.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/@radix-ui/react-portal/dist/index.mjs
 var __defProp$13 = Object.defineProperty;
 var __name$13 = (target, value) => __defProp$13(target, "name", {
 	value,
@@ -18621,7 +19369,7 @@ var Portal$1 = /* @__PURE__ */ import_react.forwardRef(/* @__PURE__ */ __name$13
 		ref: forwardedRef
 	}), container) : null;
 }, "Portal"));
-// node_modules/@radix-ui/react-focus-guards/dist/index.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/@radix-ui/react-focus-guards/dist/index.mjs
 var __defProp$12 = Object.defineProperty;
 var __name$12 = (target, value) => __defProp$12(target, "name", {
 	value,
@@ -18666,7 +19414,7 @@ function createFocusGuard() {
 	return element;
 }
 __name$12(createFocusGuard, "createFocusGuard");
-// node_modules/tslib/tslib.es6.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/tslib/tslib.es6.mjs
 var __assign = function() {
 	__assign = Object.assign || function __assign(t) {
 		for (var s, i = 1, n = arguments.length; i < n; i++) {
@@ -18694,7 +19442,7 @@ function __spreadArray(to, from, pack) {
 	}
 	return to.concat(ar || Array.prototype.slice.call(from));
 }
-// node_modules/react-remove-scroll-bar/dist/es2015/constants.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/react-remove-scroll-bar/dist/es2015/constants.js
 var zeroRightClassName = "right-scroll-bar-position";
 var fullWidthClassName = "width-before-scroll-bar";
 var noScrollbarsClassName = "with-scroll-bars-hidden";
@@ -18703,7 +19451,7 @@ var noScrollbarsClassName = "with-scroll-bars-hidden";
 * ! might be undefined ! use will fallback!
 */
 var removedBarSizeVariable = "--removed-body-scroll-bar-size";
-// node_modules/use-callback-ref/dist/es2015/assignRef.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/use-callback-ref/dist/es2015/assignRef.js
 /**
 * Assigns a value for a given ref, no matter of the ref format
 * @param {RefObject} ref - a callback function or ref object
@@ -18722,7 +19470,7 @@ function assignRef(ref, value) {
 	else if (ref) ref.current = value;
 	return ref;
 }
-// node_modules/use-callback-ref/dist/es2015/useRef.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/use-callback-ref/dist/es2015/useRef.js
 /**
 * creates a MutableRef with ref change callback
 * @param initialValue - initial ref value
@@ -18759,7 +19507,7 @@ function useCallbackRef(initialValue, callback) {
 	ref.callback = callback;
 	return ref.facade;
 }
-// node_modules/use-callback-ref/dist/es2015/useMergeRef.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/use-callback-ref/dist/es2015/useMergeRef.js
 var useIsomorphicLayoutEffect$1 = typeof window !== "undefined" ? import_react.useLayoutEffect : import_react.useEffect;
 var currentValues = /* @__PURE__ */ new WeakMap();
 /**
@@ -18799,7 +19547,7 @@ function useMergeRefs(refs, defaultValue) {
 	}, [refs]);
 	return callbackRef;
 }
-// node_modules/use-sidecar/dist/es2015/medium.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/use-sidecar/dist/es2015/medium.js
 function ItoI(a) {
 	return a;
 }
@@ -18878,7 +19626,7 @@ function createSidecarMedium(options) {
 	}, options);
 	return medium;
 }
-// node_modules/use-sidecar/dist/es2015/exports.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/use-sidecar/dist/es2015/exports.js
 var SideCar = function(_a) {
 	var sideCar = _a.sideCar, rest = __rest(_a, ["sideCar"]);
 	if (!sideCar) throw new Error("Sidecar: please provide `sideCar` property to import the right car");
@@ -18891,9 +19639,9 @@ function exportSidecar(medium, exported) {
 	medium.useMedium(exported);
 	return SideCar;
 }
-// node_modules/react-remove-scroll/dist/es2015/medium.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/react-remove-scroll/dist/es2015/medium.js
 var effectCar = createSidecarMedium();
-// node_modules/react-remove-scroll/dist/es2015/UI.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/react-remove-scroll/dist/es2015/UI.js
 var nothing = function() {};
 /**
 * Removes scrollbar from the page and contain the scroll within the Lock
@@ -18951,7 +19699,7 @@ RemoveScroll.classNames = {
 var getNonce = function() {
 	if (typeof __webpack_nonce__ !== "undefined") return __webpack_nonce__;
 };
-// node_modules/react-style-singleton/dist/es2015/singleton.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/react-style-singleton/dist/es2015/singleton.js
 function makeStyleTag() {
 	if (!document) return null;
 	var tag = document.createElement("style");
@@ -18989,7 +19737,7 @@ var stylesheetSingleton = function() {
 		}
 	};
 };
-// node_modules/react-style-singleton/dist/es2015/hook.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/react-style-singleton/dist/es2015/hook.js
 /**
 * creates a hook to control style singleton
 * @see {@link styleSingleton} for a safer component version
@@ -19010,7 +19758,7 @@ var styleHookSingleton = function() {
 		}, [styles && isDynamic]);
 	};
 };
-// node_modules/react-style-singleton/dist/es2015/component.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/react-style-singleton/dist/es2015/component.js
 /**
 * create a Component to add styles on demand
 * - styles are added when first instance is mounted
@@ -19026,7 +19774,7 @@ var styleSingleton = function() {
 	};
 	return Sheet;
 };
-// node_modules/react-remove-scroll-bar/dist/es2015/utils.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/react-remove-scroll-bar/dist/es2015/utils.js
 var zeroGap = {
 	left: 0,
 	top: 0,
@@ -19060,7 +19808,7 @@ var getGapWidth = function(gapMode) {
 		gap: Math.max(0, windowWidth - documentWidth + offsets[2] - offsets[0])
 	};
 };
-// node_modules/react-remove-scroll-bar/dist/es2015/component.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/react-remove-scroll-bar/dist/es2015/component.js
 var Style = styleSingleton();
 var lockAttribute = "data-scroll-locked";
 var getStyles = function(_a, allowRelative, gapMode, important) {
@@ -19097,7 +19845,7 @@ var RemoveScrollBar = function(_a) {
 	}, [gapMode]);
 	return import_react.createElement(Style, { styles: getStyles(gap, !noRelative, gapMode, !noImportant ? "!important" : "") });
 };
-// node_modules/react-remove-scroll/dist/es2015/aggresiveCapture.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/react-remove-scroll/dist/es2015/aggresiveCapture.js
 var passiveSupported = false;
 if (typeof window !== "undefined") try {
 	var options = Object.defineProperty({}, "passive", { get: function() {
@@ -19110,7 +19858,7 @@ if (typeof window !== "undefined") try {
 	passiveSupported = false;
 }
 var nonPassive = passiveSupported ? { passive: false } : false;
-// node_modules/react-remove-scroll/dist/es2015/handleScroll.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/react-remove-scroll/dist/es2015/handleScroll.js
 var alwaysContainsScroll = function(node) {
 	return node.tagName === "TEXTAREA";
 };
@@ -19192,7 +19940,7 @@ var handleScroll = function(axis, endTarget, event, sourceDelta, noOverscroll) {
 	else if (!isDeltaPositive && (noOverscroll && Math.abs(availableScrollTop) < 1 || !noOverscroll && -delta > availableScrollTop)) shouldCancelScroll = true;
 	return shouldCancelScroll;
 };
-// node_modules/react-remove-scroll/dist/es2015/SideEffect.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/react-remove-scroll/dist/es2015/SideEffect.js
 var getTouchXY = function(event) {
 	return "changedTouches" in event ? [event.changedTouches[0].clientX, event.changedTouches[0].clientY] : [0, 0];
 };
@@ -19346,9 +20094,9 @@ function getOutermostShadowParent(node) {
 	}
 	return shadowParent;
 }
-// node_modules/react-remove-scroll/dist/es2015/sidecar.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/react-remove-scroll/dist/es2015/sidecar.js
 var sidecar_default = exportSidecar(effectCar, RemoveScrollSideCar);
-// node_modules/react-remove-scroll/dist/es2015/Combination.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/react-remove-scroll/dist/es2015/Combination.js
 var ReactRemoveScroll = import_react.forwardRef(function(props, ref) {
 	return import_react.createElement(RemoveScroll, __assign({}, props, {
 		ref,
@@ -19356,7 +20104,7 @@ var ReactRemoveScroll = import_react.forwardRef(function(props, ref) {
 	}));
 });
 ReactRemoveScroll.classNames = RemoveScroll.classNames;
-// node_modules/aria-hidden/dist/es2015/index.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/aria-hidden/dist/es2015/index.js
 var getDefaultParent = function(originalTarget) {
 	if (typeof document === "undefined") return null;
 	return (Array.isArray(originalTarget) ? originalTarget[0] : originalTarget).ownerDocument.body;
@@ -19461,7 +20209,7 @@ var hideOthers = function(originalTarget, parentNode, markerName) {
 	targets.push.apply(targets, Array.from(activeParentNode.querySelectorAll("[aria-live], script")));
 	return applyAttributeToOthers(targets, activeParentNode, markerName, "aria-hidden");
 };
-// node_modules/@radix-ui/react-dialog/dist/index.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/@radix-ui/react-dialog/dist/index.mjs
 var __defProp$11 = Object.defineProperty;
 var __name$11 = (target, value) => __defProp$11(target, "name", {
 	value,
@@ -19486,9 +20234,9 @@ var Dialog$1 = /* @__PURE__ */ __name$11((props) => {
 		scope: __scopeDialog,
 		triggerRef,
 		contentRef,
-		contentId: useId$2(),
-		titleId: useId$2(),
-		descriptionId: useId$2(),
+		contentId: useId$1(),
+		titleId: useId$1(),
+		descriptionId: useId$1(),
 		titlePresent: titleCount > 0,
 		descriptionPresent: descriptionCount > 0,
 		setTitleCount,
@@ -19690,7 +20438,7 @@ function getState(open) {
 	return open ? "open" : "closed";
 }
 __name$11(getState, "getState");
-// node_modules/@radix-ui/react-avatar/dist/index.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/@radix-ui/react-avatar/dist/index.mjs
 var __defProp$10 = Object.defineProperty;
 var __name$10 = (target, value) => __defProp$10(target, "name", {
 	value,
@@ -19769,31 +20517,12 @@ function getImageLoadingStatus(image) {
 }
 __name$10(getImageLoadingStatus, "getImageLoadingStatus");
 function useImageCount() {
-	let state = STATIC_IMAGE_COUNT_STATE;
-	{
-		state = import_react.useState(0);
-		const [imageCount] = state;
-		const hasWarnedRef = import_react.useRef(false);
-		import_react.useEffect(() => {
-			if (imageCount > 1 && !hasWarnedRef.current) {
-				hasWarnedRef.current = true;
-				console.warn("Avatar: Only one `Avatar.Image` component should be rendered per `Avatar.Root`, but multiple were detected. This will lead to unexpected behavior.");
-			}
-		}, [imageCount]);
-	}
-	return state;
+	return STATIC_IMAGE_COUNT_STATE;
 }
 __name$10(useImageCount, "useImageCount");
-function useUpdateImageCount(setImageCount) {
-	import_react.useEffect(() => {
-		setImageCount((imageCount) => imageCount + 1);
-		return () => {
-			setImageCount((imageCount) => imageCount - 1);
-		};
-	}, [setImageCount]);
-}
+function useUpdateImageCount(setImageCount) {}
 __name$10(useUpdateImageCount, "useUpdateImageCount");
-// node_modules/@radix-ui/react-use-size/dist/index.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/@radix-ui/react-use-size/dist/index.mjs
 var __defProp$9 = Object.defineProperty;
 var __name$9 = (target, value) => __defProp$9(target, "name", {
 	value,
@@ -19834,7 +20563,7 @@ function useSize(element) {
 	return size;
 }
 __name$9(useSize, "useSize");
-// node_modules/@floating-ui/utils/dist/floating-ui.utils.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/@floating-ui/utils/dist/floating-ui.utils.mjs
 /**
 * Custom positioning reference element.
 * @see https://floating-ui.com/docs/virtual-elements
@@ -19962,7 +20691,7 @@ function rectToClientRect(rect) {
 		y
 	};
 }
-// node_modules/@floating-ui/core/dist/floating-ui.core.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/@floating-ui/core/dist/floating-ui.core.mjs
 function computeCoordsFromPlacement(_ref, placement, rtl) {
 	let { reference, floating } = _ref;
 	const sideAxis = getSideAxis(placement);
@@ -20502,7 +21231,7 @@ var size$1 = function(options) {
 		}
 	};
 };
-// node_modules/@floating-ui/utils/dist/floating-ui.utils.dom.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/@floating-ui/utils/dist/floating-ui.utils.dom.mjs
 function hasWindow() {
 	return typeof window !== "undefined";
 }
@@ -20614,7 +21343,7 @@ function getOverflowAncestors(node, list, traverseIframes) {
 function getFrameElement(win) {
 	return win.parent && Object.getPrototypeOf(win.parent) ? win.frameElement : null;
 }
-// node_modules/@floating-ui/dom/dist/floating-ui.dom.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/@floating-ui/dom/dist/floating-ui.dom.mjs
 function getCssDimensions(element) {
 	const css = getComputedStyle$1(element);
 	let width = parseFloat(css.width) || 0;
@@ -21147,7 +21876,7 @@ var computePosition = (reference, floating, options) => {
 		platform: platformWithCache
 	});
 };
-// node_modules/@floating-ui/react-dom/dist/floating-ui.react-dom.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/@floating-ui/react-dom/dist/floating-ui.react-dom.mjs
 var index$1 = typeof document !== "undefined" ? import_react.useLayoutEffect : function noop() {};
 function deepEqual(a, b) {
 	if (a === b) return true;
@@ -21460,7 +22189,7 @@ var arrow = (options, deps) => {
 		options: [options, deps]
 	};
 };
-// node_modules/@radix-ui/react-popper/dist/index.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/@radix-ui/react-popper/dist/index.mjs
 var __defProp$8 = Object.defineProperty;
 var __name$8 = (target, value) => __defProp$8(target, "name", {
 	value,
@@ -21684,7 +22413,7 @@ __name$8(getSideAndAlignFromPlacement, "getSideAndAlignFromPlacement");
 var Root2$2 = Popper;
 var Anchor = PopperAnchor;
 var Content$1 = PopperContent;
-// node_modules/@radix-ui/react-use-is-hydrated/dist/index.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/@radix-ui/react-use-is-hydrated/dist/index.mjs
 var __defProp$7 = Object.defineProperty;
 var __name$7 = (target, value) => __defProp$7(target, "name", {
 	value,
@@ -21712,7 +22441,7 @@ function useIsHydratedModern() {
 }
 __name$7(useIsHydratedModern, "useIsHydratedModern");
 var useIsHydrated2 = typeof useReactSyncExternalStore === "function" ? useIsHydratedModern : useIsHydrated;
-// node_modules/@radix-ui/react-roving-focus/dist/index.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/@radix-ui/react-roving-focus/dist/index.mjs
 var __defProp$6 = Object.defineProperty;
 var __name$6 = (target, value) => __defProp$6(target, "name", {
 	value,
@@ -21807,7 +22536,7 @@ var RovingFocusGroupImpl = /* @__PURE__ */ import_react.forwardRef(/* @__PURE__ 
 var ITEM_NAME$2 = "RovingFocusGroupItem";
 var RovingFocusGroupItem = /* @__PURE__ */ import_react.forwardRef(/* @__PURE__ */ __name$6(function RovingFocusGroupItem2(props, forwardedRef) {
 	const { __scopeRovingFocusGroup, focusable = true, active = false, tabStopId, children, ...itemProps } = props;
-	const autoId = useId$2();
+	const autoId = useId$1();
 	const id = tabStopId || autoId;
 	const context = useRovingFocusContext(ITEM_NAME$2, __scopeRovingFocusGroup);
 	const isCurrentTabStop = context.currentTabStopId === id;
@@ -21913,7 +22642,7 @@ function wrapArray$1(array, startIndex) {
 __name$6(wrapArray$1, "wrapArray");
 var Root$1 = RovingFocusGroup;
 var Item = RovingFocusGroupItem;
-// node_modules/@radix-ui/react-menu/dist/index.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/@radix-ui/react-menu/dist/index.mjs
 var __defProp$5 = Object.defineProperty;
 var __name$5 = (target, value) => __defProp$5(target, "name", {
 	value,
@@ -22374,7 +23103,7 @@ var Anchor2 = MenuAnchor;
 var Portal = MenuPortal;
 var Content2$1 = MenuContent;
 var Item2$1 = MenuItem;
-// node_modules/@radix-ui/react-dropdown-menu/dist/index.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/@radix-ui/react-dropdown-menu/dist/index.mjs
 var __defProp$4 = Object.defineProperty;
 var __name$4 = (target, value) => __defProp$4(target, "name", {
 	value,
@@ -22396,9 +23125,9 @@ var DropdownMenu = /* @__PURE__ */ __name$4((props) => {
 	});
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(DropdownMenuProvider, {
 		scope: __scopeDropdownMenu,
-		triggerId: useId$2(),
+		triggerId: useId$1(),
 		triggerRef,
-		contentId: useId$2(),
+		contentId: useId$1(),
 		open,
 		onOpenChange: setOpen,
 		onOpenToggle: import_react.useCallback(() => setOpen((prevOpen) => !prevOpen), [setOpen]),
@@ -22507,7 +23236,7 @@ var Trigger$1 = DropdownMenuTrigger;
 var Portal2 = DropdownMenuPortal;
 var Content2 = DropdownMenuContent;
 var Item2 = DropdownMenuItem;
-// node_modules/@radix-ui/react-separator/dist/index.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/@radix-ui/react-separator/dist/index.mjs
 var __defProp$3 = Object.defineProperty;
 var __name$3 = (target, value) => __defProp$3(target, "name", {
 	value,
@@ -22534,7 +23263,7 @@ function isValidOrientation(orientation) {
 }
 __name$3(isValidOrientation, "isValidOrientation");
 var Root = Separator$1;
-// node_modules/@radix-ui/react-tabs/dist/index.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/@radix-ui/react-tabs/dist/index.mjs
 var __defProp$2 = Object.defineProperty;
 var __name$2 = (target, value) => __defProp$2(target, "name", {
 	value,
@@ -22555,7 +23284,7 @@ var Tabs$1 = /* @__PURE__ */ import_react.forwardRef(/* @__PURE__ */ __name$2(fu
 	});
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(TabsProvider, {
 		scope: __scopeTabs,
-		baseId: useId$2(),
+		baseId: useId$1(),
 		value,
 		onValueChange: setValue,
 		orientation,
@@ -22671,7 +23400,7 @@ var Root2 = Tabs$1;
 var List = TabsList$1;
 var Trigger = TabsTrigger$1;
 var Content = TabsContent$1;
-// node_modules/@radix-ui/react-toggle/dist/index.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/@radix-ui/react-toggle/dist/index.mjs
 var __defProp$1 = Object.defineProperty;
 var __name$1 = (target, value) => __defProp$1(target, "name", {
 	value,
@@ -22698,7 +23427,7 @@ var Toggle = /* @__PURE__ */ import_react.forwardRef(/* @__PURE__ */ __name$1(fu
 		})
 	});
 }, "Toggle"));
-// node_modules/@radix-ui/react-toggle-group/dist/index.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/@radix-ui/react-toggle-group/dist/index.mjs
 var __defProp = Object.defineProperty;
 var __name = (target, value) => __defProp(target, "name", {
 	value,
@@ -22840,6 +23569,27 @@ var ToggleGroupItemImpl = /* @__PURE__ */ import_react.forwardRef(/* @__PURE__ *
 		}
 	});
 }, "ToggleGroupItemImpl"));
+// frontend/src/components/ui/badge.jsx
+var badgeVariants = cva("inline-flex w-fit max-w-full shrink-0 items-center justify-center gap-1 overflow-hidden rounded-full border border-transparent px-2 py-1 text-xs font-medium whitespace-nowrap transition-[color,box-shadow] focus-visible:border-ring aria-invalid:border-destructive [&>svg]:pointer-events-none [&>svg]:size-3", {
+	variants: { variant: {
+		default: "bg-primary text-primary-foreground [a&]:hover:bg-primary/90",
+		secondary: "bg-secondary text-secondary-foreground [a&]:hover:bg-secondary/90",
+		destructive: "bg-destructive text-white [a&]:hover:bg-destructive/90",
+		outline: "border-border text-foreground [a&]:hover:bg-accent [a&]:hover:text-accent-foreground",
+		ghost: "[a&]:hover:bg-accent [a&]:hover:text-accent-foreground",
+		link: "text-primary underline-offset-4 [a&]:hover:underline"
+	} },
+	defaultVariants: { variant: "default" }
+});
+function Badge({ className, variant = "default", asChild = false, ...props }) {
+	const Comp = asChild ? Slot$2 : "span";
+	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Comp, {
+		"data-slot": "badge",
+		"data-variant": variant,
+		className: cn$1(badgeVariants({ variant }), className),
+		...props
+	});
+}
 // frontend/src/components/ui/button.jsx
 var buttonVariants = cva("inline-flex shrink-0 items-center justify-center gap-2 rounded-md text-sm leading-label font-medium whitespace-nowrap transition-colors disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive [&_svg]:pointer-events-none [&_svg]:shrink-0 [&>svg]:mx-0 [&_svg:not([class*='size-'])]:size-4", {
 	variants: {
@@ -22952,352 +23702,6 @@ function DialogDescription({ className, ...props }) {
 		...props
 	});
 }
-// frontend/src/lib/api.js
-var ApiError = class extends Error {
-	constructor(message, status = 400, data = {}) {
-		super(message);
-		this.name = "ApiError";
-		this.status = status;
-		this.data = data;
-	}
-};
-/**
-* Core HTTP fetch wrapper with same-origin credentials and JSON payload support
-*/
-async function request$1(url, options = {}) {
-	const method = options.method || "GET";
-	const headers = {
-		Accept: "application/json",
-		...options.headers || {}
-	};
-	if (options.body && typeof options.body === "object" && !(options.body instanceof FormData)) {
-		headers["content-type"] = "application/json";
-		options.body = JSON.stringify(options.body);
-	}
-	const fetchOptions = {
-		credentials: "same-origin",
-		...options,
-		method,
-		headers
-	};
-	let response;
-	try {
-		response = await fetch(url, fetchOptions);
-	} catch (netErr) {
-		throw new ApiError(netErr.message || "Network connection failure. Please check your connection.", 0);
-	}
-	const data = (response.headers.get("content-type") || "").includes("application/json") ? await response.json().catch(() => ({})) : {};
-	if (!response.ok) {
-		const errorMsg = data.error || data.message || `Request failed with status ${response.status}`;
-		if (response.status === 401) {
-			if (!url.endsWith("/login") && !url.startsWith("/api/auth/") && typeof window !== "undefined") window.dispatchEvent(new CustomEvent("studio-iksha:unauthorized", { detail: { url } }));
-			throw new ApiError(errorMsg, 401, data);
-		}
-		if (response.status === 403) throw new ApiError(errorMsg || "Restricted action: You do not have permission to perform this update.", 403, data);
-		if (response.status === 404) throw new ApiError(errorMsg || "Record or access is no longer available in your workspace.", 404, data);
-		if (response.status === 409) throw new ApiError(errorMsg || "Conflict with current project or task state.", 409, data);
-		if (response.status === 429) throw new ApiError("Too many requests from this address. Please wait a moment before trying again.", 429, data);
-		if (response.status === 502) throw new ApiError(errorMsg || "Upstream delivery error from external service (Telegram/Bot).", 502, data);
-		throw new ApiError(errorMsg, response.status, data);
-	}
-	return data;
-}
-var get$2 = (url, options = {}) => request$1(url, {
-	method: "GET",
-	...options
-});
-var post$2 = (url, body, options = {}) => request$1(url, {
-	method: "POST",
-	body,
-	...options
-});
-var patch$1 = (url, body, options = {}) => request$1(url, {
-	method: "PATCH",
-	body,
-	...options
-});
-var del = (url, options = {}) => request$1(url, {
-	method: "DELETE",
-	...options
-});
-function generateIdempotencyKey(prefix = "reply") {
-	if (typeof crypto !== "undefined" && crypto.randomUUID) return `${prefix}-${crypto.randomUUID()}`;
-	return `${prefix}-${Date.now()}-${Math.random().toString(36).slice(2, 9)}`;
-}
-var DEFAULT_PILOT_WORKFLOWS = [{
-	id: "PILOT-DESIGN-V1",
-	name: "Design pilot",
-	category: "Design",
-	estimatedDays: 6,
-	stages: [
-		{
-			id: "stage-resources",
-			name: "Resources",
-			durationDays: 1,
-			tasks: ["Collect site plans and client references"]
-		},
-		{
-			id: "stage-design",
-			name: "Design",
-			durationDays: 3,
-			tasks: ["Prepare concept and review with client"]
-		},
-		{
-			id: "stage-delivery",
-			name: "Delivery",
-			durationDays: 2,
-			tasks: ["Deliver approved drawings"]
-		}
-	]
-}, {
-	id: "PILOT-PAINTING-V1",
-	name: "Painting pilot",
-	category: "Finishing",
-	estimatedDays: 6,
-	stages: [
-		{
-			id: "stage-paint-resources",
-			name: "Resources",
-			durationDays: 1,
-			tasks: ["Collect site photos and measurements"]
-		},
-		{
-			id: "stage-prep",
-			name: "Preparation",
-			durationDays: 2,
-			tasks: ["Prepare walls and approve colour sample"]
-		},
-		{
-			id: "stage-paint",
-			name: "Painting",
-			durationDays: 3,
-			tasks: ["Apply coats and inspect finish"]
-		}
-	]
-}];
-/**
-* Fetch available workflow templates (GET /api/{founder|employee}/workflows)
-*/
-async function fetchWorkflows(namespace = "founder", projectId = "") {
-	try {
-		const data = await get$2(projectId ? `/api/${namespace}/projects/${projectId}/workflows` : `/api/${namespace}/workflows`);
-		if (data.workflows && data.workflows.length > 0) return data.workflows;
-	} catch (err) {
-		if (err.status === 404 && !projectId) return DEFAULT_PILOT_WORKFLOWS;
-		throw err;
-	}
-	return projectId ? [] : DEFAULT_PILOT_WORKFLOWS;
-}
-/**
-* Assign client name and Telegram User ID (POST /api/founder/projects/:id/client)
-*/
-async function assignClient(projectId, { clientName, clientTelegramId = "" }) {
-	try {
-		return await post$2(`/api/founder/projects/${projectId}/client`, {
-			clientName: clientName.trim(),
-			clientTelegramId: clientTelegramId.trim()
-		});
-	} catch (err) {
-		if (err.status === 404) {
-			const res = await patch$1(`/api/founder/projects/${projectId}`, { clientName: clientName.trim() });
-			return { project: res.project || res };
-		}
-		throw err;
-	}
-}
-/**
-* Start project workflow pipeline (POST /api/founder/projects/:id/workflow/start)
-*/
-async function startWorkflow(projectId, { workflowId, startDate, assigneeId }) {
-	return await post$2(`/api/founder/projects/${projectId}/workflow/start`, {
-		workflowId,
-		startDate: startDate || void 0,
-		assigneeId: assigneeId || void 0
-	});
-}
-/**
-* Fetch complete project workspace (GET /api/{founder|employee}/projects/:id/workspace)
-*/
-async function fetchProjectWorkspace(projectId, namespace = "founder") {
-	return await get$2(`/api/${namespace}/projects/${projectId}/workspace`);
-}
-/**
-* List tasks for a project (GET /api/{founder|employee}/projects/:id/tasks)
-*/
-async function fetchTasks(projectId, namespace = "founder") {
-	return await get$2(`/api/${namespace}/projects/${projectId}/tasks`);
-}
-/**
-* Create task (POST /api/founder/projects/:id/tasks) - Founder only
-*/
-async function createTask(projectId, taskData) {
-	return await post$2(`/api/founder/projects/${projectId}/tasks`, {
-		title: taskData.title.trim(),
-		description: taskData.description ? taskData.description.trim() : "",
-		assigneeId: taskData.assigneeId !== void 0 ? taskData.assigneeId : void 0,
-		deadline: taskData.deadline || void 0,
-		stageId: taskData.stageId || void 0,
-		status: taskData.status || "Open"
-	});
-}
-/**
-* Update task (PATCH /api/{founder|employee}/tasks/:id)
-*/
-/**
-* Preview a founder timeline change (POST /api/founder/projects/:id/schedule/preview).
-* The bot checks dependencies against the Google Sheet and lists every task that would move.
-*/
-async function previewSchedule(projectId, moves, options = {}) {
-	return await post$2(`/api/founder/projects/${projectId}/schedule/preview`, {
-		moves,
-		...options
-	});
-}
-/**
-* Save a founder timeline change to the Google Sheet (POST /api/founder/projects/:id/schedule/apply).
-*/
-async function applySchedule(projectId, moves, options = {}) {
-	return await post$2(`/api/founder/projects/${projectId}/schedule/apply`, {
-		moves,
-		...options
-	});
-}
-async function updateTask(taskId, updates, namespace = "founder") {
-	return await patch$1(`/api/${namespace}/tasks/${taskId}`, updates);
-}
-/**
-* Delete task (DELETE /api/founder/tasks/:id) - Founder only soft delete
-*/
-async function deleteTask(taskId) {
-	return await del(`/api/founder/tasks/${taskId}`);
-}
-/**
-* Fetch task messages (GET /api/{founder|employee}/tasks/:id/messages?after=...&limit=100)
-*/
-async function fetchTaskMessages(taskId, after = "", limit = 100, namespace = "founder") {
-	const query = new URLSearchParams();
-	if (after) query.set("after", after);
-	if (limit) query.set("limit", String(limit));
-	return await get$2(`/api/${namespace}/tasks/${taskId}/messages${query.toString() ? `?${query.toString()}` : ""}`);
-}
-/**
-* Mark read cursor for task (POST /api/{founder|employee}/tasks/:id/read)
-*/
-async function markTaskRead(taskId, lastMessageId, namespace = "founder") {
-	if (!lastMessageId) return { ok: true };
-	return await post$2(`/api/${namespace}/tasks/${taskId}/read`, { lastMessageId });
-}
-/**
-* List client queries (GET /api/{founder|employee}/decision-requests)
-*/
-async function fetchDecisionRequests(namespace = "founder") {
-	return await get$2(`/api/${namespace}/decision-requests`);
-}
-/**
-* Add private internal comment (POST /api/{founder|employee}/decision-requests/:id/comment)
-*/
-async function addDecisionComment(requestId, text, namespace = "founder") {
-	return await post$2(`/api/${namespace}/decision-requests/${encodeURIComponent(requestId)}/comment`, { text: text.trim() });
-}
-/**
-* Reject query (POST /api/founder/decision-requests/:id/reject) - Founder only
-*/
-async function rejectDecisionRequest(requestId, reason) {
-	return await post$2(`/api/founder/decision-requests/${encodeURIComponent(requestId)}/reject`, { reason: reason.trim() });
-}
-/**
-* Convert query to task (POST /api/founder/decision-requests/:id/convert) - Founder only
-*/
-async function convertDecisionRequest(requestId, taskFields) {
-	return await post$2(`/api/founder/decision-requests/${encodeURIComponent(requestId)}/convert`, taskFields);
-}
-/**
-* Publish final reply to Telegram (POST /api/founder/decision-requests/:id/publish) - Founder only
-*/
-async function publishDecisionReply(requestId, { response, idempotencyKey }) {
-	const key = idempotencyKey || generateIdempotencyKey(`reply-${requestId}`);
-	return await post$2(`/api/founder/decision-requests/${encodeURIComponent(requestId)}/publish`, {
-		response: response.trim(),
-		idempotencyKey: key
-	});
-}
-/**
-* Authenticated media/attachment URL for Telegram photos & documents
-*/
-function getAttachmentUrl(requestId, index = 0, namespace = "founder") {
-	return `/api/${namespace}/decision-requests/${encodeURIComponent(requestId)}/attachments/${index}`;
-}
-/** Transcribe a voice note with the AI provider (POST /api/founder/decision-requests/:id/attachments/:index/transcript). Opt-in per studio. */
-async function transcribeVoiceNote(requestId, index) {
-	return await post$2(`/api/founder/decision-requests/${encodeURIComponent(requestId)}/attachments/${index}/transcript`, {});
-}
-/**
-* Remove project member (DELETE /api/founder/projects/:id/members/:memberId)
-*/
-async function removeProjectMember(projectId, memberId) {
-	return await del(`/api/founder/projects/${projectId}/members/${memberId}`);
-}
-/**
-* Disable employee account (POST /api/founder/employees/:employeeId/disable)
-*/
-/** Edit an employee's profile (PATCH /api/founder/employees/:id). */
-async function updateEmployee(employeeId, fields) {
-	return await request$1(`/api/founder/employees/${employeeId}`, {
-		method: "PATCH",
-		body: fields
-	});
-}
-/** Ask for an AI-suggested reply to a client query, built from project records (POST /api/founder/decision-requests/:id/suggest-reply). Sends nothing. */
-async function suggestDecisionReply(requestId, instruction = "", outcome = "") {
-	return await post$2(`/api/founder/decision-requests/${encodeURIComponent(requestId)}/suggest-reply`, {
-		...instruction ? { instruction } : {},
-		...outcome ? { outcome } : {}
-	});
-}
-async function enableEmployee(employeeId) {
-	return await post$2(`/api/founder/employees/${encodeURIComponent(employeeId)}/enable`, {});
-}
-async function disableEmployee(employeeId) {
-	return await post$2(`/api/founder/employees/${employeeId}/disable`, {});
-}
-/**
-* Founder-built plans: add one or more stages of six tasks (POST /api/founder/projects/:id/stages/preview|apply).
-* Pass { stage } or { stages: [...] }. The bot works out every date; preview writes nothing.
-*/
-async function previewStages(projectId, input) {
-	return await post$2(`/api/founder/projects/${projectId}/stages/preview`, input);
-}
-async function applyStages(projectId, input) {
-	return await post$2(`/api/founder/projects/${projectId}/stages/apply`, input);
-}
-/** Add one task inside a stage, after another task of it (POST .../stages/insert-task/preview|apply). */
-async function previewInsertTask(projectId, task) {
-	return await post$2(`/api/founder/projects/${projectId}/stages/insert-task/preview`, { task });
-}
-async function applyInsertTask(projectId, task) {
-	return await post$2(`/api/founder/projects/${projectId}/stages/insert-task/apply`, { task });
-}
-/** The founders' default plan (INTERIOR 1) as six-task stages, for review before creating it. */
-async function fetchDefaultPlan(projectId) {
-	return await get$2(`/api/founder/projects/${projectId}/default-plan`);
-}
-/**
-* Accept a query: link it to a task and delay/redo/complete it, or add a new stage for it.
-* target: { kind: 'task', taskId, action: { type, days } } | { kind: 'new-stage', stage, linkTaskKey }
-* Preview sends nothing. Confirming a decision sends its reviewed status update to the source query.
-*/
-async function previewAcceptDecision(requestId, target) {
-	return await post$2(`/api/founder/decision-requests/${encodeURIComponent(requestId)}/accept-preview`, { target });
-}
-async function acceptDecisionRequest(requestId, target, notificationText) {
-	return await post$2(`/api/founder/decision-requests/${encodeURIComponent(requestId)}/accept`, {
-		target,
-		notificationText
-	});
-}
-var previewTaskPlan = (taskId, input) => post$2(`/api/founder/tasks/${taskId}/plan/preview`, input);
-var applyTaskPlan = (taskId, input) => post$2(`/api/founder/tasks/${taskId}/plan/apply`, input);
-var renameWorkType = (projectId, stageId, input) => post$2(`/api/founder/projects/${projectId}/stages/${stageId}/rename/apply`, input);
 // frontend/src/components/ui/input.jsx
 function Input({ className, type, ...props }) {
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
@@ -23631,27 +24035,6 @@ function AvatarFallback({ className, ...props }) {
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(AvatarFallback$1, {
 		"data-slot": "avatar-fallback",
 		className: cn$1("flex size-full items-center justify-center rounded-full bg-muted text-sm text-muted-foreground group-data-[size=sm]/avatar:text-xs", className),
-		...props
-	});
-}
-// frontend/src/components/ui/badge.jsx
-var badgeVariants = cva("inline-flex w-fit max-w-full shrink-0 items-center justify-center gap-1 overflow-hidden rounded-full border border-transparent px-2 py-1 text-xs font-medium whitespace-nowrap transition-[color,box-shadow] focus-visible:border-ring aria-invalid:border-destructive [&>svg]:pointer-events-none [&>svg]:size-3", {
-	variants: { variant: {
-		default: "bg-primary text-primary-foreground [a&]:hover:bg-primary/90",
-		secondary: "bg-secondary text-secondary-foreground [a&]:hover:bg-secondary/90",
-		destructive: "bg-destructive text-white [a&]:hover:bg-destructive/90",
-		outline: "border-border text-foreground [a&]:hover:bg-accent [a&]:hover:text-accent-foreground",
-		ghost: "[a&]:hover:bg-accent [a&]:hover:text-accent-foreground",
-		link: "text-primary underline-offset-4 [a&]:hover:underline"
-	} },
-	defaultVariants: { variant: "default" }
-});
-function Badge({ className, variant = "default", asChild = false, ...props }) {
-	const Comp = asChild ? Slot$2 : "span";
-	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Comp, {
-		"data-slot": "badge",
-		"data-variant": variant,
-		className: cn$1(badgeVariants({ variant }), className),
 		...props
 	});
 }
@@ -24852,7 +25235,7 @@ function TaskThreadDrawer({ task: initialTask, project, open, onOpenChange, onTa
 									/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 										className: "task-thread-discussion-heading",
 										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("h3", { children: [
-											/* @__PURE__ */ (0, import_jsx_runtime.jsx)(MessageSquare, {}),
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)(MessageSquare$1, {}),
 											" Discussion (",
 											messages.length,
 											cursor ? "+" : "",
@@ -25107,6 +25490,196 @@ function TaskThreadDrawer({ task: initialTask, project, open, onOpenChange, onTa
 		})
 	] });
 }
+// frontend/src/features/queries/lib/queryStatus.js
+var needsQueryAttention = (request) => request.requestType !== "Message" && !request.decisionStatus && ![
+	"On hold",
+	"Done",
+	"Rejected",
+	"Published",
+	"Approved"
+].includes(request.status);
+var INBOX_TABS = [
+	{
+		value: "action",
+		label: "Needs action"
+	},
+	{
+		value: "waiting",
+		label: "Waiting for context"
+	},
+	{
+		value: "handled",
+		label: "Handled"
+	},
+	{
+		value: "group",
+		label: "Group messages"
+	},
+	{
+		value: "all",
+		label: "All"
+	}
+];
+var queryInboxTab = (request) => {
+	if (request.status === "On hold") return "waiting";
+	if (needsQueryAttention(request)) return "action";
+	const decided = Boolean(request.decisionStatus) || [
+		"Done",
+		"Rejected",
+		"Published",
+		"Approved"
+	].includes(request.status);
+	return request.requestType === "Message" && !decided ? "group" : "handled";
+};
+var queryStatusLabel = (request) => request.requestType === "Message" ? "Group message" : request.status === "On hold" ? "Waiting for more context" : request.status;
+// frontend/src/features/today/lib/todaySummary.js
+var DAY_MS = 864e5;
+function studioDateKey(value, timeZone = STUDIO_TIME_ZONE) {
+	if (!value) return "";
+	const date = value instanceof Date ? value : new Date(value);
+	if (!Number.isFinite(date.getTime())) return "";
+	return new Intl.DateTimeFormat("en-CA", {
+		timeZone,
+		year: "numeric",
+		month: "2-digit",
+		day: "2-digit"
+	}).format(date);
+}
+function dayGreeting(now = /* @__PURE__ */ new Date(), timeZone = STUDIO_TIME_ZONE) {
+	const hour = Number(new Intl.DateTimeFormat("en-GB", {
+		timeZone,
+		hour: "numeric",
+		hourCycle: "h23"
+	}).format(now));
+	if (hour < 12) return "Good morning";
+	if (hour < 17) return "Good afternoon";
+	return "Good evening";
+}
+function firstName(fullName = "") {
+	return String(fullName).trim().split(/\s+/).filter(Boolean)[0] || "";
+}
+function partitionMeetings(meetings = [], now = /* @__PURE__ */ new Date(), timeZone = STUDIO_TIME_ZONE) {
+	const todayKey = studioDateKey(now, timeZone);
+	const tomorrowKey = studioDateKey(new Date(now.getTime() + DAY_MS), timeZone);
+	const scheduled = [...meetings].filter((m) => m.status === "Scheduled").sort((a, b) => String(a.startsAt).localeCompare(String(b.startsAt)));
+	const today = [];
+	const tomorrow = [];
+	const upcoming = [];
+	const past = [];
+	for (const meeting of scheduled) {
+		const key = studioDateKey(meeting.startsAt, timeZone);
+		if (!key) continue;
+		if (key < todayKey) past.push(meeting);
+		else if (key === todayKey) today.push(meeting);
+		else if (key === tomorrowKey) tomorrow.push(meeting);
+		else upcoming.push(meeting);
+	}
+	return {
+		today,
+		tomorrow,
+		upcoming,
+		past: past.reverse(),
+		nextUpcoming: tomorrow[0] || upcoming[0] || null
+	};
+}
+function summarizeWorkQueue(tasks = []) {
+	const resolveStatus = (task) => task.statusState || taskStatus(task, { stage: task.project?.stages?.find((stage) => stage.id === task.stageId) });
+	const nowTasks = [];
+	let overdue = 0;
+	let approvals = 0;
+	let blocked = 0;
+	for (const task of tasks) {
+		const status = resolveStatus(task);
+		if (status.key === "upcoming") continue;
+		if (status.overdue) overdue += 1;
+		if (status.key === "waiting") approvals += 1;
+		if (status.key === "blocked") blocked += 1;
+		nowTasks.push({
+			task,
+			status
+		});
+	}
+	const priorityRank = ({ status }) => {
+		if (status.overdue) return 0;
+		if (status.key === "waiting") return 1;
+		if (status.key === "blocked") return 2;
+		return 3;
+	};
+	nowTasks.sort((a, b) => priorityRank(a) - priorityRank(b) || String(a.task.deadline || "9999").localeCompare(String(b.task.deadline || "9999")));
+	return {
+		total: nowTasks.length,
+		overdue,
+		approvals,
+		blocked,
+		urgentCount: overdue + approvals + blocked,
+		top: nowTasks.slice(0, 3).map(({ task, status }) => ({
+			task,
+			status
+		}))
+	};
+}
+function summarizeQueries(requests = [], projects = [], now = Date.now()) {
+	const openIds = new Set(projects.filter((p) => !["Completed", "Abandoned"].includes(p.status)).map((p) => p.id));
+	const projectNames = new Map(projects.map((p) => [p.id, p.name]));
+	const pending = requests.filter((req) => needsQueryAttention(req) && (!req.projectId || openIds.has(req.projectId)));
+	let over72h = 0;
+	let over24h = 0;
+	let fresh = 0;
+	for (const item of pending) {
+		const hours = (now - Date.parse(item.createdAt)) / 36e5;
+		if (hours >= 72) over72h += 1;
+		else if (hours >= 24) over24h += 1;
+		else fresh += 1;
+	}
+	const prioritized = [...pending].sort((a, b) => Date.parse(a.createdAt) - Date.parse(b.createdAt));
+	return {
+		total: pending.length,
+		over72h,
+		over24h,
+		fresh,
+		top: prioritized.slice(0, 2).map((item) => ({
+			...item,
+			projectName: projectNames.get(item.projectId) || "Project"
+		}))
+	};
+}
+function buildRecentActivity({ projects = [], decisionRequests = [], chatMessagesByProject = {}, limit = 5 }) {
+	const projectMap = new Map(projects.map((p) => [p.id, p]));
+	const openProjectIds = new Set(projects.filter((p) => !["Completed", "Abandoned"].includes(p.status)).map((p) => p.id));
+	const items = [];
+	for (const [projectId, messages] of Object.entries(chatMessagesByProject)) {
+		const project = projectMap.get(projectId);
+		if (!project || !Array.isArray(messages) || !messages.length) continue;
+		const latest = messages[messages.length - 1];
+		if (!latest?.at) continue;
+		items.push({
+			id: `chat-${projectId}-${latest.id || latest.at}`,
+			kind: "chat",
+			projectId,
+			projectName: project.name,
+			sender: latest.senderName || "Team",
+			snippet: latest.text || "",
+			at: latest.at
+		});
+	}
+	for (const req of decisionRequests) {
+		if (req.projectId && !openProjectIds.has(req.projectId)) continue;
+		const project = projectMap.get(req.projectId);
+		const snippet = req.originalMessage || req.context || (req.attachments?.length ? "Shared an attachment" : "");
+		if (!req.createdAt) continue;
+		items.push({
+			id: `query-${req.id}`,
+			kind: "query",
+			queryId: req.id,
+			projectId: req.projectId,
+			projectName: project?.name || "Client query",
+			sender: req.originalSenderName || "Client",
+			snippet,
+			at: req.createdAt
+		});
+	}
+	return items.sort((a, b) => Date.parse(b.at) - Date.parse(a.at)).slice(0, limit);
+}
 // frontend/src/lib/navigation.js
 var eventName = "iksha:navigation";
 var fields = {
@@ -25118,6 +25691,7 @@ var fields = {
 	conversationId: "conversation"
 };
 var sections = /* @__PURE__ */ new Set([
+	"today",
 	"actions",
 	"projects",
 	"groups",
@@ -25126,7 +25700,7 @@ var sections = /* @__PURE__ */ new Set([
 	"chats",
 	"assistant",
 	"employees",
-	"activity",
+	"drive",
 	"trash"
 ]);
 var tabs = /* @__PURE__ */ new Set([
@@ -25142,9 +25716,15 @@ var tabs = /* @__PURE__ */ new Set([
 ]);
 var founderSections = [
 	{
+		id: "today",
+		label: "Today",
+		phone: "Today",
+		group: "main",
+		mobileOnly: true
+	},
+	{
 		id: "actions",
 		label: "Actions needed",
-		phone: "Actions",
 		group: "main"
 	},
 	{
@@ -25161,6 +25741,7 @@ var founderSections = [
 	{
 		id: "chats",
 		label: "Project chats",
+		phone: "Chats",
 		group: "main"
 	},
 	{
@@ -25185,8 +25766,8 @@ var founderSections = [
 		group: "workspace"
 	},
 	{
-		id: "activity",
-		label: "Activity",
+		id: "drive",
+		label: "Google Drive",
 		group: "workspace"
 	},
 	{
@@ -25334,41 +25915,36 @@ function MeetingsView({ namespace = "founder", projectId = "", onOpenTask, embed
 			setError(problem.message);
 		}
 	};
-	const visible = meetings.filter((meeting) => history || meeting.status === "Scheduled");
-	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("section", {
-		className: "space-y-4",
-		children: [
-			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-				className: "flex flex-wrap items-center justify-between gap-3",
-				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Heading, { children: "Meetings" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
-					className: "text-xs text-muted-foreground",
-					children: namespace === "employee" ? "Scheduled visits and reviews for your projects." : "Open a task and choose Schedule meeting to arrange a visit or review."
-				})] }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
-					variant: "outline",
-					size: "sm",
-					onClick: load,
-					children: "Refresh"
-				})]
-			}),
-			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("label", {
-				className: "flex gap-2 text-sm",
-				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
-					type: "checkbox",
-					checked: history,
-					onChange: (e) => setHistory(e.target.checked)
-				}), "Include completed and cancelled meetings"]
-			}),
-			error && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
-				role: "alert",
-				className: "text-sm text-destructive",
-				children: error
-			}),
-			visible.map((meeting) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("article", {
-				className: "space-y-3 card-box bg-card",
-				children: [
-					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-						className: "flex flex-wrap justify-between gap-2",
-						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [
+	const scheduledGroups = partitionMeetings(meetings);
+	const upcomingSections = [
+		{
+			key: "today",
+			label: "Today",
+			rows: scheduledGroups.today
+		},
+		{
+			key: "tomorrow",
+			label: "Tomorrow",
+			rows: scheduledGroups.tomorrow
+		},
+		{
+			key: "upcoming",
+			label: "Upcoming",
+			rows: scheduledGroups.upcoming
+		}
+	].filter((group) => group.rows.length > 0);
+	const closedMeetings = history ? [...meetings].filter((meeting) => meeting.status !== "Scheduled").reverse() : [];
+	const hasVisibleMeetings = upcomingSections.length > 0 || scheduledGroups.past.length > 0 || closedMeetings.length > 0;
+	const renderMeetingCard = (meeting) => {
+		const isPastTime = meeting.status === "Scheduled" && Date.parse(meeting.startsAt) < Date.now();
+		return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("article", {
+			className: "space-y-3 card-box bg-card",
+			children: [
+				/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+					className: "flex flex-wrap items-start justify-between gap-2",
+					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+						className: "min-w-0",
+						children: [
 							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
 								className: "text-xs text-primary",
 								children: [
@@ -25389,81 +25965,153 @@ function MeetingsView({ namespace = "founder", projectId = "", onOpenTask, embed
 								className: "text-xs text-muted-foreground",
 								children: meeting.location || "Location to be confirmed"
 							})
-						] }), Date.parse(meeting.startsAt) < Date.now() && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "Past" })]
-					}),
-					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
-						className: "text-xs",
-						children: ["Attendees: ", meeting.attendees.map((row) => row.name).join(", ")]
-					}),
-					meeting.attendees.some((row) => !row.connected) && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
-						className: "text-xs text-warning",
-						children: [
-							meeting.attendees.filter((row) => !row.connected).map((row) => row.name).join(", "),
-							": personal Telegram unavailable",
-							meeting.groupFallback ? "; group fallback enabled" : "; group fallback off",
-							"."
 						]
-					}),
-					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-						className: "flex flex-wrap gap-2",
-						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
+					}), isPastTime && /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Badge, {
+						variant: "secondary",
+						children: "Past"
+					})]
+				}),
+				/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
+					className: "text-xs",
+					children: ["Attendees: ", meeting.attendees.map((row) => row.name).join(", ")]
+				}),
+				meeting.attendees.some((row) => !row.connected) && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
+					className: "text-xs text-warning",
+					children: [
+						meeting.attendees.filter((row) => !row.connected).map((row) => row.name).join(", "),
+						": personal Telegram unavailable",
+						meeting.groupFallback ? "; group fallback enabled" : "; group fallback off",
+						"."
+					]
+				}),
+				/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+					className: "flex flex-wrap gap-2",
+					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
+						variant: "outline",
+						size: "sm",
+						onClick: () => openTask(meeting),
+						children: "Open task"
+					}), namespace === "founder" && meeting.status === "Scheduled" && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(import_jsx_runtime.Fragment, { children: [
+						/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
 							variant: "outline",
 							size: "sm",
-							onClick: () => openTask(meeting),
-							children: "Open task"
-						}), namespace === "founder" && meeting.status === "Scheduled" && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(import_jsx_runtime.Fragment, { children: [
-							/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
-								variant: "outline",
-								size: "sm",
-								onClick: () => setEdit(meeting),
-								children: "Edit"
+							onClick: () => setEdit(meeting),
+							children: "Edit"
+						}),
+						/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
+							variant: "outline",
+							size: "sm",
+							onClick: () => setAction({
+								meeting,
+								status: "Completed"
 							}),
-							/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
-								variant: "outline",
-								size: "sm",
-								onClick: () => setAction({
-									meeting,
-									status: "Completed"
-								}),
-								children: "Mark meeting complete"
+							children: "Mark meeting complete"
+						}),
+						/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
+							variant: "outline",
+							size: "sm",
+							onClick: () => setAction({
+								meeting,
+								status: "Cancelled"
 							}),
-							/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
-								variant: "outline",
-								size: "sm",
-								onClick: () => setAction({
-									meeting,
-									status: "Cancelled"
-								}),
-								children: "Cancel meeting"
-							})
-						] })]
-					}),
-					namespace === "founder" && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("details", {
-						className: "card-box",
-						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("summary", {
+							children: "Cancel meeting"
+						})
+					] })]
+				}),
+				namespace === "founder" && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("details", {
+					className: "card-box",
+					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("summary", {
+						className: "text-xs",
+						children: ["Notification history · ", meeting.deliveries.length]
+					}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+						className: "max-h-52 overflow-y-auto space-y-1 pt-2",
+						children: meeting.deliveries.slice().reverse().map((row) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
 							className: "text-xs",
-							children: ["Notification history · ", meeting.deliveries.length]
-						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-							className: "max-h-52 overflow-y-auto space-y-1 pt-2",
-							children: meeting.deliveries.slice().reverse().map((row) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
-								className: "text-xs",
-								children: [
-									meeting.attendees.find((person) => person.id === row.attendeeId)?.name || row.attendeeId,
-									" ",
-									"· ",
-									row.kind,
-									" · ",
-									row.channel || "Personal",
-									" · ",
-									row.status,
-									row.error ? " — " + row.error : ""
-								]
-							}, row.id))
-						})]
-					})
-				]
-			}, meeting.id)),
-			!visible.length && /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Empty, {
+							children: [
+								meeting.attendees.find((person) => person.id === row.attendeeId)?.name || row.attendeeId,
+								" ",
+								"· ",
+								row.kind,
+								" · ",
+								row.channel || "Personal",
+								" · ",
+								row.status,
+								row.error ? " — " + row.error : ""
+							]
+						}, row.id))
+					})]
+				})
+			]
+		}, meeting.id);
+	};
+	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("section", {
+		className: "space-y-4",
+		children: [
+			!embedded && namespace === "founder" && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+				className: "lg:hidden",
+				children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Button, {
+					variant: "ghost",
+					size: "sm",
+					className: "-ml-2 text-muted-foreground",
+					onClick: () => navigate({ section: "today" }),
+					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(ArrowLeft, { className: "size-4" }), "Today"]
+				})
+			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+				className: "flex flex-wrap items-center justify-between gap-3",
+				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Heading, { children: "Meetings" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+					className: "text-xs text-muted-foreground",
+					children: namespace === "employee" ? "Scheduled visits and reviews for your projects." : "Open a task and choose Schedule meeting to arrange a visit or review."
+				})] }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
+					variant: "outline",
+					size: "sm",
+					onClick: load,
+					children: "Refresh"
+				})]
+			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("label", {
+				className: "inline-flex min-h-11 cursor-pointer items-center gap-2 text-sm",
+				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
+					type: "checkbox",
+					className: "size-4",
+					checked: history,
+					onChange: (e) => setHistory(e.target.checked)
+				}), "Include completed and cancelled meetings"]
+			}),
+			error && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+				role: "alert",
+				className: "text-sm text-destructive",
+				children: error
+			}),
+			upcomingSections.map((group) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+				className: "space-y-3",
+				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("h3", {
+					className: "text-xs font-semibold uppercase tracking-wide text-muted-foreground",
+					children: [
+						group.label,
+						" · ",
+						group.rows.length
+					]
+				}), group.rows.map(renderMeetingCard)]
+			}, group.key)),
+			scheduledGroups.past.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("details", {
+				className: "card-box bg-card",
+				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("summary", {
+					className: "text-sm font-medium",
+					children: ["Earlier unmarked meetings · ", scheduledGroups.past.length]
+				}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+					className: "space-y-3 pt-3",
+					children: scheduledGroups.past.map(renderMeetingCard)
+				})]
+			}),
+			closedMeetings.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+				className: "space-y-3",
+				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("h3", {
+					className: "text-xs font-semibold uppercase tracking-wide text-muted-foreground",
+					children: ["Completed & cancelled · ", closedMeetings.length]
+				}), closedMeetings.map(renderMeetingCard)]
+			}),
+			!hasVisibleMeetings && /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Empty, {
 				icon: CalendarDays,
 				title: "No scheduled meetings",
 				description: "Open a task and choose Schedule to arrange a site visit or review.",
@@ -25566,6 +26214,13 @@ function CardTitle({ className, ...props }) {
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
 		"data-slot": "card-title",
 		className: cn$1("type-heading-16", className),
+		...props
+	});
+}
+function CardDescription({ className, ...props }) {
+	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+		"data-slot": "card-description",
+		className: cn$1("text-sm text-muted-foreground", className),
 		...props
 	});
 }
@@ -25682,7 +26337,7 @@ function Skeleton({ className, ...props }) {
 	});
 }
 // frontend/src/features/collaboration/TeamChat.jsx
-function TeamChat({ endpoint, currentActor, members = [] }) {
+function TeamChat({ endpoint, currentActor, members = [], fullHeight = false, headerTitle = null, headerActions = null }) {
 	const [messages, setMessages] = (0, import_react.useState)([]);
 	const [loaded, setLoaded] = (0, import_react.useState)(false);
 	const [draft, setDraft] = (0, import_react.useState)("");
@@ -25722,7 +26377,14 @@ function TeamChat({ endpoint, currentActor, members = [] }) {
 		});
 	};
 	const handleKeyDown = (event) => {
-		if (!mention || event.nativeEvent.isComposing) return;
+		if (event.nativeEvent.isComposing) return;
+		if (!mention) {
+			if (event.key === "Enter" && !event.shiftKey) {
+				event.preventDefault();
+				if (draft.trim() && !sending) send(event);
+			}
+			return;
+		}
 		if (event.key === "Escape") {
 			event.preventDefault();
 			setMention(null);
@@ -25793,34 +26455,43 @@ function TeamChat({ endpoint, currentActor, members = [] }) {
 			setSending(false);
 		}
 	};
-	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Card, {
-		className: "flex min-h-[420px] gap-0 overflow-hidden p-0",
+	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(fullHeight ? "div" : Card, {
+		className: fullHeight ? "flex h-full min-h-0 flex-col bg-card lg:rounded-b-xl" : "flex min-h-[420px] gap-0 overflow-hidden p-0",
 		children: [
 			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-				className: "flex items-start gap-3 border-b px-4 py-3",
-				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
-					className: "grid size-9 shrink-0 place-items-center rounded-xl bg-primary/10 text-primary",
-					children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(MessageSquare, { className: "size-4" })
-				}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-					className: "min-w-0",
-					children: [
-						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", {
+				className: `flex shrink-0 items-center justify-between gap-3 border-b ${fullHeight ? "px-4 py-3 sm:px-8" : "px-4 py-3"}`,
+				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+					className: "flex min-w-0 flex-1 items-center gap-3",
+					children: [!headerTitle && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+						className: "grid size-9 shrink-0 place-items-center rounded-xl bg-primary/10 text-primary",
+						children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(MessageSquare$1, { className: "size-4" })
+					}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+						className: "min-w-0 flex-1",
+						children: [headerTitle ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+							className: "-ml-2 flex flex-wrap items-center gap-x-2 gap-y-0.5",
+							children: [headerTitle, /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
+								className: "px-2 text-xs text-muted-foreground sm:px-0",
+								children: [
+									"Founder ·",
+									" ",
+									team.length ? `${team.length} ${team.length === 1 ? "member" : "members"}` : "No employees assigned yet"
+								]
+							})]
+						}) : /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(import_jsx_runtime.Fragment, { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", {
 							className: "type-label-14-strong",
 							children: "Project team chat"
-						}),
-						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
+						}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
 							className: "text-xs text-muted-foreground",
 							children: [
 								"Founder ·",
 								" ",
 								team.length ? `${team.length} assigned ${team.length === 1 ? "employee" : "employees"}` : "No employees assigned yet"
 							]
-						}),
-						team.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("ul", {
+						})] }), team.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("ul", {
 							"aria-label": "Assigned project employees",
-							className: "mt-2 flex flex-wrap gap-2",
+							className: "no-scrollbar mt-1.5 flex flex-nowrap gap-1.5 overflow-x-auto sm:flex-wrap sm:overflow-visible",
 							children: team.map((member) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("li", {
-								className: "max-w-full break-words rounded-lg bg-secondary px-2 py-1 text-xs",
+								className: "max-w-full shrink-0 whitespace-nowrap rounded-lg bg-secondary px-2 py-0.5 text-xs sm:shrink sm:whitespace-normal sm:break-words",
 								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
 									className: "font-medium",
 									children: member.name
@@ -25833,13 +26504,13 @@ function TeamChat({ endpoint, currentActor, members = [] }) {
 									]
 								})]
 							}, member.employeeId))
-						})
-					]
-				})]
+						})]
+					})]
+				}), headerActions]
 			}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
 				ref: scrollRef,
-				className: "chat-scroll min-h-64 max-h-[50dvh] flex-1 space-y-4 overflow-y-auto px-4 py-4",
+				className: `chat-scroll min-h-0 flex-1 space-y-4 overflow-y-auto overscroll-contain [scrollbar-gutter:stable] ${fullHeight ? "px-4 py-4 sm:px-8 sm:py-6" : "min-h-64 max-h-[50dvh] px-4 py-4"}`,
 				"aria-label": "Project team messages",
 				"aria-live": "polite",
 				children: !loaded ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
@@ -25894,16 +26565,19 @@ function TeamChat({ endpoint, currentActor, members = [] }) {
 							})]
 						})]
 					}, item.id);
-				}) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Empty, {
-					className: "border-0",
-					icon: MessageSquare,
-					title: "Start the team conversation",
-					description: "Updates and questions shared here stay with this project team."
+				}) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+					className: fullHeight ? "flex h-full min-h-[240px] items-center justify-center" : "",
+					children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Empty, {
+						className: "border-0",
+						icon: MessageSquare$1,
+						title: "Start the team conversation",
+						description: "Updates and questions shared here stay with this project team."
+					})
 				})
 			}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("form", {
 				onSubmit: send,
-				className: "flex items-end gap-2 border-t p-3",
+				className: `flex shrink-0 items-end gap-2 border-t bg-card ${fullHeight ? "px-4 py-3 sm:px-8 sm:py-4" : "p-3"}`,
 				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 					className: "relative min-w-0 flex-1",
 					children: [mention && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
@@ -25970,6 +26644,7 @@ function TeamChat({ endpoint, currentActor, members = [] }) {
 						onBlur: () => setMention(null),
 						rows: 1,
 						maxLength: 2e3,
+						enterKeyHint: "send",
 						placeholder: "Message your team… Type @ to mention",
 						"aria-label": "Message your team",
 						role: "combobox",
@@ -25989,101 +26664,172 @@ function TeamChat({ endpoint, currentActor, members = [] }) {
 			}),
 			error && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 				role: "alert",
-				className: "px-4 pb-3 text-xs text-destructive",
+				className: `pb-3 text-xs text-destructive ${fullHeight ? "px-4 sm:px-8" : "px-4"}`,
 				children: error
 			})
 		]
 	});
 }
 // frontend/src/features/collaboration/ProjectConversations.jsx
+var isActiveChatProject$1 = (project) => ![
+	"Completed",
+	"Abandoned",
+	"Setup",
+	"Needs setup"
+].includes(project.status) && !project.telegramSetupPending;
 function ProjectConversations({ projects = [], namespace = "founder", actor = "founder", embedded = false }) {
 	const Heading = embedded ? "h2" : "h1";
 	const selected = useNavigation().conversationId;
 	const [search, setSearch] = (0, import_react.useState)("");
-	const visible = projects.filter((project) => `${project.name} ${project.location || ""}`.toLowerCase().includes(search.toLowerCase()));
-	const project = projects.find((row) => row.id === selected) || visible[0];
-	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("section", {
-		className: "space-y-4",
-		children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Heading, { children: "Project chats" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
-			className: "text-xs text-muted-foreground",
-			children: "Internal conversations with the founders and project team. Task-specific references stay in their task threads."
-		})] }), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-			className: "grid grid-cols-[minmax(0,1fr)] gap-4 lg:grid-cols-[200px_minmax(0,1fr)]",
-			children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("aside", {
-				className: "min-w-0 space-y-1",
-				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Input, {
-					"aria-label": "Search project conversations",
-					value: search,
-					onChange: (e) => setSearch(e.target.value),
-					placeholder: "Find a project or city…"
-				}), visible.map((row) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
-					onClick: () => navigate({ conversationId: row.id }),
-					title: [row.name, row.location].filter(Boolean).join(" · "),
-					"aria-current": row.id === project?.id ? "true" : void 0,
-					className: `block min-h-8 w-full truncate rounded-lg px-3 py-1 text-left text-sm hover:bg-muted ${row.id === project?.id ? "bg-primary/10 font-medium text-primary" : ""}`,
-					children: row.name
-				}, row.id))]
-			}), project ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-				className: "min-w-0",
-				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h3", {
-					className: "mb-2 type-label-14-strong",
+	const [pickerOpen, setPickerOpen] = (0, import_react.useState)(false);
+	const pickerRef = (0, import_react.useRef)(null);
+	const searchInputRef = (0, import_react.useRef)(null);
+	const activeProjects = projects.filter(isActiveChatProject$1);
+	const project = activeProjects.find((row) => row.id === selected) || activeProjects[0] || null;
+	const visible = activeProjects.filter((row) => `${row.name} ${row.location || ""}`.toLowerCase().includes(search.trim().toLowerCase()));
+	(0, import_react.useEffect)(() => {
+		if (!pickerOpen) return;
+		requestAnimationFrame(() => searchInputRef.current?.focus());
+		const onPointerDown = (event) => {
+			if (!pickerRef.current?.contains(event.target)) setPickerOpen(false);
+		};
+		const onKeyDown = (event) => {
+			if (event.key === "Escape") setPickerOpen(false);
+		};
+		document.addEventListener("pointerdown", onPointerDown);
+		document.addEventListener("keydown", onKeyDown);
+		return () => {
+			document.removeEventListener("pointerdown", onPointerDown);
+			document.removeEventListener("keydown", onKeyDown);
+		};
+	}, [pickerOpen]);
+	if (!project) return /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+		className: "flex h-full min-h-0 items-center justify-center p-6",
+		children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Empty, {
+			kind: "first-use",
+			icon: MessageSquare$1,
+			title: "No active project chats",
+			description: "Ongoing projects get an internal team chat once setup is complete."
+		})
+	});
+	const projectSwitcher = /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+		ref: pickerRef,
+		className: "relative min-w-0",
+		children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+			type: "button",
+			onClick: () => setPickerOpen((open) => !open),
+			"aria-expanded": pickerOpen,
+			"aria-haspopup": "listbox",
+			className: "group flex max-w-full items-center gap-2 rounded-lg px-2 py-1 text-left transition-colors hover:bg-accent focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring",
+			children: [
+				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+					className: "size-2 shrink-0 rounded-full bg-success-fill",
+					"aria-hidden": "true"
+				}),
+				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+					className: "min-w-0 truncate type-heading-16",
 					children: project.name
-				}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(TeamChat, {
-					endpoint: `/api/${namespace}/projects/${project.id}/team-chat`,
-					currentActor: actor,
-					members: project.members
-				}, project.id)]
-			}) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Empty, {
-				kind: projects.length ? "no-results" : "first-use",
-				icon: MessageSquare,
-				title: projects.length ? "No matching project chats" : "No project chats yet",
-				description: projects.length ? "Try another project name or city." : "Each project gets a team chat once it exists."
+				}),
+				project.location && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
+					className: "hidden truncate text-xs text-muted-foreground sm:inline",
+					children: ["· ", project.location]
+				}),
+				/* @__PURE__ */ (0, import_jsx_runtime.jsx)(ChevronDown, { className: `size-4 shrink-0 text-muted-foreground transition-transform duration-150 ${pickerOpen ? "rotate-180" : ""}` })
+			]
+		}), pickerOpen && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+			className: "absolute top-full left-0 z-30 mt-2 w-[min(22rem,calc(100vw-2rem))] overflow-hidden rounded-xl border bg-card shadow-lg",
+			children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+				className: "border-b p-2",
+				children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+					className: "relative",
+					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Search, { className: "pointer-events-none absolute top-1/2 left-2.5 size-3.5 -translate-y-1/2 text-muted-foreground" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Input, {
+						ref: searchInputRef,
+						"aria-label": "Search active project chats",
+						value: search,
+						onChange: (e) => setSearch(e.target.value),
+						placeholder: "Switch project chat…",
+						className: "h-9 pl-8 text-sm"
+					})]
+				})
+			}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("ul", {
+				role: "listbox",
+				"aria-label": "Active project chats",
+				className: "max-h-[min(18rem,45dvh)] overflow-y-auto overscroll-contain p-1.5",
+				children: visible.length ? visible.map((row) => {
+					const isSelected = row.id === project.id;
+					const memberCount = (row.members || []).length;
+					return /* @__PURE__ */ (0, import_jsx_runtime.jsx)("li", {
+						role: "option",
+						"aria-selected": isSelected,
+						children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+							type: "button",
+							onClick: () => {
+								navigate({ conversationId: row.id });
+								setPickerOpen(false);
+								setSearch("");
+							},
+							className: `flex min-h-11 w-full items-center gap-2.5 rounded-lg px-2.5 py-2 text-left text-sm transition-colors ${isSelected ? "bg-accent font-medium text-foreground" : "text-foreground hover:bg-muted"}`,
+							children: [
+								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+									className: "size-2 shrink-0 rounded-full bg-success-fill",
+									"aria-hidden": "true"
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									className: "min-w-0 flex-1",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+										className: "block truncate",
+										children: row.name
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+										className: "block truncate text-xs text-muted-foreground",
+										children: [row.location, memberCount ? `${memberCount} ${memberCount === 1 ? "member" : "members"}` : "Founder only"].filter(Boolean).join(" · ")
+									})]
+								}),
+								isSelected && /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Check, { className: "size-4 shrink-0 text-primary" })
+							]
+						})
+					}, row.id);
+				}) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)("li", {
+					className: "px-3 py-4 text-center text-xs text-muted-foreground",
+					children: "No matching active projects."
+				})
 			})]
 		})]
 	});
+	const openProjectAction = /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Button, {
+		type: "button",
+		variant: "ghost",
+		size: "sm",
+		className: "shrink-0 text-xs text-muted-foreground hover:text-foreground",
+		onClick: () => navigate({
+			section: "projects",
+			projectId: project.id
+		}),
+		children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+			className: "hidden sm:inline",
+			children: "Open project"
+		}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ArrowUpRight, { className: "size-3.5" })]
+	});
+	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("section", {
+		className: embedded ? "space-y-3" : "flex h-full min-h-0 flex-col",
+		children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+			className: embedded ? "" : "max-lg:sr-only shrink-0 border-b px-4 pt-1 pb-4 sm:px-8",
+			children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Heading, { children: "Project chats" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+				className: "text-xs text-muted-foreground",
+				children: "Internal conversations with the founders and project team. Task-specific references stay in their task threads."
+			})]
+		}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+			className: embedded ? "" : "min-h-0 flex-1",
+			children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(TeamChat, {
+				endpoint: `/api/${namespace}/projects/${project.id}/team-chat`,
+				currentActor: actor,
+				members: project.members,
+				fullHeight: !embedded,
+				headerTitle: projectSwitcher,
+				headerActions: openProjectAction
+			}, project.id)
+		})]
+	});
 }
-// frontend/src/features/queries/lib/queryStatus.js
-var needsQueryAttention = (request) => request.requestType !== "Message" && !request.decisionStatus && ![
-	"On hold",
-	"Done",
-	"Rejected",
-	"Published",
-	"Approved"
-].includes(request.status);
-var INBOX_TABS = [
-	{
-		value: "action",
-		label: "Needs action"
-	},
-	{
-		value: "waiting",
-		label: "Waiting for context"
-	},
-	{
-		value: "handled",
-		label: "Handled"
-	},
-	{
-		value: "group",
-		label: "Group messages"
-	},
-	{
-		value: "all",
-		label: "All"
-	}
-];
-var queryInboxTab = (request) => {
-	if (request.status === "On hold") return "waiting";
-	if (needsQueryAttention(request)) return "action";
-	const decided = Boolean(request.decisionStatus) || [
-		"Done",
-		"Rejected",
-		"Published",
-		"Approved"
-	].includes(request.status);
-	return request.requestType === "Message" && !decided ? "group" : "handled";
-};
-var queryStatusLabel = (request) => request.requestType === "Message" ? "Group message" : request.status === "On hold" ? "Waiting for more context" : request.status;
 // frontend/src/features/operations/PersonalReminders.jsx
 function PersonalReminders({ connections, onChanged }) {
 	const [link, setLink] = (0, import_react.useState)("");
@@ -26419,7 +27165,8 @@ var matchesStatusFilter = (status, filter) => ({
 })[filter] ?? true;
 function WorkQueue({ projects = [], isFounder = true, initialPersonId = "founder", personName = "Me", onChanged }) {
 	const [person, setPerson] = (0, import_react.useState)(initialPersonId), [projectId, setProjectId] = (0, import_react.useState)(""), [status, setStatus] = (0, import_react.useState)("pending");
-	const [tasks, setTasks] = (0, import_react.useState)([]), [employees, setEmployees] = (0, import_react.useState)([]), [error, setError] = (0, import_react.useState)(""), [busy, setBusy] = (0, import_react.useState)(false), [link, setLink] = (0, import_react.useState)(""), [syncWarning, setSyncWarning] = (0, import_react.useState)(""), [connected, setConnected] = (0, import_react.useState)(false), [railGroup, setRailGroup] = (0, import_react.useState)("");
+	const [tasks, setTasks] = (0, import_react.useState)([]), [employees, setEmployees] = (0, import_react.useState)([]), [error, setError] = (0, import_react.useState)(""), [busy, setBusy] = (0, import_react.useState)(false), [link, setLink] = (0, import_react.useState)(""), [syncWarning, setSyncWarning] = (0, import_react.useState)(""), [connected, setConnected] = (0, import_react.useState)(false), [railGroup, setRailGroup] = (0, import_react.useState)(""), [filtersExpanded, setFiltersExpanded] = (0, import_react.useState)(() => isFounder && initialPersonId !== "founder");
+	const activePickerCount = (isFounder && person !== "founder" ? 1 : 0) + (projectId ? 1 : 0);
 	const navigation = useNavigation();
 	const selected = navigation.section === "actions" ? tasks.find((task) => task.id === navigation.taskId) || null : null;
 	const namespace = isFounder ? "founder" : "employee";
@@ -26443,7 +27190,8 @@ function WorkQueue({ projects = [], isFounder = true, initialPersonId = "founder
 	};
 	(0, import_react.useEffect)(() => {
 		setPerson(initialPersonId);
-	}, [initialPersonId]);
+		if (isFounder && initialPersonId !== "founder") setFiltersExpanded(true);
+	}, [initialPersonId, isFounder]);
 	(0, import_react.useEffect)(() => {
 		load();
 		const timer = setInterval(() => {
@@ -26466,21 +27214,46 @@ function WorkQueue({ projects = [], isFounder = true, initialPersonId = "founder
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("section", {
 		className: "work-queue",
 		children: [
+			isFounder && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+				className: "lg:hidden",
+				children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Button, {
+					variant: "ghost",
+					size: "sm",
+					className: "-ml-2 text-muted-foreground",
+					onClick: () => navigate({ section: "today" }),
+					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(ArrowLeft, { className: "size-4" }), "Today"]
+				})
+			}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 				className: "work-queue-header flex flex-wrap items-center justify-between gap-3",
 				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h1", { children: "Actions needed" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 					className: "mt-1 text-sm text-muted-foreground",
 					children: "Review approvals and follow up on project work"
 				})] }), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-					className: "flex gap-2",
-					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
-						className: "work-connection",
-						"data-connected": connected,
-						variant: "outline",
-						size: "sm",
-						onClick: connect,
-						children: connected ? "Telegram connected" : "Connect Telegram digests"
-					}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(RefreshButton, { onRefresh: load })]
+					className: "flex flex-wrap items-center gap-2",
+					children: [
+						/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
+							className: `work-connection ${connected ? "max-sm:hidden" : ""}`,
+							"data-connected": connected,
+							variant: "outline",
+							size: "sm",
+							onClick: connect,
+							children: connected ? "Telegram connected" : "Connect Telegram digests"
+						}),
+						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Button, {
+							variant: "outline",
+							size: "sm",
+							className: "sm:hidden",
+							"aria-expanded": filtersExpanded,
+							onClick: () => setFiltersExpanded((current) => !current),
+							children: [
+								/* @__PURE__ */ (0, import_jsx_runtime.jsx)(SlidersHorizontal, { className: "size-3.5" }),
+								"Filters",
+								activePickerCount > 0 ? ` (${activePickerCount})` : ""
+							]
+						}),
+						/* @__PURE__ */ (0, import_jsx_runtime.jsx)(RefreshButton, { onRefresh: load })
+					]
 				})]
 			}),
 			link && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
@@ -26509,6 +27282,7 @@ function WorkQueue({ projects = [], isFounder = true, initialPersonId = "founder
 					className: "work-queue-status no-scrollbar"
 				}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 					className: "work-queue-pickers",
+					"data-collapsed": !filtersExpanded ? "true" : void 0,
 					children: [isFounder && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(NativeSelect, {
 						size: "sm",
 						variant: "pill",
@@ -26918,20 +27692,6 @@ function SupervisorTools({ employees, projects, onChanged }) {
 		]
 	});
 }
-// frontend/src/lib/pageTitle.js
-var pageTitle = (...parts) => [...parts.filter(Boolean), "Studio Iksha"].join(" | ");
-function founderPageTitle({ authState, section, projectId, projectName, projectTab }) {
-	if (authState === "checking") return pageTitle();
-	if (authState === "signed-out") return pageTitle("Sign in");
-	if (section === "projects" && projectName) return pageTitle(founderProjectTabs[founderProjectTab(projectTab)], projectName);
-	if (section === "projects" && projectId) return pageTitle("Project not found");
-	return pageTitle(founderSectionLabel(section));
-}
-function useDocumentTitle(title) {
-	(0, import_react.useEffect)(() => {
-		document.title = title;
-	}, [title]);
-}
 // frontend/src/features/auth/GoogleSignIn.jsx
 var sdk;
 function loadGoogle() {
@@ -27006,7 +27766,7 @@ function GoogleSignIn({ mode = "login", onComplete }) {
 				size: "large",
 				text: "continue_with",
 				shape: "rectangular",
-				width: Math.min(360, host.current.clientWidth || 300)
+				width: Math.min(400, host.current.clientWidth || 300)
 			});
 		})().catch((problem) => {
 			if (!cancelled) setError(problem.message);
@@ -27017,11 +27777,22 @@ function GoogleSignIn({ mode = "login", onComplete }) {
 	}, [mode, attempt]);
 	if (!enabled && !error) return null;
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-		className: "mt-6 space-y-3",
+		className: "iksha-google",
 		children: [
-			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-				className: busy ? "pointer-events-none opacity-60" : "",
-				ref: host
+			enabled && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+				className: `iksha-google-button ${busy ? "pointer-events-none opacity-60" : ""}`,
+				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
+					"aria-hidden": "true",
+					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", {
+						src: "/assets/google-g.png",
+						alt: "",
+						width: "34",
+						height: "32"
+					}), "Continue with Google"]
+				}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+					className: "iksha-google-hit",
+					ref: host
+				})]
 			}),
 			busy && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 				className: "text-sm text-muted-foreground",
@@ -27048,150 +27819,22 @@ function GoogleSignIn({ mode = "login", onComplete }) {
 					})
 				]
 			}),
-			mode === "login" && enabled && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
-				className: "text-xs text-muted-foreground",
-				children: "Already added by a founder? Use that exact Google email for immediate access. New accounts need founder approval."
+			mode === "login" && enabled && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
+				className: "iksha-google-help",
+				children: [
+					"Already added by a founder? Use that exact Google email for immediate access.",
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("br", {}),
+					"New accounts need founder approval."
+				]
 			})
 		]
 	});
 }
-// frontend/src/features/auth/WorkspaceAccess.jsx
-function IkshaBrand({ compact = false }) {
-	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-		className: `iksha-wordmark ${compact ? "compact" : ""}`,
-		children: [
-			"iksha",
-			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "." }),
-			!compact && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("small", { children: "SPACES, THOUGHTFULLY MADE" })
-		]
-	});
-}
-var ARCHES = [
-	{
-		turn: -66,
-		scale: .86
-	},
-	{
-		turn: -31,
-		scale: 1
-	},
-	{
-		turn: 4,
-		scale: .96
-	},
-	{
-		turn: 39,
-		scale: .84
-	}
-];
-function GlassArches() {
-	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-		className: "iksha-glass",
-		"aria-hidden": "true",
-		children: [ARCHES.map(({ turn, scale }, index) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
-			className: "iksha-glass-arch",
-			style: {
-				"--turn": `${turn}deg`,
-				"--scale": scale,
-				"--delay": `${index * .09}s`
-			}
-		}, turn)), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "iksha-glass-base" })]
-	});
-}
-function WorkspaceAccess({ team = false, children }) {
-	const page = (0, import_react.useRef)(null);
-	const followPointer = (event) => {
-		const x = event.clientX / window.innerWidth - .5;
-		const y = event.clientY / window.innerHeight - .5;
-		page.current?.style.setProperty("--pointer-x", x.toFixed(3));
-		page.current?.style.setProperty("--pointer-y", y.toFixed(3));
-	};
-	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)("main", {
-		className: "iksha-access",
-		ref: page,
-		onPointerMove: followPointer,
-		children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-			className: "iksha-access-card",
-			children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("section", {
-				className: "iksha-access-form",
-				children: [
-					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("header", {
-						className: "iksha-access-top",
-						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(IkshaBrand, { compact: true }), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
-							className: "iksha-access-tag",
-							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(LockKeyhole, { "aria-hidden": "true" }), "Private workspace"]
-						})]
-					}),
-					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-						className: "iksha-access-body",
-						children: [
-							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
-								className: "iksha-access-icon",
-								"aria-hidden": "true",
-								children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(UserRound, {}) })
-							}),
-							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h1", { children: "Welcome back" }),
-							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "Use your Google account to enter your workspace." }),
-							children,
-							/* @__PURE__ */ (0, import_jsx_runtime.jsx)(GoogleSignIn, {})
-						]
-					}),
-					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("footer", {
-						className: "iksha-access-foot",
-						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", { children: [
-							"© ",
-							(/* @__PURE__ */ new Date()).getFullYear(),
-							" Studio Iksha"
-						] }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", {
-							href: "/privacy",
-							children: "Privacy"
-						})]
-					})
-				]
-			}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("section", {
-				className: "iksha-access-story",
-				children: [
-					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("svg", {
-						className: "iksha-access-grain",
-						"aria-hidden": "true",
-						focusable: "false",
-						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("filter", {
-							id: "access-grain",
-							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("feTurbulence", {
-								type: "fractalNoise",
-								baseFrequency: "0.9",
-								numOctaves: "2"
-							}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("feColorMatrix", {
-								type: "saturate",
-								values: "0"
-							})]
-						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("rect", {
-							width: "100%",
-							height: "100%",
-							filter: "url(#access-grain)"
-						})]
-					}),
-					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(GlassArches, {}),
-					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-						className: "iksha-access-brand",
-						children: [
-							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
-								className: "iksha-access-tile",
-								"aria-hidden": "true",
-								children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", { children: ["i", /* @__PURE__ */ (0, import_jsx_runtime.jsx)("i", { children: "." })] })
-							}),
-							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", { children: "Studio Iksha" }),
-							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", { children: ["Thoughtful spaces. ", /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "Connected people." })] })
-						]
-					}),
-					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("dl", {
-						className: "iksha-access-notes",
-						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("dt", { children: "Get access" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("dd", { children: "Ask a founder to add your Google email." })] }), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("dt", { children: "For clients" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("dd", { children: "Project updates continue in Telegram." })] })]
-					})
-				]
-			})]
-		})
-	});
+// frontend/src/features/drive/lib/driveLink.js
+function folderIdFrom(value) {
+	const text = String(value || "").trim();
+	const id = text.match(/\/folders\/([\w-]+)/)?.[1] || text.match(/[?&]id=([\w-]+)/)?.[1] || text;
+	return /^[\w-]{10,200}$/.test(id) ? id : "";
 }
 // frontend/src/components/ui/alert.jsx
 var alertVariants = cva("relative grid w-full grid-cols-[0_1fr] items-start gap-y-1 rounded-xl border px-4 py-3 text-sm has-[>svg]:grid-cols-[calc(var(--spacing)*4)_1fr] has-[>svg]:gap-x-3 [&>svg]:size-4 [&>svg]:translate-y-0.5 [&>svg]:text-current", {
@@ -27221,6 +27864,515 @@ function AlertDescription({ className, ...props }) {
 		"data-slot": "alert-description",
 		className: cn$1("col-start-2 grid justify-items-start gap-1 text-sm text-muted-foreground [&_p]:leading-copy", className),
 		...props
+	});
+}
+// frontend/src/features/drive/GoogleDrive.jsx
+var FOLDER_TYPE = "application/vnd.google-apps.folder";
+var pickerScript;
+function loadPicker() {
+	pickerScript ||= new Promise((resolve, reject) => {
+		const failed = () => {
+			script.remove();
+			pickerScript = null;
+			reject(Error("Google’s folder picker could not load. Try again."));
+		};
+		const script = document.createElement("script");
+		script.src = "https://apis.google.com/js/api.js";
+		script.async = true;
+		script.onload = () => window.gapi.load("picker", {
+			callback: () => resolve(window.google.picker),
+			onerror: failed
+		});
+		script.onerror = failed;
+		document.head.appendChild(script);
+	});
+	return pickerScript;
+}
+async function chooseFolder({ accessToken, pickerKey, appId, folderId }) {
+	const picker = await loadPicker();
+	return new Promise((resolve) => {
+		const view = new picker.DocsView(picker.ViewId.FOLDERS).setIncludeFolders(true).setSelectFolderEnabled(true).setMimeTypes(FOLDER_TYPE);
+		if (folderId && view.setFileIds) view.setFileIds(folderId);
+		new picker.PickerBuilder().addView(view).setOAuthToken(accessToken).setDeveloperKey(pickerKey).setAppId(appId).setTitle("Choose the folder for Iksha").setCallback((data) => {
+			if (data.action === picker.Action.PICKED) resolve(data.docs?.[0]?.id || null);
+			else if (data.action === picker.Action.CANCEL) resolve(null);
+		}).build().setVisible(true);
+	});
+}
+var choices = [
+	{
+		id: "create",
+		title: "Create a new “Iksha Studio” folder",
+		text: "Iksha makes the folder in your Drive and keeps each project in its own folder inside it."
+	},
+	{
+		id: "pick",
+		title: "Choose a folder from my Drive",
+		text: "Pick a folder you already use in Google’s folder picker.",
+		needsPicker: true
+	},
+	{
+		id: "paste",
+		title: "Paste a folder link",
+		text: "Paste the link from Drive’s address bar, then confirm it once in Google.",
+		needsPicker: true
+	}
+];
+var actionLabel = {
+	create: "Create folder",
+	pick: "Choose in Google",
+	paste: "Confirm in Google"
+};
+function FolderChoice({ drive, busy, problem, onSave, onCancel }) {
+	const [choice, setChoice] = (0, import_react.useState)(drive.connection.folder ? "pick" : "create");
+	const [link, setLink] = (0, import_react.useState)("");
+	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Card, { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(CardHeader, { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(CardTitle, { children: "Where should files go?" }), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(CardDescription, { children: [
+		"Connected as ",
+		drive.connection.email,
+		"."
+	] })] }), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(CardContent, {
+		className: "space-y-3",
+		children: [
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+				className: "grid gap-2",
+				role: "radiogroup",
+				"aria-label": "Drive folder",
+				children: choices.map((option) => {
+					const off = option.needsPicker && !drive.picker;
+					return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("label", {
+						className: `card-box ${choice === option.id ? "border-primary bg-primary/5" : ""} ${off ? "opacity-50" : "cursor-pointer"}`,
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
+							className: "flex items-center gap-2 text-sm font-medium",
+							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
+								type: "radio",
+								name: "drive-folder",
+								disabled: off,
+								checked: choice === option.id,
+								onChange: () => setChoice(option.id)
+							}), option.title]
+						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+							className: "mt-1 block text-xs text-muted-foreground",
+							children: off ? "Needs GOOGLE_PICKER_API_KEY on the server." : option.text
+						})]
+					}, option.id);
+				})
+			}),
+			choice === "paste" && /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Input, {
+				autoFocus: true,
+				value: link,
+				onChange: (event) => setLink(event.target.value),
+				placeholder: "https://drive.google.com/drive/folders/…",
+				"aria-label": "Drive folder link"
+			}),
+			problem && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+				role: "alert",
+				className: "text-sm text-destructive",
+				children: problem
+			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+				className: "flex justify-end gap-2",
+				children: [onCancel && /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
+					variant: "outline",
+					onClick: onCancel,
+					children: "Cancel"
+				}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
+					disabled: busy,
+					onClick: () => onSave(choice, link),
+					children: busy ? "Saving…" : actionLabel[choice]
+				})]
+			})
+		]
+	})] });
+}
+function Row({ label, children, action }) {
+	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+		className: "flex flex-wrap items-center gap-3 py-3 first:pt-0 last:pb-0",
+		children: [
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+				className: "w-20 shrink-0 text-xs text-muted-foreground",
+				children: label
+			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+				className: "min-w-0 flex-1 basis-48 text-sm break-words",
+				children
+			}),
+			action
+		]
+	});
+}
+var counts = (row) => [
+	`${row.saved} saved`,
+	row.waiting && `${row.waiting} waiting`,
+	row.problems && `${row.problems} need attention`
+].filter(Boolean).join(" · ");
+function Connected({ drive, onChange, onDisconnect }) {
+	const { connection, totals, projects, problems } = drive;
+	const { folder } = connection;
+	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(import_jsx_runtime.Fragment, { children: [
+		/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Card, { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(CardHeader, { children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(CardTitle, { children: "Connection" }) }), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(CardContent, {
+			className: "divide-y",
+			children: [
+				/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Row, {
+					label: "Account",
+					action: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
+						variant: "destructive-outline",
+						size: "sm",
+						onClick: onDisconnect,
+						children: "Disconnect"
+					}),
+					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+						className: "font-medium",
+						children: connection.email
+					}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
+						className: "text-muted-foreground",
+						children: [
+							" ",
+							"· Connected ",
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Time, {
+								value: connection.connectedAt,
+								format: "date"
+							})
+						]
+					})]
+				}),
+				/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Row, {
+					label: "Folder",
+					action: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
+						variant: "outline",
+						size: "sm",
+						onClick: onChange,
+						children: "Change folder"
+					}),
+					children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("a", {
+						href: folder.url,
+						target: "_blank",
+						rel: "noreferrer",
+						className: "inline-flex items-center gap-1 font-medium underline-offset-4 hover:underline",
+						children: [folder.name, /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ExternalLink, {
+							className: "size-3",
+							"aria-hidden": "true"
+						})]
+					})
+				}),
+				/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Row, {
+					label: "Status",
+					children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+						className: "flex flex-wrap gap-2",
+						children: [
+							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(StatusChip, {
+								tone: "success",
+								children: [totals.saved, " saved"]
+							}),
+							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(StatusChip, {
+								tone: "neutral",
+								children: [totals.waiting, " waiting"]
+							}),
+							totals.problems > 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(StatusChip, {
+								tone: "warning",
+								children: [totals.problems, " need attention"]
+							})
+						]
+					})
+				})
+			]
+		})] }),
+		/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Card, { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(CardHeader, { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(CardTitle, { children: "Projects" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(CardDescription, { children: "Files shared in each project and where they stand." })] }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(CardContent, {
+			className: "divide-y",
+			children: projects.length ? projects.map((project) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+				className: "flex flex-wrap items-center gap-3 py-3 first:pt-0 last:pb-0",
+				children: [
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(FolderOpen, {
+						className: "size-4 shrink-0 text-muted-foreground",
+						"aria-hidden": "true"
+					}),
+					project.url ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", {
+						href: project.url,
+						target: "_blank",
+						rel: "noreferrer",
+						className: "min-w-0 flex-1 basis-40 truncate text-sm font-medium underline-offset-4 hover:underline",
+						children: project.name
+					}) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+						className: "min-w-0 flex-1 basis-40 truncate text-sm font-medium",
+						children: project.name
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+						className: "text-xs text-muted-foreground",
+						children: project.lastAt ? counts(project) : "No files yet"
+					}),
+					project.lastAt && /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Time, {
+						value: project.lastAt,
+						className: "text-xs text-muted-foreground"
+					})
+				]
+			}, project.id)) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Empty, {
+				className: "border-0",
+				icon: FolderOpen,
+				title: "No projects yet",
+				description: "Projects appear here with their files once they are set up."
+			})
+		})] }),
+		problems.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Card, { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(CardHeader, { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(CardTitle, { children: "Files that didn’t save" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(CardDescription, { children: "Iksha keeps retrying. Files over 20 MB can’t be fetched from Telegram, so ask for a smaller copy." })] }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(CardContent, {
+			className: "divide-y",
+			children: problems.map((file) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+				className: "py-3 first:pt-0 last:pb-0",
+				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
+					className: "flex flex-wrap items-center gap-2 text-sm",
+					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+						className: "min-w-0 truncate font-medium",
+						children: file.name
+					}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
+						className: "text-xs text-muted-foreground",
+						children: [file.project, file.at && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(import_jsx_runtime.Fragment, { children: [" · ", /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Time, { value: file.at })] })]
+					})]
+				}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+					className: "mt-1 text-xs text-muted-foreground",
+					children: file.error
+				})]
+			}, file.id))
+		})] }),
+		/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Card, { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(CardHeader, { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(CardTitle, { children: "Who can open these folders" }), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(CardDescription, { children: [
+			"Only ",
+			connection.email,
+			". Your team keeps using Files in each project. To give someone access in Drive, share the folder with them there."
+		] })] }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(CardContent, { children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
+			variant: "outline",
+			size: "sm",
+			asChild: true,
+			children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("a", {
+				href: folder.url,
+				target: "_blank",
+				rel: "noreferrer",
+				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(ExternalLink, {}), "Manage sharing in Drive"]
+			})
+		}) })] })
+	] });
+}
+function GoogleDrive() {
+	const [drive, setDrive] = (0, import_react.useState)(null);
+	const [loadError, setLoadError] = (0, import_react.useState)("");
+	const [busy, setBusy] = (0, import_react.useState)("");
+	const [problem, setProblem] = (0, import_react.useState)("");
+	const [changing, setChanging] = (0, import_react.useState)(false);
+	const [confirmOff, setConfirmOff] = (0, import_react.useState)(false);
+	const load = async () => {
+		try {
+			setDrive(await request$1("/api/founder/drive"));
+			setLoadError("");
+		} catch (error) {
+			setLoadError(error.message || "Could not load the Google Drive connection.");
+		}
+	};
+	(0, import_react.useEffect)(() => {
+		load();
+	}, []);
+	const connected = Boolean(drive?.connection);
+	(0, import_react.useEffect)(() => {
+		if (drive?.ready && !connected) loadGoogle().catch(() => {});
+	}, [drive?.ready, connected]);
+	const connect = async () => {
+		setBusy("connect");
+		try {
+			await loadGoogle();
+			const result = await request$1("/api/founder/drive/connect", {
+				method: "POST",
+				body: { code: await new Promise((resolve, reject) => {
+					window.google.accounts.oauth2.initCodeClient({
+						client_id: drive.clientId,
+						scope: drive.scope,
+						ux_mode: "popup",
+						callback: (response) => response.code ? resolve(response.code) : reject(Error("Google sign-in didn’t finish. Try again.")),
+						error_callback: () => reject(Error("Google sign-in closed before it finished."))
+					}).requestCode();
+				}) }
+			});
+			setDrive(result);
+			toast(`Connected ${result.connection.email}`);
+		} catch (error) {
+			toast(error.message || "Could not connect Google Drive.", { error: true });
+		} finally {
+			setBusy("");
+		}
+	};
+	const saveFolder = async (choice, link) => {
+		setBusy("folder");
+		setProblem("");
+		try {
+			let input = { create: true };
+			if (choice !== "create") {
+				const pasted = choice === "paste" ? folderIdFrom(link) : "";
+				if (choice === "paste" && !pasted) throw Error("Paste a Drive folder link, like drive.google.com/drive/folders/…");
+				const { accessToken } = await request$1("/api/founder/drive/token", {
+					method: "POST",
+					body: {}
+				});
+				const folderId = await chooseFolder({
+					accessToken,
+					pickerKey: drive.pickerKey,
+					appId: drive.appId,
+					folderId: pasted
+				});
+				if (!folderId) return;
+				input = {
+					folderId,
+					how: choice
+				};
+			}
+			const result = await request$1("/api/founder/drive/folder", {
+				method: "POST",
+				body: input
+			});
+			setDrive(result);
+			setChanging(false);
+			toast(`Files will go to ${result.connection.folder.name}`);
+		} catch (error) {
+			setProblem(error.message || "Could not save the folder.");
+		} finally {
+			setBusy("");
+		}
+	};
+	const disconnect = async () => {
+		setBusy("disconnect");
+		try {
+			setDrive(await request$1("/api/founder/drive/disconnect", {
+				method: "POST",
+				body: {}
+			}));
+			setConfirmOff(false);
+			setChanging(false);
+			toast("Google Drive disconnected");
+		} catch (error) {
+			toast(error.message || "Could not disconnect Google Drive.", { error: true });
+		} finally {
+			setBusy("");
+		}
+	};
+	const connection = drive?.connection;
+	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+		className: "space-y-6",
+		children: [
+			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+				className: "flex items-start justify-between gap-3",
+				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h1", { children: "Google Drive" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+					className: "mt-1 text-sm text-muted-foreground",
+					children: "Back up every project photo, document and video to your Drive."
+				})] }), connection?.folder && !changing && /* @__PURE__ */ (0, import_jsx_runtime.jsx)(RefreshButton, { onRefresh: load })]
+			}),
+			!drive ? loadError ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+				role: "alert",
+				className: "text-sm text-destructive",
+				children: loadError
+			}) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+				role: "status",
+				className: "text-sm text-muted-foreground",
+				children: "Loading…"
+			}) : !drive.ready ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Alert, { children: [
+				/* @__PURE__ */ (0, import_jsx_runtime.jsx)(HardDrive, {}),
+				/* @__PURE__ */ (0, import_jsx_runtime.jsx)(AlertTitle, { children: "Google Drive isn’t set up on the server yet" }),
+				/* @__PURE__ */ (0, import_jsx_runtime.jsx)(AlertDescription, { children: "Add GOOGLE_CLIENT_SECRET to the server, and GOOGLE_PICKER_API_KEY to choose or paste a folder, then refresh this page." })
+			] }) : !connection ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Card, { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(CardHeader, { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(CardTitle, { children: "Connect Google Drive" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(CardDescription, { children: "Choose the Google account whose Drive should hold the files. Iksha can only see the files it saves there, never the rest of your Drive." })] }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(CardContent, { children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Button, {
+				disabled: busy === "connect",
+				onClick: connect,
+				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(HardDrive, {}), busy === "connect" ? "Connecting…" : "Connect Google Drive"]
+			}) })] }) : !connection.folder || changing ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(FolderChoice, {
+				drive,
+				busy: busy === "folder",
+				problem,
+				onSave: saveFolder,
+				onCancel: connection.folder ? () => {
+					setChanging(false);
+					setProblem("");
+				} : null
+			}) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Connected, {
+				drive,
+				onChange: () => setChanging(true),
+				onDisconnect: () => setConfirmOff(true)
+			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Dialog, {
+				open: confirmOff,
+				onOpenChange: setConfirmOff,
+				children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(DialogContent, { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(DialogHeader, { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(DialogTitle, { children: "Disconnect Google Drive?" }), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(DialogDescription, { children: [
+					"New files wait in Iksha until you connect again. Files already saved stay in",
+					" ",
+					connection?.email,
+					"’s Drive."
+				] })] }), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(DialogFooter, { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
+					variant: "outline",
+					onClick: () => setConfirmOff(false),
+					children: "Cancel"
+				}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
+					variant: "destructive",
+					disabled: busy === "disconnect",
+					onClick: disconnect,
+					children: "Disconnect"
+				})] })] })
+			})
+		]
+	});
+}
+// frontend/src/lib/pageTitle.js
+var pageTitle = (...parts) => [...parts.filter(Boolean), "Studio Iksha"].join(" | ");
+function founderPageTitle({ authState, section, projectId, projectName, projectTab }) {
+	if (authState === "checking") return pageTitle();
+	if (authState === "signed-out") return pageTitle("Sign in");
+	if (section === "projects" && projectName) return pageTitle(founderProjectTabs[founderProjectTab(projectTab)], projectName);
+	if (section === "projects" && projectId) return pageTitle("Project not found");
+	return pageTitle(founderSectionLabel(section));
+}
+function useDocumentTitle(title) {
+	(0, import_react.useEffect)(() => {
+		document.title = title;
+	}, [title]);
+}
+// frontend/src/features/auth/WorkspaceAccess.jsx
+function IkshaBrand({ compact = false }) {
+	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+		className: `iksha-wordmark ${compact ? "compact" : ""}`,
+		children: [
+			"iksha",
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "." }),
+			!compact && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("small", { children: "SPACES, THOUGHTFULLY MADE" })
+		]
+	});
+}
+function WorkspaceAccess({ children }) {
+	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("main", {
+		className: "iksha-access",
+		children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+			className: "iksha-access-art",
+			"aria-hidden": "true",
+			children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", {
+				className: "iksha-access-sky",
+				src: "/assets/sign-in-sky.jpg",
+				alt: ""
+			}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+				className: "iksha-access-shot",
+				children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", {
+					src: "/assets/sign-in-app.png",
+					alt: ""
+				}) })
+			})]
+		}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("section", {
+			className: "iksha-access-panel",
+			children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+				className: "iksha-access-intro",
+				children: [
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", {
+						src: "/assets/sign-in-logo.svg",
+						alt: "",
+						width: "53",
+						height: "53"
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h1", { children: "Keep every project moving from design to handover." }),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "Timelines, tasks, site updates, approvals and client questions, in one workspace." })
+				]
+			}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+				className: "iksha-access-actions",
+				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [children, /* @__PURE__ */ (0, import_jsx_runtime.jsx)(GoogleSignIn, {})] }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", {
+					href: "/privacy",
+					children: "Privacy"
+				})]
+			})]
+		})]
 	});
 }
 // frontend/src/components/ui/sidebar.jsx
@@ -27279,2814 +28431,6 @@ function Separator({ className, orientation = "horizontal", decorative = true, .
 		orientation,
 		className: cn$1("shrink-0 bg-border data-[orientation=horizontal]:h-px data-[orientation=horizontal]:w-full data-[orientation=vertical]:h-full data-[orientation=vertical]:w-px", className),
 		...props
-	});
-}
-// node_modules/liquid-gooey/dist/index.js
-var GooeyContext = (0, import_react.createContext)(null);
-function useGooeyContext() {
-	const ctx = (0, import_react.useContext)(GooeyContext);
-	if (!ctx) throw new Error("<Gooey.Item> must be rendered inside a <Gooey> group.");
-	return ctx;
-}
-var BINARIZE = "1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 60 -29.5";
-function InsetPass({ i, s }) {
-	const parts = [];
-	let src = "bin";
-	if (s.spread !== 0) {
-		parts.push(/* @__PURE__ */ (0, import_jsx_runtime.jsx)("feMorphology", {
-			in: src,
-			operator: s.spread > 0 ? "erode" : "dilate",
-			radius: Math.abs(s.spread),
-			result: `s${i}-er`
-		}, "er"));
-		src = `s${i}-er`;
-	}
-	if (s.x !== 0 || s.y !== 0) {
-		parts.push(/* @__PURE__ */ (0, import_jsx_runtime.jsx)("feOffset", {
-			in: src,
-			dx: s.x,
-			dy: s.y,
-			result: `s${i}-o`
-		}, "o"));
-		src = `s${i}-o`;
-	}
-	if (s.blur > 0) {
-		parts.push(/* @__PURE__ */ (0, import_jsx_runtime.jsx)("feGaussianBlur", {
-			in: src,
-			stdDeviation: s.blur / 2,
-			result: `s${i}-b`
-		}, "b"));
-		src = `s${i}-b`;
-	}
-	parts.push(/* @__PURE__ */ (0, import_jsx_runtime.jsx)("feComposite", {
-		in: "bin",
-		in2: src,
-		operator: "out",
-		result: `s${i}-band`
-	}, "band"), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("feFlood", {
-		floodColor: s.color,
-		result: `s${i}-c`
-	}, "c"), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("feComposite", {
-		in: `s${i}-c`,
-		in2: `s${i}-band`,
-		operator: "in",
-		result: `s${i}`
-	}, "f"));
-	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(import_jsx_runtime.Fragment, { children: parts });
-}
-function ShadowPass({ i, s }) {
-	const parts = [];
-	let src = "shape";
-	if (s.spread !== 0) {
-		parts.push(/* @__PURE__ */ (0, import_jsx_runtime.jsx)("feMorphology", {
-			in: "bin",
-			operator: s.spread > 0 ? "dilate" : "erode",
-			radius: Math.abs(s.spread),
-			result: `s${i}-sp`
-		}, "sp"));
-		src = `s${i}-sp`;
-	}
-	if (s.blur > 0) {
-		parts.push(/* @__PURE__ */ (0, import_jsx_runtime.jsx)("feGaussianBlur", {
-			in: src,
-			stdDeviation: s.blur / 2,
-			result: `s${i}-b`
-		}, "b"));
-		src = `s${i}-b`;
-	}
-	if (s.x !== 0 || s.y !== 0) {
-		parts.push(/* @__PURE__ */ (0, import_jsx_runtime.jsx)("feOffset", {
-			in: src,
-			dx: s.x,
-			dy: s.y,
-			result: `s${i}-o`
-		}, "o"));
-		src = `s${i}-o`;
-	}
-	parts.push(/* @__PURE__ */ (0, import_jsx_runtime.jsx)("feFlood", {
-		floodColor: s.color,
-		result: `s${i}-c`
-	}, "c"), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("feComposite", {
-		in: `s${i}-c`,
-		in2: src,
-		operator: "in",
-		result: `s${i}`
-	}, "f"));
-	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(import_jsx_runtime.Fragment, { children: parts });
-}
-function GooFilterPrimitives({ blur, contrast, shadows, waviness = 0, wavinessFreq = .018 }) {
-	const wavy = waviness > 0;
-	const intercept = Math.round((.5 - contrast * (5 / 12)) * 100) / 100;
-	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(import_jsx_runtime.Fragment, { children: [
-		/* @__PURE__ */ (0, import_jsx_runtime.jsx)("feGaussianBlur", {
-			in: "SourceGraphic",
-			stdDeviation: blur,
-			result: "blur"
-		}),
-		/* @__PURE__ */ (0, import_jsx_runtime.jsx)("feColorMatrix", {
-			in: "blur",
-			type: "matrix",
-			values: `1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 ${contrast} ${intercept}`,
-			result: "goo"
-		}),
-		/* @__PURE__ */ (0, import_jsx_runtime.jsx)("feComposite", {
-			in: "SourceGraphic",
-			in2: "goo",
-			operator: "atop",
-			result: wavy ? "shape-raw" : "shape"
-		}),
-		wavy && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(import_jsx_runtime.Fragment, { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("feTurbulence", {
-			type: "fractalNoise",
-			baseFrequency: wavinessFreq,
-			numOctaves: 2,
-			seed: "7",
-			result: "wave-noise"
-		}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("feDisplacementMap", {
-			in: "shape-raw",
-			in2: "wave-noise",
-			scale: waviness * 2,
-			xChannelSelector: "R",
-			yChannelSelector: "G",
-			result: "shape"
-		})] }),
-		shadows.some((s) => s.inset || s.spread !== 0) && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("feColorMatrix", {
-			in: "shape",
-			type: "matrix",
-			values: BINARIZE,
-			result: "bin"
-		}),
-		shadows.map((s, i) => s.inset ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(InsetPass, {
-			i,
-			s
-		}, i) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ShadowPass, {
-			i,
-			s
-		}, i)),
-		shadows.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("feMerge", { children: [
-			shadows.map((s, i) => !s.inset ? i : -1).filter((i) => i >= 0).reverse().map((i) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("feMergeNode", { in: `s${i}` }, i)),
-			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("feMergeNode", { in: "shape" }),
-			shadows.map((s, i) => s.inset ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("feMergeNode", { in: `s${i}` }, i) : null)
-		] })
-	] });
-}
-var IMAGE_MELT_DEFAULTS = {
-	blur: 7,
-	contrast: 40,
-	reach: .8,
-	fade: 17,
-	warp: 0,
-	mix: 1,
-	mixBlur: 8,
-	gravity: 1.9,
-	waviness: 12
-};
-function createImageMeltRegistry() {
-	const set = /* @__PURE__ */ new Set();
-	const subs = /* @__PURE__ */ new Set();
-	const notify = () => subs.forEach((f) => f());
-	return {
-		register(entry) {
-			set.add(entry);
-			notify();
-			return () => {
-				set.delete(entry);
-				notify();
-			};
-		},
-		subscribe(fn) {
-			subs.add(fn);
-			return () => subs.delete(fn);
-		},
-		entries: () => [...set]
-	};
-}
-function readGeom(group, el) {
-	const gr = group.getBoundingClientRect();
-	const r = el.getBoundingClientRect();
-	const cs = getComputedStyle(el);
-	const rad = parseFloat(cs.borderTopLeftRadius) || 0;
-	return {
-		x: r.left - gr.left,
-		y: r.top - gr.top,
-		w: r.width,
-		h: r.height,
-		r: Math.min(rad, r.width / 2, r.height / 2)
-	};
-}
-var geomKey = (g) => `${Math.round(g.x * 2)},${Math.round(g.y * 2)},${Math.round(g.w)},${Math.round(g.h)},${Math.round(g.r)}`;
-function useEasedValue(target, rate = 14) {
-	const [value, setValue] = (0, import_react.useState)(target);
-	const st = (0, import_react.useRef)({
-		value: target,
-		target,
-		raf: 0,
-		last: 0
-	});
-	(0, import_react.useEffect)(() => {
-		const s = st.current;
-		s.target = target;
-		if (s.raf) return;
-		s.last = performance.now();
-		const tick = (now) => {
-			const dt = Math.min(.05, (now - s.last) / 1e3);
-			s.last = now;
-			const k = 1 - Math.exp(-rate * dt);
-			s.value += (s.target - s.value) * k;
-			if (Math.abs(s.value - s.target) < .004) s.value = s.target;
-			setValue(s.value);
-			s.raf = s.value === s.target ? 0 : requestAnimationFrame(tick);
-		};
-		s.raf = requestAnimationFrame(tick);
-		return () => {
-			if (s.raf) cancelAnimationFrame(s.raf);
-			s.raf = 0;
-		};
-	}, [target, rate]);
-	return value;
-}
-function MeltPair({ a, b, srcA, srcB, opts, width, height }) {
-	const uid = `lgm-${(0, import_react.useId)().replace(/[^a-zA-Z0-9_-]/g, "")}`;
-	const { blur: gooBlur, contrast, reach, fade, warp, mix, mixBlur, gravity, waviness } = opts;
-	const ca = {
-		x: a.x + a.w / 2,
-		y: a.y + a.h / 2
-	};
-	const cb = {
-		x: b.x + b.w / 2,
-		y: b.y + b.h / 2
-	};
-	const gap = Math.max(0, Math.hypot(Math.max(Math.abs(ca.x - cb.x) - (a.w + b.w) / 2, 0), Math.max(Math.abs(ca.y - cb.y) - (a.h + b.h) / 2, 0)));
-	const near = Math.max(0, Math.min(1, 1 - gap / Math.max(8, gooBlur * 2.6)));
-	const prox = useEasedValue(near * near * (3 - 2 * near));
-	const intercept = Math.round((.5 - contrast * (5 / 12)) * 100) / 100;
-	const rA = Math.hypot(a.w, a.h) / 2 * reach * prox;
-	const rB = Math.hypot(b.w, b.h) / 2 * reach * prox;
-	const seam = {
-		x: (ca.x + cb.x) / 2,
-		y: (ca.y + cb.y) / 2
-	};
-	const dxc = cb.x - ca.x;
-	const dyc = cb.y - ca.y;
-	const dc = Math.max(.001, Math.hypot(dxc, dyc));
-	const tx = -dyc / dc;
-	const ty = dxc / dc;
-	const ovx = Math.max(0, (a.w + b.w) / 2 - Math.abs(dxc));
-	const ovy = Math.max(0, (a.h + b.h) / 2 - Math.abs(dyc));
-	const tanHalf = .5 * (ovx * Math.abs(tx) + ovy * Math.abs(ty)) * prox;
-	const seamDeg = Math.round(Math.atan2(ty, tx) * 180 / Math.PI);
-	const mixAmt = Math.round(mix * prox * 100) / 100;
-	const blurEff = Math.round((2 + (gooBlur - 2) * prox) * 10) / 10;
-	const warpEff = Math.round(warp * prox * 10) / 10;
-	const colorBlur = Math.round(blurEff * 2.5 * 10) / 10;
-	const edgeSoft = Math.round((.4 + (2 + gooBlur * .8) * prox) * 10) / 10;
-	const gA = `translate(${a.x}, ${a.y})`;
-	const gB = `translate(${b.x}, ${b.y})`;
-	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("svg", {
-		"aria-hidden": "true",
-		focusable: "false",
-		"data-gooey-imagemelt": "",
-		width,
-		height,
-		viewBox: `0 0 ${width} ${height}`,
-		style: {
-			position: "absolute",
-			inset: 0,
-			overflow: "visible",
-			pointerEvents: "none"
-		},
-		children: [
-			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("defs", { children: [
-				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("pattern", {
-					id: `${uid}-pa`,
-					patternUnits: "userSpaceOnUse",
-					width: a.w,
-					height: a.h,
-					children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("image", {
-						href: srcA,
-						width: a.w,
-						height: a.h,
-						preserveAspectRatio: "xMidYMid slice"
-					})
-				}),
-				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("pattern", {
-					id: `${uid}-pb`,
-					patternUnits: "userSpaceOnUse",
-					width: b.w,
-					height: b.h,
-					children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("image", {
-						href: srcB,
-						width: b.w,
-						height: b.h,
-						preserveAspectRatio: "xMidYMid slice"
-					})
-				}),
-				/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("filter", {
-					id: `${uid}-goo`,
-					x: "-15%",
-					y: "-15%",
-					width: "130%",
-					height: "130%",
-					colorInterpolationFilters: "sRGB",
-					children: [
-						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("feGaussianBlur", {
-							in: "SourceGraphic",
-							stdDeviation: blurEff,
-							result: "b"
-						}),
-						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("feColorMatrix", {
-							in: "b",
-							type: "matrix",
-							values: `1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 ${contrast} ${intercept}`,
-							result: "goo"
-						}),
-						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("feGaussianBlur", {
-							in: "SourceGraphic",
-							stdDeviation: colorBlur,
-							result: "bc"
-						}),
-						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("feComposite", {
-							in: "bc",
-							in2: "goo",
-							operator: "in",
-							result: "mix"
-						}),
-						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("feTurbulence", {
-							type: "fractalNoise",
-							baseFrequency: (2 + waviness * 1.2) / 1e3,
-							numOctaves: "2",
-							seed: "4",
-							result: "wn"
-						}),
-						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("feDisplacementMap", {
-							in: "mix",
-							in2: "wn",
-							scale: warpEff,
-							xChannelSelector: "R",
-							yChannelSelector: "G",
-							result: "warped"
-						}),
-						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("feComposite", {
-							in: "warped",
-							in2: "warped",
-							operator: "over",
-							result: "s1"
-						}),
-						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("feComposite", {
-							in: "s1",
-							in2: "s1",
-							operator: "over",
-							result: "s2"
-						}),
-						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("feComposite", {
-							in: "s2",
-							in2: "s2",
-							operator: "over",
-							result: "solid"
-						}),
-						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("feGaussianBlur", {
-							in: "solid",
-							stdDeviation: "0.6"
-						})
-					]
-				}),
-				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("filter", {
-					id: `${uid}-soft`,
-					x: "-60%",
-					y: "-60%",
-					width: "220%",
-					height: "220%",
-					children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("feGaussianBlur", { stdDeviation: fade })
-				}),
-				mixAmt > .01 && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("filter", {
-					id: `${uid}-marble`,
-					x: "-25%",
-					y: "-25%",
-					width: "150%",
-					height: "150%",
-					colorInterpolationFilters: "sRGB",
-					children: [
-						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("feGaussianBlur", {
-							in: "SourceGraphic",
-							stdDeviation: mixBlur,
-							result: "c"
-						}),
-						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("feTurbulence", {
-							type: "fractalNoise",
-							baseFrequency: "0.011",
-							numOctaves: "2",
-							seed: "5",
-							result: "n1"
-						}),
-						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("feDisplacementMap", {
-							in: "c",
-							in2: "n1",
-							scale: mixAmt * 90,
-							xChannelSelector: "R",
-							yChannelSelector: "G",
-							result: "d1"
-						}),
-						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("feTurbulence", {
-							type: "fractalNoise",
-							baseFrequency: "0.019",
-							numOctaves: "2",
-							seed: "11",
-							result: "n2"
-						}),
-						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("feDisplacementMap", {
-							in: "d1",
-							in2: "n2",
-							scale: mixAmt * 50,
-							xChannelSelector: "R",
-							yChannelSelector: "G",
-							result: "d2"
-						}),
-						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("feComposite", {
-							in: "d2",
-							in2: "d2",
-							operator: "over",
-							result: "m1"
-						}),
-						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("feComposite", {
-							in: "m1",
-							in2: "m1",
-							operator: "over",
-							result: "m2"
-						}),
-						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("feGaussianBlur", {
-							in: "m2",
-							stdDeviation: "0.6",
-							result: "marble"
-						}),
-						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("feGaussianBlur", {
-							in: "SourceGraphic",
-							stdDeviation: blurEff,
-							result: "mb"
-						}),
-						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("feColorMatrix", {
-							in: "mb",
-							type: "matrix",
-							values: `1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 ${contrast} ${intercept}`,
-							result: "mg"
-						}),
-						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("feTurbulence", {
-							type: "fractalNoise",
-							baseFrequency: (2 + waviness * 1.2) / 1e3,
-							numOctaves: "2",
-							seed: "4",
-							result: "mwn"
-						}),
-						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("feDisplacementMap", {
-							in: "mg",
-							in2: "mwn",
-							scale: warpEff,
-							xChannelSelector: "R",
-							yChannelSelector: "G",
-							result: "mshape"
-						}),
-						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("feComposite", {
-							in: "marble",
-							in2: "mshape",
-							operator: "in"
-						})
-					]
-				}),
-				mixAmt > .01 && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("mask", {
-					id: `${uid}-marblemask`,
-					maskUnits: "userSpaceOnUse",
-					x: "0",
-					y: "0",
-					width,
-					height,
-					children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("g", {
-						filter: `url(#${uid}-soft)`,
-						children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("ellipse", {
-							cx: seam.x,
-							cy: seam.y,
-							rx: (rA + rB) / 2 + tanHalf,
-							ry: (rA + rB) / 2 * gravity,
-							transform: `rotate(${seamDeg}, ${seam.x}, ${seam.y})`,
-							fill: "#fff"
-						})
-					})
-				}),
-				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("filter", {
-					id: `${uid}-edge`,
-					x: "-40%",
-					y: "-40%",
-					width: "180%",
-					height: "180%",
-					children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("feGaussianBlur", { stdDeviation: edgeSoft })
-				}),
-				/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("mask", {
-					id: `${uid}-ma`,
-					maskUnits: "userSpaceOnUse",
-					x: "0",
-					y: "0",
-					width,
-					height,
-					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("g", {
-						filter: `url(#${uid}-edge)`,
-						children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("g", {
-							transform: gA,
-							children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("rect", {
-								width: a.w,
-								height: a.h,
-								rx: a.r,
-								fill: "#fff"
-							})
-						})
-					}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("g", {
-						filter: `url(#${uid}-soft)`,
-						children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("ellipse", {
-							cx: seam.x,
-							cy: seam.y,
-							rx: rB + tanHalf,
-							ry: rB,
-							transform: `rotate(${seamDeg}, ${seam.x}, ${seam.y})`,
-							fill: "#000"
-						})
-					})]
-				}),
-				/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("mask", {
-					id: `${uid}-mb`,
-					maskUnits: "userSpaceOnUse",
-					x: "0",
-					y: "0",
-					width,
-					height,
-					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("g", {
-						filter: `url(#${uid}-edge)`,
-						children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("g", {
-							transform: gB,
-							children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("rect", {
-								width: b.w,
-								height: b.h,
-								rx: b.r,
-								fill: "#fff"
-							})
-						})
-					}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("g", {
-						filter: `url(#${uid}-soft)`,
-						children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("ellipse", {
-							cx: seam.x,
-							cy: seam.y,
-							rx: rA + tanHalf,
-							ry: rA,
-							transform: `rotate(${seamDeg}, ${seam.x}, ${seam.y})`,
-							fill: "#000"
-						})
-					})]
-				})
-			] }),
-			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("g", {
-				filter: `url(#${uid}-goo)`,
-				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("g", {
-					transform: gA,
-					children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("rect", {
-						width: a.w,
-						height: a.h,
-						rx: a.r,
-						fill: `url(#${uid}-pa)`
-					})
-				}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("g", {
-					transform: gB,
-					children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("rect", {
-						width: b.w,
-						height: b.h,
-						rx: b.r,
-						fill: `url(#${uid}-pb)`
-					})
-				})]
-			}),
-			mixAmt > .01 && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("g", {
-				mask: `url(#${uid}-marblemask)`,
-				children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("g", {
-					filter: `url(#${uid}-marble)`,
-					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("g", {
-						transform: gA,
-						children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("rect", {
-							width: a.w,
-							height: a.h,
-							rx: a.r,
-							fill: `url(#${uid}-pa)`
-						})
-					}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("g", {
-						transform: gB,
-						children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("rect", {
-							width: b.w,
-							height: b.h,
-							rx: b.r,
-							fill: `url(#${uid}-pb)`
-						})
-					})]
-				})
-			}),
-			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("g", {
-				mask: `url(#${uid}-ma)`,
-				children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("g", {
-					transform: gA,
-					children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("rect", {
-						width: a.w,
-						height: a.h,
-						rx: a.r,
-						fill: `url(#${uid}-pa)`
-					})
-				})
-			}),
-			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("g", {
-				mask: `url(#${uid}-mb)`,
-				children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("g", {
-					transform: gB,
-					children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("rect", {
-						width: b.w,
-						height: b.h,
-						rx: b.r,
-						fill: `url(#${uid}-pb)`
-					})
-				})
-			})
-		]
-	});
-}
-function ImageMeltLayer({ registry }) {
-	const { getGroup } = useGooeyContext();
-	const [, bump] = (0, import_react.useState)(0);
-	const [geoms, setGeoms] = (0, import_react.useState)(null);
-	const keyRef = (0, import_react.useRef)("");
-	(0, import_react.useEffect)(() => registry.subscribe(() => bump((v) => v + 1)), [registry]);
-	const pair = registry.entries().slice(0, 2);
-	const active = pair.length === 2;
-	(0, import_react.useEffect)(() => {
-		if (!active) {
-			setGeoms(null);
-			keyRef.current = "";
-			return;
-		}
-		let raf = 0;
-		const tick = () => {
-			const group2 = getGroup();
-			if (group2) {
-				const a = readGeom(group2, pair[0].el);
-				const b = readGeom(group2, pair[1].el);
-				const key = geomKey(a) + "|" + geomKey(b);
-				if (key !== keyRef.current) {
-					keyRef.current = key;
-					setGeoms({
-						a,
-						b
-					});
-				}
-			}
-			raf = requestAnimationFrame(tick);
-		};
-		raf = requestAnimationFrame(tick);
-		return () => cancelAnimationFrame(raf);
-	}, [
-		active,
-		pair[0]?.el,
-		pair[1]?.el,
-		getGroup
-	]);
-	if (!active || !geoms) return null;
-	const group = getGroup();
-	const w = group?.offsetWidth ?? 0;
-	const h = group?.offsetHeight ?? 0;
-	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(MeltPair, {
-		a: geoms.a,
-		b: geoms.b,
-		srcA: pair[0].src,
-		srcB: pair[1].src,
-		opts: pair[0].opts,
-		width: w,
-		height: h
-	});
-}
-function ImageMeltItem({ src, opts, registry, children }) {
-	const hostRef = (0, import_react.useRef)(null);
-	(0, import_react.useEffect)(() => {
-		const target = hostRef.current?.firstElementChild;
-		if (!target) return;
-		const img = src ?? target.querySelector("img")?.src ?? target.src;
-		if (!img) return;
-		const prevOpacity = target.style.opacity;
-		target.style.opacity = "0";
-		const unregister = registry.register({
-			el: target,
-			src: img,
-			opts
-		});
-		return () => {
-			target.style.opacity = prevOpacity;
-			unregister();
-		};
-	}, [
-		src,
-		opts,
-		registry
-	]);
-	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
-		ref: hostRef,
-		style: { display: "contents" },
-		children
-	});
-}
-var useIsoLayoutEffect = typeof window !== "undefined" ? import_react.useLayoutEffect : import_react.useEffect;
-function useReducedMotion$1() {
-	const [reduced, setReduced] = (0, import_react.useState)(false);
-	(0, import_react.useEffect)(() => {
-		const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
-		setReduced(mq.matches);
-		const onChange = (e) => setReduced(e.matches);
-		mq.addEventListener("change", onChange);
-		return () => mq.removeEventListener("change", onChange);
-	}, []);
-	return reduced;
-}
-function offsetTo(el, ancestor) {
-	let x = 0;
-	let y = 0;
-	let node = el;
-	while (node && node !== ancestor && ancestor.contains(node)) {
-		x += node.offsetLeft;
-		y += node.offsetTop;
-		node = node.offsetParent;
-	}
-	return {
-		x,
-		y
-	};
-}
-function measureRadius(el, w, h) {
-	const cs = getComputedStyle(el);
-	const parse = (v) => {
-		const first = v.split(" ")[0];
-		if (first.endsWith("%")) return (parseFloat(first) || 0) / 100 * Math.min(w, h);
-		return parseFloat(first) || 0;
-	};
-	return [
-		parse(cs.borderTopLeftRadius),
-		parse(cs.borderTopRightRadius),
-		parse(cs.borderBottomRightRadius),
-		parse(cs.borderBottomLeftRadius)
-	];
-}
-function normalizeRadius(r) {
-	return typeof r === "number" ? [
-		r,
-		r,
-		r,
-		r
-	] : r;
-}
-function roundedRectPath(x, y, w, h, radii) {
-	let [tl, tr, br, bl] = radii.map((v) => Math.max(0, v));
-	const f = Math.min(1, w / Math.max(1e-6, tl + tr), w / Math.max(1e-6, bl + br), h / Math.max(1e-6, tl + bl), h / Math.max(1e-6, tr + br));
-	tl *= f;
-	tr *= f;
-	br *= f;
-	bl *= f;
-	return `M ${x + tl} ${y} H ${x + w - tr} A ${tr} ${tr} 0 0 1 ${x + w} ${y + tr} V ${y + h - br} A ${br} ${br} 0 0 1 ${x + w - br} ${y + h} H ${x + bl} A ${bl} ${bl} 0 0 1 ${x} ${y + h - bl} V ${y + tl} A ${tl} ${tl} 0 0 1 ${x + tl} ${y} Z`;
-}
-var viteHot = void 0;
-if (viteHot) viteHot.accept(() => viteHot.invalidate());
-var EVOLVE_DEFAULTS = {
-	massStiffness: 320,
-	massDamping: 17,
-	sizeStiffness: 170,
-	sizeDamping: 11.5,
-	radiusStiffness: 900,
-	radiusDamping: 60,
-	contentBlur: 7,
-	roundness: 1,
-	cornerDuration: 460,
-	cornerDelay: 0,
-	cornerEase: "cubic-bezier(0.3, 1.05, 0.4, 1)",
-	anticipation: 90,
-	travel: 32
-};
-var easeCache = /* @__PURE__ */ new Map();
-function easingFn(spec) {
-	let fn = easeCache.get(spec);
-	if (fn) return fn;
-	const m = /cubic-bezier\(([^)]+)\)/.exec(spec);
-	if (m) {
-		const [x1, y1, x2, y2] = m[1].split(",").map(Number);
-		fn = (t) => {
-			if (t <= 0) return 0;
-			if (t >= 1) return 1;
-			let lo = 0;
-			let hi = 1;
-			for (let i = 0; i < 24; i++) {
-				const mid = (lo + hi) / 2;
-				if (3 * mid * (1 - mid) * (1 - mid) * x1 + 3 * mid * mid * (1 - mid) * x2 + mid ** 3 < t) lo = mid;
-				else hi = mid;
-			}
-			const u = (lo + hi) / 2;
-			return 3 * u * (1 - u) * (1 - u) * y1 + 3 * u * u * (1 - u) * y2 + u ** 3;
-		};
-	} else if (spec === "ease-in-out") fn = easingFn("cubic-bezier(0.42, 0, 0.58, 1)");
-	else fn = (t) => Math.min(1, Math.max(0, t));
-	easeCache.set(spec, fn);
-	return fn;
-}
-var MOVE_DEFAULTS = {
-	stiffness: 380,
-	damping: 18,
-	stretch: .18,
-	tail: .46,
-	force: .5,
-	bend: 0,
-	bendX: 0
-};
-var MELT_LAYERS = 3;
-function cornerTotalOf(eo) {
-	return Math.max(0, eo.cornerDelay) + Math.max(1, eo.cornerDuration);
-}
-function pillRadius(r, w, h) {
-	return Math.max(0, Math.min(r, Math.min(w, h) / 2));
-}
-function springStep(cur, vel, target, k, c, dt) {
-	const v = vel + (k * (target - cur) - c * vel) * dt;
-	return [cur + v * dt, v];
-}
-function springSteps(cur, vel, target, k, c, dt) {
-	let n = Math.max(1, Math.ceil(dt * 60));
-	const h = dt / n;
-	let p = cur;
-	let v = vel;
-	while (n-- > 0) {
-		const step = springStep(p, v, target, k, c, h);
-		p = step[0];
-		v = step[1];
-	}
-	return [p, v];
-}
-function q$1(v, step) {
-	return Math.round(v / step) * step;
-}
-var SVG_NS = "http://www.w3.org/2000/svg";
-var meltCounter = 0;
-function smoothstep(t) {
-	const c = Math.min(1, Math.max(0, t));
-	return c * c * (3 - 2 * c);
-}
-function svg(tag, attrs) {
-	const el = document.createElementNS(SVG_NS, tag);
-	for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, v);
-	return el;
-}
-function downscaleHref(el) {
-	try {
-		if (!el.complete || !el.naturalWidth) return null;
-		const dw = Math.max(2, Math.min(el.naturalWidth, Math.round((el.offsetWidth || 40) * 3)));
-		const dh = Math.max(2, Math.min(el.naturalHeight, Math.round((el.offsetHeight || 40) * 3)));
-		if (el.naturalWidth <= dw * 1.5) return null;
-		const cv = document.createElement("canvas");
-		cv.width = dw;
-		cv.height = dh;
-		const c2 = cv.getContext("2d");
-		if (!c2) return null;
-		const scale = Math.max(dw / el.naturalWidth, dh / el.naturalHeight);
-		const sw = dw / scale;
-		const sh = dh / scale;
-		c2.drawImage(el, (el.naturalWidth - sw) / 2, (el.naturalHeight - sh) / 2, sw, sh, 0, 0, dw, dh);
-		return cv.toDataURL();
-	} catch {
-		return null;
-	}
-}
-var ObserveEngine = class {
-	constructor(getGroup) {
-		this.getGroup = getGroup;
-		/** Goo blur of the owning group; used to derive the default blend range. */
-		this.gooBlur = 6;
-		this.items = /* @__PURE__ */ new Set();
-		this.awake = false;
-		this.clean = 0;
-		this.raf = 0;
-		this.sourcesReady = false;
-		this.mo = null;
-		this.interval = null;
-		this.removeListeners = [];
-		this.wake = () => {
-			this.clean = 0;
-			if (this.awake || this.items.size === 0) return;
-			this.awake = true;
-			this.raf = requestAnimationFrame(this.loop);
-		};
-		this.lastNow = 0;
-		/** EMA of the raw frame interval (ms) — the melt write pass consults it to
-		*  pick its cadence: every frame while the clock is healthy, backed off to
-		*  ~28fps when frames are dropping (WebKit under CPU-raster load is exactly
-		*  the case that degrades the clock). Seeded at 60Hz-healthy. */
-		this.frameEma = 17;
-		this.loop = (now) => {
-			if (this.items.size === 0) {
-				this.awake = false;
-				this.lastNow = 0;
-				return;
-			}
-			const dt = this.lastNow ? Math.min(.25, Math.max(1 / 240, (now - this.lastNow) / 1e3)) : 1 / 60;
-			if (this.lastNow) this.frameEma += (Math.min(now - this.lastNow, 80) - this.frameEma) * .12;
-			this.lastNow = now;
-			if (this.measureAll(dt)) this.clean = 0;
-			else this.clean++;
-			if (this.clean > 30) {
-				this.awake = false;
-				this.lastNow = 0;
-				return;
-			}
-			this.raf = requestAnimationFrame(this.loop);
-		};
-	}
-	add(t) {
-		const item = {
-			...t,
-			baseW: t.target.offsetWidth || 1,
-			baseH: t.target.offsetHeight || 1,
-			radiusPx: this.resolveRadius(t),
-			last: null,
-			frame: null,
-			lastBlend: null,
-			melt: null,
-			sim: null,
-			motionEnv: 0,
-			tPrev: null,
-			tvx: 0,
-			tvy: 0,
-			lead01: 0,
-			cornerT0: 0,
-			lastTargetMoveT: 0,
-			lastTargetSize: null,
-			morphActive: false,
-			round01: 0,
-			tailEl: null,
-			tailMidA: null,
-			tailMidB: null,
-			tailPhase: 0,
-			bendCur: 0,
-			bendCurX: 0,
-			bendPathEl: null,
-			lastBendD: null,
-			lastBendVars: null,
-			tailX: 0,
-			tailY: 0,
-			tailVx: 0,
-			tailVy: 0,
-			tailR: 0,
-			contentBlurred: false,
-			lastPaint: null,
-			lastTail: null,
-			lastBi: t.blobInset ?? 0,
-			biSmooth: null,
-			meltFade: 0,
-			meltRel: null,
-			meltOp: 1,
-			meltPhase: 0,
-			meltPrev: null,
-			meltGeom: null,
-			meltWroteAt: 0,
-			meltAxis: null,
-			meltHostLast: null,
-			ro: new ResizeObserver(() => {
-				item.baseW = t.target.offsetWidth || 1;
-				item.baseH = t.target.offsetHeight || 1;
-				item.radiusPx = this.resolveRadius(t);
-				this.syncMelt(item);
-				this.wake();
-			})
-		};
-		item.ro.observe(t.target);
-		this.items.add(item);
-		this.refreshMelt(item);
-		if (t.dynamics?.move) {
-			const tail = svg("circle", {
-				cx: "0",
-				cy: "0",
-				r: "0"
-			});
-			const midA = svg("circle", {
-				cx: "0",
-				cy: "0",
-				r: "0"
-			});
-			const midB = svg("circle", {
-				cx: "0",
-				cy: "0",
-				r: "0"
-			});
-			t.blob.parentNode?.insertBefore(tail, t.blob);
-			t.blob.parentNode?.insertBefore(midA, t.blob);
-			t.blob.parentNode?.insertBefore(midB, t.blob);
-			item.tailEl = tail;
-			item.tailMidA = midA;
-			item.tailMidB = midB;
-			const bendPath = svg("path", { d: "" });
-			t.blob.parentNode?.insertBefore(bendPath, t.blob);
-			item.bendPathEl = bendPath;
-		}
-		this.ensureSources();
-		this.measureAll();
-		this.wake();
-		return () => {
-			item.ro.disconnect();
-			this.items.delete(item);
-			this.clearBlend(item);
-			if (item.contentBlurred) item.target.style.removeProperty("filter");
-			item.tailEl?.remove();
-			item.tailMidA?.remove();
-			item.tailMidB?.remove();
-			item.bendPathEl?.remove();
-		};
-	}
-	dispose() {
-		cancelAnimationFrame(this.raf);
-		this.mo?.disconnect();
-		this.removeListeners.forEach((off) => off());
-		this.removeListeners = [];
-		if (this.interval) clearInterval(this.interval);
-		this.items.forEach((i) => i.ro.disconnect());
-		this.items.clear();
-		this.awake = false;
-		this.sourcesReady = false;
-	}
-	resolveRadius(t) {
-		if (t.radius != null) return t.radius;
-		return measureRadius(t.target, t.target.offsetWidth, t.target.offsetHeight)[0];
-	}
-	/** (Re)build the warped-image SVG structure for a melt item. Two graded
-	*  warp layers share ONE noise field (same frequency + seed): a wide gentle
-	*  ripple and a tight strong core. Same field, different displacement
-	*  scales → the layers align and read as a single liquid getting deeper
-	*  toward the contact. The noise frequency is derived from the melt zone,
-	*  so several ripple wavelengths fit across it — a fixed low frequency
-	*  displaces the whole zone as one chunk, which reads as a shifted ghost
-	*  copy instead of liquid. */
-	/** Resize response. The melt DOM only needs REBUILDING when the set of
-	*  images changes; a resize alone just makes the cached corner radii stale.
-	*
-	*  Rebuilding on every resize tore down and recreated three turbulence
-	*  filters plus a pattern + <image> per photo, and WebKit re-decodes and
-	*  re-rasterises all of it synchronously. The pill resizes the moment the
-	*  hover gap opens — i.e. exactly as the flight begins — so that landed as
-	*  a ~120ms main-thread stall. CSS transitions keep running on the
-	*  compositor through a stall, but the silhouette is written from this
-	*  loop, so the liquid froze while the content sailed on: the timing
-	*  mismatch, and it never showed in Chromium because the rebuild is cheap
-	*  enough there to fit in a frame. */
-	syncMelt(item) {
-		if (!item.blend) return;
-		const melt = item.melt;
-		const t = item.target;
-		const imgs = t instanceof HTMLImageElement ? [t] : Array.from(t.querySelectorAll("img"));
-		if (!(!!melt && melt.entries.length === imgs.length && melt.entries.every((e, i) => e.el === imgs[i]))) {
-			this.refreshMelt(item);
-			return;
-		}
-		for (const entry of melt.entries) {
-			entry.radiusPx = measureRadius(entry.el, entry.el.offsetWidth, entry.el.offsetHeight)[0];
-			entry.lastGeom = null;
-		}
-	}
-	refreshMelt(item) {
-		const blend = item.blend;
-		if (!blend) return;
-		const host = blend.host;
-		while (host.firstChild) host.removeChild(host.firstChild);
-		const t = item.target;
-		const imgs = t instanceof HTMLImageElement ? [t] : Array.from(t.querySelectorAll("img"));
-		const uid = `gooey-melt-${++meltCounter}`;
-		const seed = String(meltCounter * 7 % 100);
-		const zone = blend.zone ?? this.gooBlur * 2.2 + 4;
-		const freqK = Math.max(.2, blend.warpFreq ?? 1);
-		const bf = Math.min(.3, Math.max(.01, freqK / (zone * 1.1))).toFixed(4);
-		const octaves = String(Math.max(1, Math.round(blend.detail ?? 2)));
-		const noiseType = blend.warpStyle ?? "fractalNoise";
-		const defs = svg("defs", {});
-		const gradient = svg("radialGradient", { id: `${uid}-g` });
-		gradient.append(svg("stop", {
-			offset: "0%",
-			"stop-color": "#fff"
-		}), svg("stop", {
-			offset: "55%",
-			"stop-color": "#fff"
-		}), svg("stop", {
-			offset: "78%",
-			"stop-color": "#fff",
-			"stop-opacity": "0.55"
-		}), svg("stop", {
-			offset: "100%",
-			"stop-color": "#fff",
-			"stop-opacity": "0"
-		}));
-		defs.append(gradient);
-		const mkLayer = (suffix) => {
-			const filter = svg("filter", {
-				id: `${uid}-f${suffix}`,
-				filterUnits: "userSpaceOnUse",
-				x: "0",
-				y: "0",
-				width: "0",
-				height: "0",
-				"color-interpolation-filters": "sRGB"
-			});
-			const turb = svg("feTurbulence", {
-				type: noiseType,
-				baseFrequency: bf,
-				numOctaves: octaves,
-				seed,
-				result: "noise0"
-			});
-			filter.append(turb);
-			const noiseOffset = svg("feOffset", {
-				in: "noise0",
-				dx: "0",
-				dy: "0",
-				result: "noise"
-			});
-			const disp = svg("feDisplacementMap", {
-				in: "SourceGraphic",
-				in2: "noise",
-				scale: "0",
-				xChannelSelector: "R",
-				yChannelSelector: "G",
-				result: "disp"
-			});
-			filter.append(noiseOffset);
-			const blurEl = svg("feGaussianBlur", {
-				in: "disp",
-				stdDeviation: "0",
-				result: "soft"
-			});
-			const sat = svg("feColorMatrix", {
-				in: "soft",
-				type: "saturate",
-				values: "1.2",
-				result: "col"
-			});
-			const erode = svg("feColorMatrix", {
-				in: "noise",
-				type: "matrix",
-				values: "0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0 1",
-				result: "erode"
-			});
-			const clip = svg("feComposite", {
-				in: "col",
-				in2: "erode",
-				operator: "in"
-			});
-			filter.append(disp, blurEl, sat, erode, clip);
-			const mask = svg("mask", {
-				id: `${uid}-m${suffix}`,
-				maskUnits: "userSpaceOnUse",
-				x: "-10000",
-				y: "-10000",
-				width: "20000",
-				height: "20000"
-			});
-			const circle = svg("circle", {
-				cx: "0",
-				cy: "0",
-				r: "0",
-				fill: `url(#${uid}-g)`
-			});
-			mask.append(circle);
-			defs.append(filter, mask);
-			const gl = svg("g", {});
-			gl.setAttribute("mask", `url(#${uid}-m${suffix})`);
-			gl.setAttribute("opacity", "0");
-			const filtered = svg("g", {});
-			filtered.setAttribute("filter", `url(#${uid}-f${suffix})`);
-			const shift = svg("g", {});
-			filtered.append(shift);
-			gl.append(filtered);
-			return {
-				filter,
-				disp,
-				blurEl,
-				erode,
-				turb,
-				noiseOffset,
-				circle,
-				gl,
-				shift
-			};
-		};
-		const layers = Array.from({ length: MELT_LAYERS }, (_, i) => mkLayer(`l${i}`));
-		host.append(defs, ...layers.map((l) => l.gl));
-		let seam = null;
-		if ((blend.seamBlur ?? 1) > 0) {
-			const filter = svg("filter", {
-				id: `${uid}-fs`,
-				filterUnits: "userSpaceOnUse",
-				x: "0",
-				y: "0",
-				width: "0",
-				height: "0",
-				"color-interpolation-filters": "sRGB"
-			});
-			const blurEl = svg("feGaussianBlur", {
-				in: "SourceGraphic",
-				stdDeviation: "0"
-			});
-			filter.append(blurEl);
-			const mask = svg("mask", {
-				id: `${uid}-ms`,
-				maskUnits: "userSpaceOnUse",
-				x: "-10000",
-				y: "-10000",
-				width: "20000",
-				height: "20000"
-			});
-			const circle = svg("circle", {
-				cx: "0",
-				cy: "0",
-				r: "0",
-				fill: `url(#${uid}-g)`
-			});
-			mask.append(circle);
-			defs.append(filter, mask);
-			const gl = svg("g", {});
-			gl.setAttribute("mask", `url(#${uid}-ms)`);
-			gl.setAttribute("opacity", "0");
-			const filtered = svg("g", {});
-			filtered.setAttribute("filter", `url(#${uid}-fs)`);
-			gl.append(filtered);
-			host.insertBefore(gl, defs.nextSibling);
-			seam = {
-				gl,
-				filter,
-				blurEl,
-				circle
-			};
-		}
-		const entries = imgs.map((el, i) => {
-			const pattern = svg("pattern", {
-				id: `${uid}-p${i}`,
-				patternUnits: "userSpaceOnUse",
-				x: "0",
-				y: "0",
-				width: "1",
-				height: "1"
-			});
-			const image = svg("image", {
-				width: "1",
-				height: "1",
-				preserveAspectRatio: "xMidYMid slice"
-			});
-			image.setAttribute("href", el.currentSrc || el.src);
-			pattern.append(image);
-			defs.append(pattern);
-			const rects = layers.map((l) => {
-				const rect = svg("rect", {
-					x: "0",
-					y: "0",
-					width: "0",
-					height: "0",
-					fill: `url(#${uid}-p${i})`
-				});
-				l.shift.append(rect);
-				return rect;
-			});
-			if (seam) {
-				const rect = svg("rect", {
-					x: "0",
-					y: "0",
-					width: "0",
-					height: "0",
-					fill: `url(#${uid}-p${i})`
-				});
-				seam.gl.firstElementChild.append(rect);
-				rects.push(rect);
-			}
-			return {
-				el,
-				rects,
-				pattern,
-				image,
-				radiusPx: measureRadius(el, el.offsetWidth, el.offsetHeight)[0],
-				lowRes: false,
-				measured: null,
-				lastGeom: null,
-				lastHole: null
-			};
-		});
-		host.setAttribute("opacity", "0");
-		item.melt = {
-			layers,
-			entries,
-			seam
-		};
-		if (blend.surface === "image" && imgs[0]) {
-			const bp = svg("pattern", {
-				id: `${uid}-bp`,
-				patternUnits: "objectBoundingBox",
-				patternContentUnits: "objectBoundingBox",
-				width: "1",
-				height: "1"
-			});
-			const bpImage = svg("image", {
-				width: "1",
-				height: "1",
-				preserveAspectRatio: "xMidYMid slice"
-			});
-			bpImage.setAttribute("href", imgs[0].currentSrc || imgs[0].src);
-			bp.append(bpImage);
-			defs.append(bp);
-			item.blob.setAttribute("fill", `url(#${uid}-bp)`);
-		} else item.blob.removeAttribute("fill");
-	}
-	/** Remove all melt traces: hide the warped overlay, restore image masks. */
-	clearBlend(item) {
-		item.blend?.host.setAttribute("opacity", "0");
-		item.meltHostLast = null;
-		item.meltWroteAt = 0;
-		item.meltAxis = null;
-		for (const layer of item.melt?.layers ?? []) layer.last = void 0;
-		if (item.melt?.seam) {
-			item.melt.seam.last = void 0;
-			item.melt.seam.gl.setAttribute("opacity", "0");
-		}
-		for (const entry of item.melt?.entries ?? []) {
-			entry.el.style.removeProperty("mask-image");
-			entry.el.style.removeProperty("-webkit-mask-image");
-			entry.el.style.removeProperty("mask-composite");
-			entry.el.style.removeProperty("-webkit-mask-composite");
-			entry.lastHole = null;
-			entry.lastGeom = null;
-		}
-	}
-	measureAll(dt = 1 / 60) {
-		const group = this.getGroup();
-		if (!group || this.items.size === 0) return false;
-		const g = group.getBoundingClientRect();
-		let changed = false;
-		for (const item of this.items) {
-			const r = item.target.getBoundingClientRect();
-			item.frame = {
-				x: r.left - g.left,
-				y: r.top - g.top,
-				w: r.width,
-				h: r.height
-			};
-		}
-		for (const item of this.items) {
-			if (!item.blend || !item.melt) continue;
-			for (const entry of item.melt.entries) {
-				const ir = entry.el.getBoundingClientRect();
-				entry.measured = {
-					x: ir.left - g.left,
-					y: ir.top - g.top,
-					w: ir.width,
-					h: ir.height,
-					ow: entry.el.offsetWidth,
-					oh: entry.el.offsetHeight
-				};
-			}
-		}
-		for (const item of this.items) if (this.writeBlob(item, dt)) changed = true;
-		for (const item of this.items) if (item.blend && this.writeBlend(item, dt)) changed = true;
-		return changed;
-	}
-	/** Effective blob inset: bridgeGrow pulls it toward negative (a visible
-	*  liquid coat) as the nearest neighbour approaches.
-	*
-	*  Smoothed on a time constant rather than tracking proximity instantly.
-	*  The raw value is a function of the dragged neighbour's position, so it
-	*  moves as fast as the pointer does and lands on a different value every
-	*  frame; the blob grows symmetrically from it, so that per-frame step is
-	*  visible on the silhouette's far edge as a size flicker. It stayed small
-	*  enough to read as smooth at 60fps, but a frame-rate drop multiplies the
-	*  per-frame delta — which is why the pill's left edge flashed in Safari
-	*  and not in Chromium. dt-based smoothing makes the growth rate identical
-	*  at any frame rate. */
-	effectiveInset(item, dt) {
-		let bi = item.blobInset ?? 0;
-		const grow = item.bridgeGrow ?? 0;
-		if (grow > 0 && item.frame) {
-			const f = item.frame;
-			const range = Math.max(14, this.gooBlur * 3);
-			let best = Infinity;
-			for (const other of this.items) {
-				if (other === item || !other.frame) continue;
-				const o = other.frame;
-				const dx = Math.max(o.x - (f.x + f.w), f.x - (o.x + o.w), 0);
-				const dy = Math.max(o.y - (f.y + f.h), f.y - (o.y + o.h), 0);
-				const gap = Math.hypot(dx, dy);
-				if (gap < best) best = gap;
-			}
-			if (best < range) bi -= grow * smoothstep(1 - best / range);
-		}
-		if (grow <= 0) {
-			item.biSmooth = bi;
-			return bi;
-		}
-		if (item.biSmooth === null) item.biSmooth = bi;
-		else item.biSmooth += (bi - item.biSmooth) * Math.min(1, dt * 18);
-		return item.biSmooth;
-	}
-	writeBlob(item, dt) {
-		const f = item.frame;
-		const dyn = item.dynamics;
-		if (!dyn || !dyn.evolve && !dyn.move) {
-			const bi2 = this.effectiveInset(item, dt);
-			const last = item.last;
-			const frameChanged = !last || Math.abs(last.x - f.x) >= .05 || Math.abs(last.y - f.y) >= .05 || Math.abs(last.w - f.w) >= .05 || Math.abs(last.h - f.h) >= .05;
-			const biChanged = Math.abs(bi2 - item.lastBi) >= .05;
-			if (!frameChanged && !biChanged) return false;
-			item.blob.style.transform = `translate(${f.x + bi2}px, ${f.y + bi2}px)`;
-			if (frameChanged || biChanged) {
-				const bw2 = Math.max(0, f.w - bi2 * 2);
-				const bh2 = Math.max(0, f.h - bi2 * 2);
-				item.blob.setAttribute("width", String(bw2));
-				item.blob.setAttribute("height", String(bh2));
-				const scale = item.baseW > 0 ? f.w / item.baseW : 1;
-				item.blob.setAttribute("rx", String(pillRadius(item.radiusPx * scale - bi2, bw2, bh2)));
-			}
-			item.lastPaint = null;
-			item.last = f;
-			item.lastBi = bi2;
-			return true;
-		}
-		const tcx = f.x + f.w / 2;
-		const tcy = f.y + f.h / 2;
-		let tr;
-		if (dyn.evolve) {
-			const ow = item.target.offsetWidth;
-			const oh = item.target.offsetHeight;
-			tr = measureRadius(item.target, ow, oh)[0];
-		} else tr = item.radiusPx * (item.baseW > 0 ? f.w / item.baseW : 1);
-		if (!item.sim) item.sim = {
-			cx: tcx,
-			cy: tcy,
-			w: f.w,
-			h: f.h,
-			r: tr,
-			vcx: 0,
-			vcy: 0,
-			vw: 0,
-			vh: 0,
-			vr: 0
-		};
-		const s = item.sim;
-		if (dyn.move) {
-			const mo = dyn.moveOpts ?? MOVE_DEFAULTS;
-			[s.cx, s.vcx] = springSteps(s.cx, s.vcx, tcx, mo.stiffness, mo.damping, dt);
-			[s.cy, s.vcy] = springSteps(s.cy, s.vcy, tcy, mo.stiffness, mo.damping, dt);
-		} else if (dyn.evolve) {
-			const eo = dyn.evolveOpts ?? EVOLVE_DEFAULTS;
-			const rawVx = item.tPrev ? (tcx - item.tPrev.cx) / dt : 0;
-			const rawVy = item.tPrev ? (tcy - item.tPrev.cy) / dt : 0;
-			item.tvx = item.tvx * .7 + rawVx * .3;
-			item.tvy = item.tvy * .7 + rawVy * .3;
-			item.tPrev = {
-				cx: tcx,
-				cy: tcy
-			};
-			const remX = tcx - s.cx;
-			const remY = tcy - s.cy;
-			const rem = Math.hypot(remX, remY);
-			const vMag = Math.hypot(item.tvx, item.tvy);
-			let dx = 0;
-			let dy = 0;
-			if (vMag > .001) {
-				dx = item.tvx / vMag;
-				dy = item.tvy / vMag;
-			} else if (rem > .001) {
-				dx = remX / rem;
-				dy = remY / rem;
-			}
-			const tau = Math.max(0, eo.anticipation) / 1e3;
-			const k = tau > 0 ? 1 - Math.exp(-dt / tau) : 1;
-			item.lead01 += ((rem > .5 ? 1 : 0) - item.lead01) * k;
-			const reach = Math.min(Math.max(0, eo.travel) * item.lead01, rem);
-			const ox = dx * reach;
-			const oy = dy * reach;
-			[s.cx, s.vcx] = springSteps(s.cx, s.vcx, tcx + ox, eo.massStiffness, eo.massDamping, dt);
-			[s.cy, s.vcy] = springSteps(s.cy, s.vcy, tcy + oy, eo.massStiffness, eo.massDamping, dt);
-		} else {
-			s.cx = tcx;
-			s.cy = tcy;
-			s.vcx = 0;
-			s.vcy = 0;
-		}
-		if (dyn.evolve) {
-			const eo = dyn.evolveOpts ?? EVOLVE_DEFAULTS;
-			[s.w, s.vw] = springSteps(s.w, s.vw, f.w, eo.sizeStiffness, eo.sizeDamping, dt);
-			[s.h, s.vh] = springSteps(s.h, s.vh, f.h, eo.sizeStiffness, eo.sizeDamping, dt);
-			[s.r, s.vr] = springSteps(s.r, s.vr, tr, eo.radiusStiffness, eo.radiusDamping, dt);
-		} else {
-			s.w = f.w;
-			s.h = f.h;
-			s.r = tr;
-			s.vw = 0;
-			s.vh = 0;
-			s.vr = 0;
-		}
-		let extra = "";
-		const speed = Math.hypot(s.vcx, s.vcy);
-		if (dyn.move && speed > 2) {
-			const st = Math.min((dyn.moveOpts ?? MOVE_DEFAULTS).stretch, speed * 6e-4);
-			const a = Math.round(Math.atan2(s.vcy, s.vcx) * 100) / 100;
-			extra += ` rotate(${a}rad) scale(${(1 + st).toFixed(3)}, ${(1 / (1 + st * .65)).toFixed(3)}) rotate(${-a}rad)`;
-		}
-		if (dyn.move && item.tailEl) {
-			const round = (v) => Math.round(v * 10) / 10;
-			if (item.tailR === 0 && Math.abs(item.tailX) < .001 && Math.abs(item.tailY) < .001) {
-				item.tailX = s.cx;
-				item.tailY = s.cy;
-			}
-			[item.tailX, item.tailVx] = springSteps(item.tailX, item.tailVx, s.cx, 170, 22, dt);
-			[item.tailY, item.tailVy] = springSteps(item.tailY, item.tailVy, s.cy, 170, 22, dt);
-			const bi2 = item.blobInset ?? 0;
-			const ux = speed > .001 ? s.vcx / speed : 1;
-			const uy = speed > .001 ? s.vcy / speed : 0;
-			const perp = Math.max(4, Math.abs(ux) * s.h + Math.abs(uy) * s.w - bi2 * 2);
-			const halfAlong = (Math.abs(ux) * s.w + Math.abs(uy) * s.h) / 2;
-			const base = perp / 2;
-			const lagX = item.tailX - s.cx;
-			const lagY = item.tailY - s.cy;
-			const lag = Math.hypot(lagX, lagY);
-			const mo = dyn.moveOpts ?? MOVE_DEFAULTS;
-			const maxLag = halfAlong + base * (.2 + mo.force * 1.6);
-			if (lag > maxLag) {
-				item.tailX = s.cx + lagX / lag * maxLag;
-				item.tailY = s.cy + lagY / lag * maxLag;
-			}
-			const tailK = mo.tail;
-			const onset = Math.max(0, Math.min(1, (speed - 20) / 120));
-			const targetR = base * tailK * onset;
-			item.tailR += (targetR - item.tailR) * Math.min(1, dt * 10);
-			if (item.tailR < .3) {
-				if (item.lastTail !== "hidden") {
-					item.tailEl.setAttribute("r", "0");
-					item.tailMidA?.setAttribute("r", "0");
-					item.tailMidB?.setAttribute("r", "0");
-					item.lastTail = "hidden";
-				}
-			} else {
-				item.tailPhase += speed * dt * .045;
-				const wob = item.tailR * .16;
-				const px = -uy;
-				const py = ux;
-				const w1 = Math.sin(item.tailPhase) * wob;
-				const w2 = Math.sin(item.tailPhase + 2.4) * -wob;
-				const aX = s.cx + lagX * .45 + px * w1;
-				const aY = s.cy + lagY * .45 + py * w1;
-				const bX = s.cx + lagX * .75 + px * w2;
-				const bY = s.cy + lagY * .75 + py * w2;
-				const tail = `${round(item.tailX)},${round(item.tailY)},${round(item.tailR)},${round(aX)},${round(aY)},${round(bX)},${round(bY)}`;
-				if (tail !== item.lastTail) {
-					item.tailEl.setAttribute("cx", String(round(item.tailX)));
-					item.tailEl.setAttribute("cy", String(round(item.tailY)));
-					item.tailEl.setAttribute("r", String(round(item.tailR)));
-					if (item.tailMidA) {
-						item.tailMidA.setAttribute("cx", String(round(aX)));
-						item.tailMidA.setAttribute("cy", String(round(aY)));
-						item.tailMidA.setAttribute("r", String(round(item.tailR * .62)));
-					}
-					if (item.tailMidB) {
-						item.tailMidB.setAttribute("cx", String(round(bX)));
-						item.tailMidB.setAttribute("cy", String(round(bY)));
-						item.tailMidB.setAttribute("r", String(round(item.tailR * .4)));
-					}
-					item.lastTail = tail;
-				}
-			}
-		}
-		let renderR = Math.max(0, s.r);
-		let cornerActive = false;
-		if (dyn.evolve) {
-			const eo = dyn.evolveOpts ?? EVOLVE_DEFAULTS;
-			const now = performance.now();
-			const prevSize = item.lastTargetSize;
-			if ((prevSize ? Math.abs(f.w - prevSize.w) + Math.abs(f.h - prevSize.h) : 0) > .5) {
-				if (!item.morphActive) {
-					item.cornerT0 = now;
-					item.morphActive = true;
-				}
-				item.lastTargetMoveT = now;
-			} else if (item.morphActive && now - item.lastTargetMoveT > 150 && now - item.cornerT0 > cornerTotalOf(eo)) item.morphActive = false;
-			item.lastTargetSize = {
-				w: f.w,
-				h: f.h
-			};
-			const cornerTotal = cornerTotalOf(eo);
-			let target01 = 0;
-			if (item.cornerT0 > 0 && eo.roundness > 0 && now - item.cornerT0 < cornerTotal) {
-				const p = Math.min(1, Math.max(0, (now - item.cornerT0 - Math.max(0, eo.cornerDelay)) / Math.max(1, eo.cornerDuration)));
-				const eased = easingFn(eo.cornerEase)(p);
-				target01 = Math.min(1, Math.max(0, (1 - eased) * eo.roundness));
-			}
-			const maxStep = dt * 8;
-			item.round01 += Math.max(-maxStep, Math.min(maxStep, target01 - item.round01));
-			cornerActive = item.cornerT0 > 0 && now - item.cornerT0 < cornerTotal + 80 || Math.abs(target01 - item.round01) > .004 || item.round01 > .004;
-			if (item.round01 > .001) {
-				const roundTarget = Math.max(Math.min(s.w, s.h) / 2, renderR);
-				renderR = renderR + (roundTarget - renderR) * item.round01;
-				renderR = Math.max(renderR, tr);
-			}
-			const motionRaw = Math.min(1, (Math.hypot(s.vcx, s.vcy) + Math.abs(s.vw) + Math.abs(s.vh)) / 420);
-			item.motionEnv = Math.max(motionRaw, item.motionEnv - dt * 1.9);
-			const motion = item.motionEnv;
-			const blurPx = motion * motion * Math.max(0, eo.contentBlur);
-			if (blurPx > .3) {
-				item.target.style.filter = `blur(${blurPx.toFixed(1)}px)`;
-				item.contentBlurred = true;
-			} else if (item.contentBlurred) {
-				item.target.style.removeProperty("filter");
-				item.contentBlurred = false;
-			}
-		}
-		const bi = item.blobInset ?? 0;
-		const bw = Math.max(0, s.w - bi * 2);
-		const bh = Math.max(0, s.h - bi * 2);
-		const paintRx = pillRadius(renderR - bi, bw, bh);
-		let bendD = "";
-		if (dyn.move && item.bendPathEl) {
-			const mo = dyn.moveOpts ?? MOVE_DEFAULTS;
-			const cap = Math.min(bw, bh) * .5;
-			const bTy = Math.max(-cap, Math.min(cap, s.vcy * .05)) * mo.bend;
-			const capX = Math.min(bw, bh) * .9;
-			const bTx = Math.max(-capX, Math.min(capX, s.vcx * .09)) * mo.bendX;
-			item.bendCur += (bTy - item.bendCur) * Math.min(1, dt * 9);
-			item.bendCurX += (bTx - item.bendCurX) * Math.min(1, dt * 9);
-			const bvx = Math.round(item.bendCurX * 10) / 10;
-			const bvy = Math.round(item.bendCur * 10) / 10;
-			const bendVars = `${bvx},${bvy}`;
-			if (bendVars !== item.lastBendVars) {
-				item.target.style.setProperty("--lg-bend-x", `${bvx}px`);
-				item.target.style.setProperty("--lg-bend-y", `${bvy}px`);
-				item.target.style.setProperty("--lg-bend-xn", String(bvx));
-				item.target.style.setProperty("--lg-bend-yn", String(bvy));
-				item.lastBendVars = bendVars;
-			}
-			if ((Math.abs(item.bendCur) > .5 || Math.abs(item.bendCurX) > .5) && bw > 1 && bh > 1) {
-				const r = Math.min(paintRx, bw / 2, bh / 2);
-				const cy = Math.round(item.bendCur * 2 * 10) / 10;
-				const k = item.bendCurX;
-				const rxR = Math.max(r * .2, Math.min(r * 3, k > 0 ? r - .8 * k : r + 1.6 * -k));
-				const rxL = Math.max(r * .2, Math.min(r * 3, k > 0 ? r + 1.6 * k : r - .8 * -k));
-				const K = .5523;
-				const f2 = (v) => Math.round(v * 10) / 10;
-				bendD = `M ${f2(rxL)} 0 Q ${f2(bw / 2)} ${cy} ${f2(bw - rxR)} 0 C ${f2(bw - rxR + K * rxR)} 0 ${f2(bw)} ${f2(r - K * r)} ${f2(bw)} ${f2(r)} L ${f2(bw)} ${f2(bh - r)} C ${f2(bw)} ${f2(bh - r + K * r)} ${f2(bw - rxR + K * rxR)} ${f2(bh)} ${f2(bw - rxR)} ${f2(bh)} Q ${f2(bw / 2)} ${f2(bh + item.bendCur * 2)} ${f2(rxL)} ${f2(bh)} C ${f2(rxL - K * rxL)} ${f2(bh)} 0 ${f2(bh - r + K * r)} 0 ${f2(bh - r)} L 0 ${f2(r)} C 0 ${f2(r - K * r)} ${f2(rxL - K * rxL)} 0 ${f2(rxL)} 0 Z`;
-			}
-		}
-		const bending = bendD !== "";
-		const paint = {
-			t: `translate(${s.cx - s.w / 2 + bi}px, ${s.cy - s.h / 2 + bi}px)` + extra,
-			w: bending ? "0" : String(bw),
-			h: String(bh),
-			rx: String(paintRx)
-		};
-		const lp = item.lastPaint;
-		if (!lp || lp.t !== paint.t) item.blob.style.transform = paint.t;
-		if (!lp || lp.w !== paint.w) item.blob.setAttribute("width", paint.w);
-		if (!lp || lp.h !== paint.h) item.blob.setAttribute("height", paint.h);
-		if (!lp || lp.rx !== paint.rx) item.blob.setAttribute("rx", paint.rx);
-		item.lastPaint = paint;
-		if (item.bendPathEl) {
-			if (bendD !== (item.lastBendD ?? "")) {
-				item.bendPathEl.setAttribute("d", bendD);
-				item.lastBendD = bendD;
-			}
-			if (bending) item.bendPathEl.style.transform = paint.t;
-		}
-		item.last = f;
-		return !(Math.abs(s.cx - tcx) < .05 && Math.abs(s.cy - tcy) < .05 && Math.abs(s.w - f.w) < .05 && Math.abs(s.h - f.h) < .05 && Math.abs(s.r - tr) < .05 && speed < 1 && Math.abs(s.vw) + Math.abs(s.vh) + Math.abs(s.vr) < 1 && item.motionEnv < .01 && item.tailR < .3 && !cornerActive);
-	}
-	/** Nearest-neighbour proximity → a liquid warp-melt at the contact point.
-	*  The strength is ONE smoothed value: fast attack while approaching, and
-	*  a gradual `releaseMs` decay whenever the target drops — whether from a
-	*  drag release (`active: false`), moving out of range, or absorption. No
-	*  path clears instantly. */
-	writeBlend(item, dt) {
-		const f = item.frame;
-		const blend = item.blend;
-		const melt = item.melt;
-		if (!melt) return false;
-		const range = blend.range ?? Math.max(10, this.gooBlur * 2.5);
-		let bestGap = Infinity;
-		let bestOther = null;
-		for (const other of this.items) {
-			if (other === item || !other.frame) continue;
-			const o2 = other.frame;
-			const dx = Math.max(o2.x - (f.x + f.w), f.x - (o2.x + o2.w), 0);
-			const dy = Math.max(o2.y - (f.y + f.h), f.y - (o2.y + o2.h), 0);
-			const gap = Math.hypot(dx, dy);
-			if (gap < bestGap) {
-				bestGap = gap;
-				bestOther = o2;
-			}
-		}
-		let embed = 0;
-		let contactSpan = 0;
-		if (bestOther && bestGap === 0) {
-			const o2 = bestOther;
-			const ox = Math.min(f.x + f.w, o2.x + o2.w) - Math.max(f.x, o2.x);
-			const oy = Math.min(f.y + f.h, o2.y + o2.h) - Math.max(f.y, o2.y);
-			const span = Math.max(1, Math.min(f.w, f.h, o2.w, o2.h));
-			embed = Math.max(0, Math.min(ox, oy)) / span;
-			contactSpan = Math.max(0, Math.max(ox, oy));
-		}
-		let sTarget = 0;
-		if (bestOther && bestGap < range && blend.active !== false) {
-			const sRaw = smoothstep(Math.min(1, (1 - bestGap / range) / .65));
-			const strength = Math.max(0, Math.min(1, blend.strength ?? 1));
-			const sink = Math.max(.01, blend.sink ?? .45);
-			const sunk = smoothstep(Math.max(0, Math.min(1, (embed - sink * .2) / Math.max(.01, sink * .8))));
-			sTarget = Math.pow(sRaw, 1.25) * strength * (1 - sunk);
-		}
-		if (sTarget >= item.meltFade) {
-			item.meltFade += (sTarget - item.meltFade) * Math.min(1, dt * 16);
-			item.meltRel = null;
-		} else if (sTarget > .02) {
-			item.meltFade += (sTarget - item.meltFade) * Math.min(1, dt * 6);
-			item.meltRel = null;
-		} else {
-			const relMs = Math.max(40, Math.max(blend.releaseMs ?? 240, blend.fadeMs ?? blend.releaseMs ?? 240));
-			if (!item.meltRel) item.meltRel = {
-				from: item.meltFade,
-				t: 0
-			};
-			const rel2 = item.meltRel;
-			rel2.t += dt * 1e3;
-			const k = Math.min(1, rel2.t / relMs);
-			item.meltFade = sTarget + (rel2.from - sTarget) * (1 - k) * (1 - k);
-		}
-		if (sTarget === 0 && item.meltFade < .001) item.meltFade = 0;
-		const s = item.meltFade;
-		if (s <= .001) {
-			if (item.lastBlend && item.lastBlend.s !== 0) {
-				this.clearBlend(item);
-				item.lastBlend = {
-					cx: 0,
-					cy: 0,
-					s: 0,
-					d: 0,
-					pk: ""
-				};
-				return true;
-			}
-			return false;
-		}
-		let o = bestOther;
-		if ((!o || bestGap >= range) && item.meltGeom) o = item.meltGeom.o;
-		if (!o) return false;
-		const cx = f.x + f.w < o.x ? (f.x + f.w + o.x) / 2 : o.x + o.w < f.x ? (o.x + o.w + f.x) / 2 : (Math.max(f.x, o.x) + Math.min(f.x + f.w, o.x + o.w)) / 2;
-		const cy = f.y + f.h < o.y ? (f.y + f.h + o.y) / 2 : o.y + o.h < f.y ? (o.y + o.h + f.y) / 2 : (Math.max(f.y, o.y) + Math.min(f.y + f.h, o.y + o.h)) / 2;
-		item.meltGeom = { o: { ...o } };
-		const rel = item.meltRel;
-		const fadeMs = Math.max(40, blend.fadeMs ?? blend.releaseMs ?? 240);
-		const fadeK = rel ? Math.min(1, rel.t / fadeMs) : 0;
-		const relFade = rel ? (1 - fadeK) * (1 - fadeK) : 1;
-		const sStruct = rel ? Math.min(1, rel.from * (.55 + .45 * (1 - fadeK))) : s;
-		const eStruct = sStruct * sStruct * (3 - 2 * sStruct);
-		item.meltOp = relFade < item.meltOp ? relFade : item.meltOp + (relFade - item.meltOp) * Math.min(1, dt * 16);
-		const zone = blend.zone ?? this.gooBlur * 2.2 + 4;
-		const d = Math.min(Math.min(f.w, f.h) * .9, zone * (.7 + .6 * sStruct));
-		const flowSpeed = Math.max(0, blend.flowSpeed ?? 26);
-		const prevPos = item.meltPrev;
-		const moveSpeed = prevPos ? Math.hypot(f.x - prevPos.x, f.y - prevPos.y) / Math.max(.001, dt) : 0;
-		item.meltPrev = {
-			x: f.x,
-			y: f.y
-		};
-		const phaseAdv = Math.min(dt, 1 / 24) * flowSpeed * .12 * Math.min(1, moveSpeed / 40);
-		item.meltPhase += phaseAdv;
-		const lb = item.lastBlend;
-		const paramKey = `${blend.seamBlur ?? ""}/${blend.strength ?? ""}/${blend.warp}/${blend.blur}/${blend.mix ?? ""}/${blend.gravity ?? ""}`;
-		if (phaseAdv < 1e-4 && lb && lb.pk === paramKey && Math.abs(lb.cx - cx) < .05 && Math.abs(lb.cy - cy) < .05 && Math.abs(lb.s - s) < .005 && Math.abs(lb.d - d) < .05) return false;
-		const nowMs = performance.now();
-		if (this.frameEma > 20 && nowMs - item.meltWroteAt < 35) return true;
-		item.meltWroteAt = nowMs;
-		const round = (v) => Math.round(v * 10) / 10;
-		const host = blend.host;
-		const n = melt.layers.length;
-		const ncx = o.x + o.w / 2;
-		const ncy = o.y + o.h / 2;
-		const gdx = ncx - cx;
-		const gdy = ncy - cy;
-		const gdl = Math.hypot(gdx, gdy) || 1;
-		const gux = gdx / gdl;
-		const guy = gdy / gdl;
-		const gAmt = Math.max(0, blend.gravity ?? 25) * eStruct;
-		const gDeg = round(Math.atan2(guy, gux) * 180 / Math.PI);
-		const r3 = (v) => Math.round(v * 1e3) / 1e3;
-		const taper = Math.max(0, Math.min(1, blend.taper ?? .65));
-		const freqK = Math.max(.2, blend.warpFreq ?? 1);
-		const zoneBase = blend.zone ?? this.gooBlur * 2.2 + 4;
-		const bfBase = Math.min(.3, Math.max(.01, freqK / (zoneBase * 1.1)));
-		const alongF = (bfBase * .35).toFixed(4);
-		const acrossF = (bfBase * 1.6).toFixed(4);
-		const ax = Math.abs(gux);
-		const ay = Math.abs(guy);
-		const axis = item.meltAxis === "x" ? ay > ax * 1.25 ? "y" : "x" : item.meltAxis === "y" ? ax > ay * 1.25 ? "x" : "y" : ax >= ay ? "x" : "y";
-		item.meltAxis = axis;
-		const bfStr = axis === "x" ? `${alongF} ${acrossF}` : `${acrossF} ${alongF}`;
-		const bx = cx + gux * d * .05;
-		const by = cy + guy * d * .05;
-		const layerVals = melt.layers.map((_, i) => {
-			const t = n > 1 ? i / (n - 1) : 1;
-			const blurK = .15 + .85 * Math.pow(t, 1.4);
-			const warpK = .45 + .55 * t;
-			const pr = .7 + .45 * t;
-			const oa = 6 * Math.sin(item.meltPhase * pr);
-			const ob = 2 * Math.sin(item.meltPhase * pr * 1.31 + 1.7);
-			return [
-				String(q$1(blend.warp * warpK * eStruct, .25)),
-				String(q$1(blend.blur * blurK * eStruct, .25)),
-				String(q$1(gux * oa - guy * ob, .5)),
-				String(q$1(guy * oa + gux * ob, .5)),
-				String(q$1(bx, .5)),
-				String(q$1(by, .5)),
-				String(q$1(d * (.95 - .55 * t), .5)),
-				String(q$1(Math.min(1, eStruct * (.75 + .25 * t)), .02))
-			];
-		});
-		const anchorX = cx - gux * d;
-		const anchorY = cy - guy * d;
-		const settle = 1 - .45 * smoothstep(Math.min(1, embed * 2.2));
-		const kFlow = Math.min(2.2, (gAmt + bestGap) / Math.max(8, 2 * d)) * (.5 + taper) * settle;
-		const flow = (k) => {
-			const sx = r3(1 + kFlow * k);
-			const sy = r3(1 / (1 + kFlow * .35 * k));
-			return `translate(${round(anchorX)}, ${round(anchorY)}) rotate(${gDeg}) scale(${sx}, ${sy}) rotate(${-gDeg}) translate(${round(-anchorX)}, ${round(-anchorY)})`;
-		};
-		const mixAmt = Math.max(0, Math.min(1, blend.mix ?? 0)) * eStruct;
-		const erodeRow = (amt) => {
-			if (amt < .002) return "0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0 1";
-			const k = r3(1 + 4 * amt);
-			return `0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  ${k} 0 0 0 ${r3(1 - k * (.38 + .12 * amt))}`;
-		};
-		const elong = q$1(1 + Math.min(1.8, bestGap / Math.max(8, 2 * d)), .05);
-		const zoneT = elong > 1.001 ? `translate(${round(bx)}, ${round(by)}) rotate(${gDeg}) scale(${r3(elong)}, 1) rotate(${-gDeg}) translate(${round(-bx)}, ${round(-by)})` : "";
-		const spread = blend.blur * 2.5 + blend.warp + gAmt * .5 + kFlow * d + 8;
-		const rr = q$1(d * 1.15 * elong + spread, 8);
-		const regionX = String(q$1(bx - rr, 8));
-		const regionY = String(q$1(by - rr, 8));
-		const regionW = String(q$1(rr * 2, 8));
-		melt.layers.forEach((layer, i) => {
-			const t = n > 1 ? i / (n - 1) : 1;
-			const v = layerVals[i];
-			const shiftT = flow(.4 + .6 * t);
-			const erodeV = erodeRow(q$1(mixAmt * (.15 + .85 * t), .01));
-			const fp = v.join(",") + "|" + bfStr + "|" + shiftT + "|" + erodeV + "|" + zoneT + "|" + regionX + "," + regionY + "," + regionW;
-			if (layer.last === fp) return;
-			layer.last = fp;
-			layer.filter.setAttribute("x", regionX);
-			layer.filter.setAttribute("y", regionY);
-			layer.filter.setAttribute("width", regionW);
-			layer.filter.setAttribute("height", regionW);
-			layer.disp.setAttribute("scale", v[0]);
-			layer.blurEl.setAttribute("stdDeviation", v[1]);
-			if (layer.turb.getAttribute("baseFrequency") !== bfStr) layer.turb.setAttribute("baseFrequency", bfStr);
-			layer.noiseOffset.setAttribute("dx", v[2]);
-			layer.noiseOffset.setAttribute("dy", v[3]);
-			layer.circle.setAttribute("cx", v[4]);
-			layer.circle.setAttribute("cy", v[5]);
-			layer.circle.setAttribute("r", v[6]);
-			if (zoneT) layer.circle.setAttribute("transform", zoneT);
-			else layer.circle.removeAttribute("transform");
-			layer.gl.setAttribute("opacity", v[7]);
-			layer.shift.setAttribute("transform", shiftT);
-			layer.erode.setAttribute("values", erodeV);
-		});
-		if (melt.seam) {
-			const seam = melt.seam;
-			const sBlur = q$1((blend.seamBlur ?? blend.blur * 1.6) * eStruct, .25);
-			const sOp = q$1(Math.min(1, eStruct * 1.2) * .55, .02);
-			const sR = q$1(d * 1.25, .5);
-			const fp = `${sBlur}|${sOp}|${q$1(bx, .5)},${q$1(by, .5)},${sR}|${zoneT}|${regionX},${regionY},${regionW}`;
-			if (seam.last !== fp) {
-				seam.last = fp;
-				seam.filter.setAttribute("x", regionX);
-				seam.filter.setAttribute("y", regionY);
-				seam.filter.setAttribute("width", regionW);
-				seam.filter.setAttribute("height", regionW);
-				seam.blurEl.setAttribute("stdDeviation", String(sBlur));
-				seam.circle.setAttribute("cx", String(q$1(bx, .5)));
-				seam.circle.setAttribute("cy", String(q$1(by, .5)));
-				seam.circle.setAttribute("r", String(sR));
-				if (zoneT) seam.circle.setAttribute("transform", zoneT);
-				else seam.circle.removeAttribute("transform");
-				seam.gl.setAttribute("opacity", String(sOp));
-			}
-		}
-		const icx = f.x + f.w / 2;
-		const icy = f.y + f.h / 2;
-		const ang = Math.atan2(cy - icy, cx - icx);
-		const pull = blend.pull * sStruct;
-		const hostStr = r3(item.meltOp).toString() + `|translate(${round(Math.cos(ang) * pull)}px, ${round(Math.sin(ang) * pull)}px)`;
-		if (hostStr !== item.meltHostLast) {
-			item.meltHostLast = hostStr;
-			const parts = hostStr.split("|");
-			host.setAttribute("opacity", parts[0]);
-			host.style.transform = parts[1];
-		}
-		const bridgeRange = Math.max(10, this.gooBlur * 2.5);
-		const sBridge = bestOther ? bestGap < bridgeRange ? smoothstep(1 - bestGap / bridgeRange) : 0 : s;
-		const holeAlpha = q$1(Math.max(0, 1 - Math.min(s, sBridge) * 2.2), .05).toFixed(2);
-		const holeMid = (Math.round((1 + 2 * Number(holeAlpha)) / 3 * 20) / 20).toFixed(2);
-		for (const entry of melt.entries) {
-			if (!entry.lowRes) {
-				const lo = downscaleHref(entry.el);
-				if (lo) {
-					entry.image.setAttribute("href", lo);
-					entry.lowRes = true;
-				} else if (entry.el.complete && entry.el.naturalWidth) entry.lowRes = true;
-			}
-			const ir = entry.measured;
-			if (!ir || ir.w < 1 || ir.h < 1) continue;
-			const ix = ir.x;
-			const iy = ir.y;
-			const kx = (ir.ow || ir.w) / ir.w;
-			const geom = `${round(ix)},${round(iy)},${round(ir.w)},${round(ir.h)},${round(pillRadius(entry.radiusPx / (kx || 1), ir.w, ir.h))}`;
-			if (geom !== entry.lastGeom) {
-				entry.lastGeom = geom;
-				for (const rect of entry.rects) {
-					rect.setAttribute("x", String(round(ix)));
-					rect.setAttribute("y", String(round(iy)));
-					rect.setAttribute("width", String(round(ir.w)));
-					rect.setAttribute("height", String(round(ir.h)));
-					rect.setAttribute("rx", String(round(pillRadius(entry.radiusPx / (kx || 1), ir.w, ir.h))));
-				}
-				entry.pattern.setAttribute("x", String(round(ix)));
-				entry.pattern.setAttribute("y", String(round(iy)));
-				entry.pattern.setAttribute("width", String(round(ir.w)));
-				entry.pattern.setAttribute("height", String(round(ir.h)));
-				entry.image.setAttribute("width", String(round(ir.w)));
-				entry.image.setAttribute("height", String(round(ir.h)));
-			}
-			const ky = (ir.oh || ir.h) / ir.h;
-			if (Math.hypot(Math.max(ix - cx, cx - (ix + ir.w), 0), Math.max(iy - cy, cy - (iy + ir.h), 0)) > d) {
-				if (entry.lastHole !== null) {
-					entry.lastHole = null;
-					entry.el.style.removeProperty("mask-image");
-					entry.el.style.removeProperty("-webkit-mask-image");
-					entry.el.style.removeProperty("mask-composite");
-					entry.el.style.removeProperty("-webkit-mask-composite");
-				}
-				continue;
-			}
-			const ow = ir.ow || ir.w;
-			const oh = ir.oh || ir.h;
-			const rim = Math.min(ow, oh) / 2;
-			let lx = (cx - ix) * kx;
-			let ly = (cy - iy) * ky;
-			let vx = lx - ow / 2;
-			let vy = ly - oh / 2;
-			const vlen = Math.hypot(vx, vy);
-			if (vlen < rim) {
-				if (vlen < .001) {
-					vx = gux;
-					vy = guy;
-				} else {
-					vx /= vlen;
-					vy /= vlen;
-				}
-				lx = ow / 2 + vx * rim;
-				ly = oh / 2 + vy * rim;
-			}
-			const hx = Math.round(lx);
-			const hy = Math.round(ly);
-			const hd = q$1(Math.min(Math.max(d, contactSpan * .75) * Math.min(kx, ky), rim), 1);
-			const far = round(Math.max(Math.hypot(hx, hy), Math.hypot(hx - ow, hy), Math.hypot(hx, hy - oh), Math.hypot(hx - ow, hy - oh))) + 2;
-			let hole;
-			if (bestGap === 0 && contactSpan > 4 && bestOther) {
-				const o2 = bestOther;
-				const ncx2 = (o2.x + o2.w / 2 - ix) * kx;
-				const ncy2 = (o2.y + o2.h / 2 - iy) * ky;
-				const ovx0 = (Math.max(f.x, o2.x) - ix) * kx;
-				const ovy0 = (Math.max(f.y, o2.y) - iy) * ky;
-				const ovx1 = (Math.min(f.x + f.w, o2.x + o2.w) - ix) * kx;
-				const ovy1 = (Math.min(f.y + f.h, o2.y + o2.h) - iy) * ky;
-				const rEnd = Math.round(Math.max(Math.hypot(ovx0 - ncx2, ovy0 - ncy2), Math.hypot(ovx1 - ncx2, ovy0 - ncy2), Math.hypot(ovx0 - ncx2, ovy1 - ncy2), Math.hypot(ovx1 - ncx2, ovy1 - ncy2)) + 3);
-				const band = Math.round(Math.min(rim * 2.6, Math.max(hd, (blend.seamBlur ?? blend.blur * 1.6) * 3.2)));
-				const rCore = Math.max(0, rEnd - band);
-				const farR = Math.round(Math.max(Math.hypot(ncx2, ncy2), Math.hypot(ncx2 - ow, ncy2), Math.hypot(ncx2, ncy2 - oh), Math.hypot(ncx2 - ow, ncy2 - oh))) + 2;
-				hole = `radial-gradient(circle at ${Math.round(ncx2)}px ${Math.round(ncy2)}px, rgba(255,255,255,${holeAlpha}) ${rCore}px, #fff ${rEnd}px, #fff ${farR}px)`;
-			} else hole = `radial-gradient(circle at ${hx}px ${hy}px, rgba(255,255,255,${holeAlpha}) ${round(hd * .2)}px, rgba(255,255,255,${holeMid}) ${round(hd * .45)}px, #fff ${round(hd * .78)}px, #fff ${far}px)`;
-			if (hole !== entry.lastHole) {
-				entry.lastHole = hole;
-				entry.el.style.setProperty("mask-image", hole);
-				entry.el.style.setProperty("-webkit-mask-image", hole);
-				entry.el.style.removeProperty("mask-composite");
-				entry.el.style.removeProperty("-webkit-mask-composite");
-			}
-		}
-		item.lastBlend = {
-			cx,
-			cy,
-			s,
-			d,
-			pk: paramKey
-		};
-		return true;
-	}
-	ensureSources() {
-		if (this.sourcesReady) return;
-		const group = this.getGroup();
-		if (!group) return;
-		this.sourcesReady = true;
-		this.mo = new MutationObserver((muts) => {
-			for (const m of muts) {
-				const t = m.target;
-				if (!(t instanceof Element) || !t.closest("[data-gooey-svg], [data-gooey-overlay]")) {
-					this.wake();
-					return;
-				}
-			}
-		});
-		this.mo.observe(group, {
-			attributes: true,
-			childList: true,
-			subtree: true,
-			attributeFilter: ["style", "class"]
-		});
-		const wake = () => this.wake();
-		for (const type of [
-			"transitionrun",
-			"animationstart",
-			"pointerdown"
-		]) {
-			group.addEventListener(type, wake, true);
-			this.removeListeners.push(() => group.removeEventListener(type, wake, true));
-		}
-		window.addEventListener("scroll", wake, {
-			capture: true,
-			passive: true
-		});
-		this.removeListeners.push(() => window.removeEventListener("scroll", wake, true));
-		this.interval = setInterval(() => {
-			if (!this.awake && this.measureAll()) this.wake();
-		}, 300);
-	}
-};
-function splitTop(s, sep) {
-	const parts = [];
-	let depth = 0;
-	let cur = "";
-	for (const ch of s) {
-		if (ch === "(") depth++;
-		else if (ch === ")") depth--;
-		if (depth === 0 && (sep === "," ? ch === "," : /\s/.test(ch))) {
-			if (cur.trim()) parts.push(cur.trim());
-			cur = "";
-		} else cur += ch;
-	}
-	if (cur.trim()) parts.push(cur.trim());
-	return parts;
-}
-var LENGTH = /^[+-]?(\d+\.?\d*|\.\d+)(px)?$/;
-function parseShadow(input) {
-	if (!input || input.trim() === "" || input.trim() === "none") return [];
-	const out = [];
-	for (const layer of splitTop(input, ",")) {
-		const tokens = splitTop(layer, " ");
-		if (tokens.length === 0) continue;
-		const inset = tokens.includes("inset");
-		const nums = [];
-		const colorParts = [];
-		for (const tok of tokens) {
-			if (tok === "inset") continue;
-			if (nums.length < 4 && LENGTH.test(tok)) nums.push(parseFloat(tok));
-			else colorParts.push(tok);
-		}
-		const [x = 0, y = 0, blur = 0, spread = 0] = nums;
-		out.push({
-			x,
-			y,
-			blur,
-			spread,
-			color: colorParts.join(" ") || "rgba(0, 0, 0, 0.35)",
-			inset
-		});
-	}
-	return out;
-}
-var GooeyRoot = (0, import_react.forwardRef)(function Gooey({ blur = 6, contrast = 18, fill = "#fff", shadow, filterPadding = 24, waviness = 0, wavinessFreq = .018, filter: customFilter, className, style, children, ...rest }, fwd) {
-	const groupRef = (0, import_react.useRef)(null);
-	const [portal, setPortal] = (0, import_react.useState)(null);
-	const [meltPortal, setMeltPortal] = (0, import_react.useState)(null);
-	const [size, setSize] = (0, import_react.useState)({
-		w: 0,
-		h: 0
-	});
-	const setRefs = (0, import_react.useCallback)((node) => {
-		groupRef.current = node;
-		if (typeof fwd === "function") fwd(node);
-		else if (fwd) fwd.current = node;
-	}, [fwd]);
-	const filterId = `gooey-${(0, import_react.useId)().replace(/[^a-zA-Z0-9_-]/g, "")}`;
-	const shadows = (0, import_react.useMemo)(() => parseShadow(shadow), [shadow]);
-	useIsoLayoutEffect(() => {
-		const el = groupRef.current;
-		if (!el) return;
-		const measure = () => setSize((prev) => prev.w === el.offsetWidth && prev.h === el.offsetHeight ? prev : {
-			w: el.offsetWidth,
-			h: el.offsetHeight
-		});
-		measure();
-		const ro = new ResizeObserver(measure);
-		ro.observe(el);
-		return () => ro.disconnect();
-	}, []);
-	const engine = (0, import_react.useMemo)(() => new ObserveEngine(() => groupRef.current), []);
-	const imageMelt = (0, import_react.useMemo)(() => createImageMeltRegistry(), []);
-	(0, import_react.useEffect)(() => () => engine.dispose(), [engine]);
-	(0, import_react.useEffect)(() => {
-		engine.gooBlur = blur;
-	}, [engine, blur]);
-	const ctx = (0, import_react.useMemo)(() => ({
-		portal,
-		meltPortal,
-		fill,
-		getGroup: () => groupRef.current,
-		engine,
-		imageMelt
-	}), [
-		portal,
-		meltPortal,
-		fill,
-		engine,
-		imageMelt
-	]);
-	const svgShadows = shadows.filter((s) => s.inset || s.spread !== 0);
-	const cssShadowFilter = shadows.filter((s) => !s.inset && s.spread === 0).map((s) => `drop-shadow(${s.x}px ${s.y}px ${s.blur}px ${s.color})`).join(" ");
-	const shadowExtent = svgShadows.reduce((m, s) => Math.max(m, Math.max(Math.abs(s.x), Math.abs(s.y)) + s.blur * 1.5 + Math.max(0, s.spread)), 0);
-	const pad = Math.ceil(blur * 3 + shadowExtent + filterPadding);
-	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-		...rest,
-		ref: setRefs,
-		className,
-		style: {
-			position: "relative",
-			isolation: "isolate",
-			...style
-		},
-		children: [
-			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("svg", {
-				"aria-hidden": "true",
-				focusable: "false",
-				"data-gooey-svg": "",
-				style: {
-					position: "absolute",
-					inset: 0,
-					width: "100%",
-					height: "100%",
-					overflow: "visible",
-					pointerEvents: "none",
-					zIndex: -1,
-					filter: cssShadowFilter || void 0,
-					willChange: "filter, transform"
-				},
-				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("defs", { children: customFilter ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("filter", {
-					id: filterId,
-					filterUnits: "userSpaceOnUse",
-					x: -pad,
-					y: -pad,
-					width: size.w + pad * 2,
-					height: size.h + pad * 2,
-					colorInterpolationFilters: "sRGB",
-					dangerouslySetInnerHTML: { __html: customFilter }
-				}) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)("filter", {
-					id: filterId,
-					filterUnits: "userSpaceOnUse",
-					x: -pad,
-					y: -pad,
-					width: size.w + pad * 2,
-					height: size.h + pad * 2,
-					colorInterpolationFilters: "sRGB",
-					children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(GooFilterPrimitives, {
-						blur,
-						contrast,
-						shadows: svgShadows,
-						waviness,
-						wavinessFreq
-					})
-				}) }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("g", {
-					id: `${filterId}-sil`,
-					ref: setPortal,
-					filter: `url(#${filterId})`,
-					style: { fill }
-				})]
-			}),
-			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("svg", {
-				"aria-hidden": "true",
-				focusable: "false",
-				"data-gooey-overlay": "",
-				style: {
-					position: "absolute",
-					inset: 0,
-					width: "100%",
-					height: "100%",
-					overflow: "visible",
-					pointerEvents: "none",
-					zIndex: 9999
-				},
-				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("defs", { children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("mask", {
-					id: `${filterId}-meltmask`,
-					maskUnits: "userSpaceOnUse",
-					x: -pad,
-					y: -pad,
-					width: size.w + pad * 2,
-					height: size.h + pad * 2,
-					children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("use", { href: `#${filterId}-sil` })
-				}) }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("g", {
-					mask: `url(#${filterId}-meltmask)`,
-					children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("g", { ref: setMeltPortal })
-				})]
-			}),
-			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(GooeyContext.Provider, {
-				value: ctx,
-				children: [children, /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ImageMeltLayer, { registry: imageMelt })]
-			})
-		]
-	});
-});
-var presets = {
-	snappy: {
-		stiffness: 480,
-		damping: 34,
-		mass: 1
-	},
-	smooth: {
-		stiffness: 190,
-		damping: 26,
-		mass: 1
-	},
-	bouncy: {
-		stiffness: 320,
-		damping: 17,
-		mass: 1
-	}
-};
-var DT = 1 / 240;
-function simulate(c) {
-	let x = 0;
-	let v = 0;
-	let t = 0;
-	let settledAt = -1;
-	let max = 0;
-	const xs = [0];
-	while (t < 10) {
-		const a = (-c.stiffness * (x - 1) - c.damping * v) / c.mass;
-		v += a * DT;
-		x += v * DT;
-		t += DT;
-		xs.push(x);
-		if (x > max) max = x;
-		if (Math.abs(x - 1) < .001 && Math.abs(v) < .02) {
-			if (settledAt < 0) settledAt = t;
-			if (t - settledAt >= .064) break;
-		} else settledAt = -1;
-	}
-	const duration = settledAt > 0 ? settledAt : t;
-	const n = Math.round(Math.min(120, Math.max(24, duration * 90)));
-	const lastIdx = Math.min(xs.length - 1, duration / DT);
-	const values = [];
-	for (let i = 0; i <= n; i++) {
-		const idx = Math.min(xs.length - 1, Math.round(i / n * lastIdx));
-		values.push(Math.round(xs[idx] * 1e4) / 1e4);
-	}
-	values[values.length - 1] = 1;
-	return {
-		duration,
-		values,
-		overshoots: max > 1.001
-	};
-}
-var linearOK = null;
-function supportsLinear() {
-	if (linearOK == null) linearOK = typeof CSS !== "undefined" && typeof CSS.supports === "function" && CSS.supports("transition-timing-function", "linear(0, 1)");
-	return linearOK;
-}
-var cache$1 = /* @__PURE__ */ new Map();
-var evalCache = /* @__PURE__ */ new Map();
-function easingFunction(spec) {
-	let fn = evalCache.get(spec);
-	if (fn) return fn;
-	const lin = /^linear\(([^)]+)\)$/.exec(spec.trim());
-	const bez = /^cubic-bezier\(([^)]+)\)$/.exec(spec.trim());
-	if (lin) {
-		const values = lin[1].split(",").map(Number);
-		fn = (t) => {
-			if (t <= 0) return values[0];
-			if (t >= 1) return values[values.length - 1];
-			const f = t * (values.length - 1);
-			const i = Math.floor(f);
-			return values[i] + (values[i + 1] - values[i]) * (f - i);
-		};
-	} else if (bez) {
-		const [x1, y1, x2, y2] = bez[1].split(",").map(Number);
-		fn = (t) => {
-			if (t <= 0) return 0;
-			if (t >= 1) return 1;
-			let lo = 0;
-			let hi = 1;
-			for (let i = 0; i < 24; i++) {
-				const mid = (lo + hi) / 2;
-				if (3 * mid * (1 - mid) * (1 - mid) * x1 + 3 * mid * mid * (1 - mid) * x2 + mid ** 3 < t) lo = mid;
-				else hi = mid;
-			}
-			const u = (lo + hi) / 2;
-			return 3 * u * (1 - u) * (1 - u) * y1 + 3 * u * u * (1 - u) * y2 + u ** 3;
-		};
-	} else if (spec === "ease") fn = easingFunction("cubic-bezier(0.25, 0.1, 0.25, 1)");
-	else if (spec === "ease-in") fn = easingFunction("cubic-bezier(0.42, 0, 1, 1)");
-	else if (spec === "ease-out") fn = easingFunction("cubic-bezier(0, 0, 0.58, 1)");
-	else if (spec === "ease-in-out") fn = easingFunction("cubic-bezier(0.42, 0, 0.58, 1)");
-	else fn = (t) => Math.min(1, Math.max(0, t));
-	evalCache.set(spec, fn);
-	return fn;
-}
-function resolveTransition(t, reducedMotion = false) {
-	if (reducedMotion) return {
-		duration: 0,
-		easing: "linear"
-	};
-	const cfg = t ?? "smooth";
-	if (typeof cfg === "object" && "duration" in cfg) return {
-		duration: cfg.duration,
-		easing: cfg.ease ?? "cubic-bezier(0.22, 1, 0.36, 1)"
-	};
-	const spring = typeof cfg === "string" ? presets[cfg] : {
-		stiffness: 300,
-		damping: 24,
-		mass: 1,
-		...cfg
-	};
-	const key = `${spring.stiffness}/${spring.damping}/${spring.mass}/${supportsLinear()}`;
-	let resolved = cache$1.get(key);
-	if (!resolved) {
-		const sim = simulate(spring);
-		resolved = {
-			duration: Math.round(sim.duration * 1e3),
-			easing: supportsLinear() ? `linear(${sim.values.join(", ")})` : sim.overshoots ? "cubic-bezier(0.34, 1.56, 0.64, 1)" : "cubic-bezier(0.22, 1, 0.36, 1)"
-		};
-		cache$1.set(key, resolved);
-	}
-	return resolved;
-}
-function toEffects(effect) {
-	return Array.isArray(effect) ? effect : effect ? [effect] : [];
-}
-function GooeyItem(props) {
-	const ctx = useGooeyContext();
-	return props.observe || toEffects(props.effect).some((e) => e !== "morph") ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ObservedItem, {
-		...props,
-		ctx
-	}) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)(MirroredItem, {
-		...props,
-		ctx
-	});
-}
-function transitionKey(t) {
-	return typeof t === "string" ? t : JSON.stringify(t ?? null);
-}
-function sameBox(a, b) {
-	return !!a && a.x === b.x && a.y === b.y && a.w === b.w && a.h === b.h && a.r.every((v, i) => v === b.r[i]);
-}
-function MirroredItem({ x = 0, y = 0, scale = 1, transition = "smooth", delay = 0, radius, className, style, children, ctx }) {
-	const wrapRef = (0, import_react.useRef)(null);
-	const blobRef = (0, import_react.useRef)(null);
-	const [box, setBox] = (0, import_react.useState)(null);
-	const reduced = useReducedMotion$1();
-	const tKey = transitionKey(transition);
-	const { duration, easing } = (0, import_react.useMemo)(() => resolveTransition(transition, reduced), [tKey, reduced]);
-	useIsoLayoutEffect(() => {
-		const el = wrapRef.current;
-		const group = ctx.getGroup();
-		if (!el || !group) return;
-		const measure = () => {
-			const base = offsetTo(el, group);
-			const w = el.offsetWidth;
-			const h = el.offsetHeight;
-			const target = el.firstElementChild ?? el;
-			const r = radius != null ? normalizeRadius(radius) : measureRadius(target, w, h);
-			const next = {
-				x: base.x,
-				y: base.y,
-				w,
-				h,
-				r
-			};
-			setBox((prev) => sameBox(prev, next) ? prev : next);
-		};
-		measure();
-		const ro = new ResizeObserver(measure);
-		ro.observe(el);
-		ro.observe(group);
-		return () => ro.disconnect();
-	}, [ctx, radius == null ? "" : JSON.stringify(radius)]);
-	const cur = (0, import_react.useRef)(null);
-	const writeTransform = (px, py, ps) => {
-		const t = `translate(${px}px, ${py}px)` + (ps !== 1 ? ` scale(${ps})` : "");
-		if (wrapRef.current) wrapRef.current.style.transform = t;
-		if (blobRef.current) blobRef.current.style.transform = t;
-	};
-	useIsoLayoutEffect(() => {
-		const from = cur.current;
-		if (!from || duration <= 0 || from.x === x && from.y === y && from.s === scale) {
-			cur.current = {
-				x,
-				y,
-				s: scale
-			};
-			writeTransform(x, y, scale);
-			return;
-		}
-		const f = { ...from };
-		const ease = easingFunction(easing);
-		const start = performance.now() + delay;
-		let raf = 0;
-		const tick = (now) => {
-			const p = Math.min(1, Math.max(0, (now - start) / duration));
-			const e = ease(p);
-			const cx = f.x + (x - f.x) * e;
-			const cy = f.y + (y - f.y) * e;
-			const cs = f.s + (scale - f.s) * e;
-			cur.current = {
-				x: cx,
-				y: cy,
-				s: cs
-			};
-			writeTransform(cx, cy, cs);
-			if (p < 1) raf = requestAnimationFrame(tick);
-		};
-		raf = requestAnimationFrame(tick);
-		return () => cancelAnimationFrame(raf);
-	}, [
-		x,
-		y,
-		scale,
-		duration,
-		easing,
-		delay
-	]);
-	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(import_jsx_runtime.Fragment, { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-		ref: wrapRef,
-		className,
-		style: {
-			display: "inline-block",
-			...style,
-			willChange: "transform"
-		},
-		children
-	}), ctx.portal && box && (0, import_react_dom.createPortal)(renderBlob(box, {
-		transformBox: "fill-box",
-		transformOrigin: "center",
-		willChange: "transform"
-	}, (el) => {
-		blobRef.current = el;
-		if (el) {
-			const c = cur.current ?? {
-				x,
-				y,
-				s: scale
-			};
-			el.style.transform = `translate(${c.x}px, ${c.y}px)` + (c.s !== 1 ? ` scale(${c.s})` : "");
-		}
-	}), ctx.portal)] });
-}
-function renderBlob(box, style, setRef) {
-	const [tl, tr, br, bl] = box.r;
-	if (tl === tr && tr === br && br === bl) {
-		const rx = Math.max(0, Math.min(tl, Math.min(box.w, box.h) / 2));
-		return /* @__PURE__ */ (0, import_jsx_runtime.jsx)("rect", {
-			ref: setRef,
-			x: box.x,
-			y: box.y,
-			width: box.w,
-			height: box.h,
-			rx,
-			style
-		});
-	}
-	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", {
-		ref: setRef,
-		d: roundedRectPath(box.x, box.y, box.w, box.h, box.r),
-		style
-	});
-}
-function ObservedItem({ radius, blobInset, bridgeGrow, contactBlur, effect, evolve, move, className, style, children, ctx }) {
-	const hostRef = (0, import_react.useRef)(null);
-	const blobRef = (0, import_react.useRef)(null);
-	const meltRef = (0, import_react.useRef)(null);
-	const blendRef = (0, import_react.useRef)(null);
-	const opts = typeof contactBlur === "object" ? contactBlur : {};
-	const blendBlur = opts.blur ?? 8;
-	const blendWarp = opts.warp ?? 26;
-	const blendPull = opts.pull ?? 4;
-	const blendRange = opts.range;
-	const blendZone = opts.zone;
-	const blendMix = opts.mix ?? 0;
-	const blendGravity = opts.gravity ?? 60;
-	const blendTaper = opts.taper ?? 1;
-	const blendWarpFreq = opts.warpFreq ?? 1.7;
-	const blendFlowSpeed = opts.flowSpeed ?? 22;
-	const blendWarpStyle = opts.warpStyle ?? "fractalNoise";
-	const blendDetail = opts.detail ?? 2;
-	const blendActive = opts.active !== false;
-	const blendRelease = opts.releaseMs ?? 240;
-	const blendFade = opts.fadeMs;
-	const blendStrength = opts.strength ?? 1;
-	const blendSink = opts.sink;
-	const blendSurface = opts.surface;
-	const blendSeamBlur = opts.seamBlur;
-	const effects = toEffects(effect);
-	const dynamics = {
-		evolve: effects.includes("evolve"),
-		move: effects.includes("move"),
-		evolveOpts: {
-			...EVOLVE_DEFAULTS,
-			...evolve
-		},
-		moveOpts: {
-			...MOVE_DEFAULTS,
-			...move
-		}
-	};
-	const hasDynamics = dynamics.evolve || dynamics.move;
-	useIsoLayoutEffect(() => {
-		const host = hostRef.current;
-		const blob = blobRef.current;
-		const target = host?.firstElementChild ?? null;
-		if (!target || !blob) return;
-		const blend = contactBlur && meltRef.current ? {
-			host: meltRef.current,
-			blur: blendBlur,
-			warp: blendWarp,
-			pull: blendPull,
-			range: blendRange,
-			zone: blendZone,
-			mix: blendMix,
-			gravity: blendGravity,
-			taper: blendTaper,
-			warpFreq: blendWarpFreq,
-			flowSpeed: blendFlowSpeed,
-			warpStyle: blendWarpStyle,
-			detail: blendDetail,
-			active: blendActive,
-			releaseMs: blendRelease,
-			fadeMs: blendFade,
-			strength: blendStrength,
-			sink: blendSink,
-			surface: blendSurface,
-			seamBlur: blendSeamBlur
-		} : void 0;
-		blendRef.current = blend ?? null;
-		return ctx.engine.add({
-			target,
-			blob,
-			radius: radius == null ? void 0 : normalizeRadius(radius)[0],
-			blobInset,
-			bridgeGrow,
-			blend,
-			dynamics: hasDynamics ? dynamics : void 0
-		});
-	}, [
-		ctx,
-		radius == null ? "" : JSON.stringify(radius),
-		contactBlur ? `${blendBlur}/${blendWarp}/${blendPull}/${blendRange ?? "auto"}/${blendZone ?? "auto"}/${blendMix}/${blendGravity}/${blendTaper}/${blendWarpFreq}/${blendFlowSpeed}/${blendWarpStyle}/${blendDetail}/${blendSurface ?? "liquid"}/${(blendSeamBlur ?? 1) > 0 ? "seam" : "noseam"}` : "",
-		effects.join(",") + (dynamics.evolve ? JSON.stringify(dynamics.evolveOpts) : "") + (dynamics.move ? JSON.stringify(dynamics.moveOpts) : ""),
-		blobInset,
-		bridgeGrow
-	]);
-	(0, import_react.useEffect)(() => {
-		if (!blendRef.current) return;
-		blendRef.current.active = blendActive;
-		blendRef.current.releaseMs = blendRelease;
-		blendRef.current.fadeMs = blendFade;
-		blendRef.current.strength = blendStrength;
-		blendRef.current.sink = blendSink;
-		blendRef.current.seamBlur = blendSeamBlur;
-		ctx.engine.wake();
-	}, [
-		ctx,
-		blendActive,
-		blendRelease,
-		blendFade,
-		blendStrength,
-		blendSink,
-		blendSeamBlur
-	]);
-	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(import_jsx_runtime.Fragment, { children: [
-		/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
-			ref: hostRef,
-			className,
-			style: {
-				display: "contents",
-				...style
-			},
-			children
-		}),
-		ctx.portal && (0, import_react_dom.createPortal)(/* @__PURE__ */ (0, import_jsx_runtime.jsx)("rect", {
-			ref: blobRef,
-			x: 0,
-			y: 0,
-			width: 0,
-			height: 0,
-			style: {
-				willChange: "transform",
-				transformBox: "fill-box",
-				transformOrigin: "center"
-			}
-		}), ctx.portal),
-		contactBlur !== void 0 && contactBlur !== false && ctx.meltPortal && (0, import_react_dom.createPortal)(/* @__PURE__ */ (0, import_jsx_runtime.jsx)("g", {
-			ref: meltRef,
-			opacity: 0
-		}), ctx.meltPortal)
-	] });
-}
-function zeta(bounce) {
-	return Math.max(.12, 1 - 1.1 * Math.min(1, Math.max(0, bounce)));
-}
-function mapMorphSprings(t) {
-	const s = Math.max(.25, t?.speed ?? 1);
-	const k = zeta(t?.bounce ?? .5) / zeta(.5);
-	return {
-		massStiffness: EVOLVE_DEFAULTS.massStiffness * s * s,
-		massDamping: EVOLVE_DEFAULTS.massDamping * s * k,
-		sizeStiffness: EVOLVE_DEFAULTS.sizeStiffness * s * s,
-		sizeDamping: EVOLVE_DEFAULTS.sizeDamping * s * k,
-		radiusStiffness: EVOLVE_DEFAULTS.radiusStiffness * s * s,
-		radiusDamping: EVOLVE_DEFAULTS.radiusDamping * s,
-		cornerDuration: EVOLVE_DEFAULTS.cornerDuration / s,
-		contentBlur: t?.contentBlur ?? EVOLVE_DEFAULTS.contentBlur
-	};
-}
-function mapDissolve(d) {
-	return {
-		warp: 26,
-		blur: 8,
-		mix: .7,
-		gravity: 60,
-		taper: 1,
-		warpFreq: 1.7,
-		flowSpeed: 22,
-		detail: 2,
-		zone: 18,
-		range: 49,
-		releaseMs: 110,
-		strength: typeof d === "number" ? Math.min(1, Math.max(0, d)) : 1
-	};
-}
-function mapMove(t) {
-	const p = Math.min(1, Math.max(0, t?.springiness ?? .5));
-	const stiffness = MOVE_DEFAULTS.stiffness * Math.pow(10, p - .5);
-	return {
-		stiffness,
-		damping: MOVE_DEFAULTS.damping * Math.sqrt(stiffness / MOVE_DEFAULTS.stiffness) * (zeta(t?.wobble ?? .5) / zeta(.5)),
-		stretch: .5 * Math.min(1, Math.max(0, t?.stretch ?? .36)),
-		tail: .8 * Math.min(1, Math.max(0, t?.trail ?? .575)),
-		...t?.advanced
-	};
-}
-function mapBend(t) {
-	return {
-		...mapMove({
-			springiness: 1,
-			stretch: 0,
-			trail: 0
-		}),
-		bend: Math.min(1, Math.max(0, t?.vertical ?? .6)),
-		bendX: Math.min(1, Math.max(0, t?.horizontal ?? .35)),
-		...t?.advanced
-	};
-}
-function MeltItem({ melt, children }) {
-	const { imageMelt } = useGooeyContext();
-	const { src, ...tuning } = melt ?? {};
-	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ImageMeltItem, {
-		src,
-		opts: {
-			...IMAGE_MELT_DEFAULTS,
-			...tuning
-		},
-		registry: imageMelt,
-		children
-	});
-}
-function LiquidItem(props) {
-	const { effect = "morph", morph, move, bend, melt, dissolve, observe, ...rest } = props;
-	if (effect === "melt") return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(MeltItem, {
-		melt,
-		children: rest.children
-	});
-	if (effect === "bend") return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(GooeyItem, {
-		...rest,
-		observe: true,
-		effect: "move",
-		move: mapBend(bend)
-	});
-	if (effect === "move") return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(GooeyItem, {
-		...rest,
-		observe: true,
-		effect: "move",
-		move: mapMove(move)
-	});
-	const adv = morph?.advanced;
-	const shape = !!morph?.shape;
-	const contactBlur = dissolve !== void 0 && dissolve !== false ? typeof dissolve === "object" ? {
-		...mapDissolve(true),
-		...dissolve
-	} : mapDissolve(dissolve) : void 0;
-	const evolve = shape ? {
-		...mapMorphSprings(morph),
-		...adv?.evolve
-	} : void 0;
-	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(GooeyItem, {
-		...rest,
-		observe: observe || shape || !!contactBlur || void 0,
-		effect: shape ? "evolve" : void 0,
-		evolve,
-		contactBlur,
-		blobInset: adv?.blobInset,
-		bridgeGrow: adv?.bridgeGrow
-	});
-}
-var Liquid = Object.assign(GooeyRoot, { Item: LiquidItem });
-// frontend/src/components/GooeyNewButton.jsx
-var transition$1 = {
-	duration: 280,
-	ease: "cubic-bezier(0.22, 1, 0.36, 1)"
-};
-function GooeyNewButton({ hasProject, onAddMember }) {
-	const [open, setOpen] = (0, import_react.useState)(false);
-	const rootRef = (0, import_react.useRef)(null);
-	(0, import_react.useEffect)(() => {
-		if (!open) return;
-		const closeOnOutsidePress = (event) => {
-			if (!rootRef.current?.contains(event.target)) setOpen(false);
-		};
-		const closeOnEscape = (event) => {
-			if (event.key === "Escape") setOpen(false);
-		};
-		document.addEventListener("pointerdown", closeOnOutsidePress);
-		document.addEventListener("keydown", closeOnEscape);
-		return () => {
-			document.removeEventListener("pointerdown", closeOnOutsidePress);
-			document.removeEventListener("keydown", closeOnEscape);
-		};
-	}, [open]);
-	const actions = [{
-		label: "Add member",
-		Icon: UserPlus,
-		x: 0,
-		y: -72,
-		onClick: onAddMember
-	}];
-	if (!hasProject) return null;
-	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-		ref: rootRef,
-		className: "relative z-40 flex h-12 items-center justify-center overflow-visible",
-		children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Liquid, {
-			fill: "#2b2a36",
-			blur: 5,
-			contrast: 18,
-			filterPadding: 200,
-			shadow: "0 4px 12px rgba(10, 20, 36, .18)",
-			className: "size-12 overflow-visible",
-			children: [actions.map(({ label, Icon, x, y, onClick }) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Liquid.Item, {
-				className: "absolute left-0.5 top-0.5",
-				x: open ? x : 0,
-				y: open ? y : 0,
-				scale: open ? 1 : 0,
-				transition: transition$1,
-				delay: 0,
-				children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
-					type: "button",
-					"aria-label": label,
-					title: label,
-					tabIndex: open ? 0 : -1,
-					className: "grid size-11 place-items-center rounded-full text-white focus-visible:outline-white",
-					style: { pointerEvents: open ? "auto" : "none" },
-					onClick: () => {
-						setOpen(false);
-						onClick();
-					},
-					children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Icon, {
-						className: "size-5",
-						"aria-hidden": "true"
-					})
-				})
-			}, label)), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Liquid.Item, {
-				className: "absolute inset-0",
-				children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
-					type: "button",
-					"aria-label": open ? "Close new actions" : "Open new actions",
-					"aria-expanded": open,
-					className: "grid size-12 place-items-center rounded-full border-2 border-white text-white outline-2 outline-offset-[-5px] outline-foreground focus-visible:outline-white",
-					onClick: () => setOpen((value) => !value),
-					children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Plus, {
-						className: `size-5 transition-transform duration-200 ease-out ${open ? "rotate-45" : ""}`,
-						"aria-hidden": "true"
-					})
-				})
-			})]
-		})
 	});
 }
 // frontend/src/features/auth/GoogleAccessRequests.jsx
@@ -30460,7 +28804,7 @@ function Tabs({ className, orientation = "horizontal", ...props }) {
 		"data-slot": "tabs",
 		"data-orientation": orientation,
 		orientation,
-		className: cn$1("group/tabs flex gap-2 data-[orientation=horizontal]:flex-col", className),
+		className: cn$1("group/tabs flex min-w-0 max-w-full gap-2 data-[orientation=horizontal]:flex-col", className),
 		...props
 	});
 }
@@ -31021,7 +29365,7 @@ function EmployeeManager({ employees, projects, onAdd, onUpdated, onViewWork }) 
 		]
 	});
 }
-// node_modules/thinking-orbs/dist/index-B8WsUNf5.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/thinking-orbs/dist/index-B8WsUNf5.js
 function lerp(a, b, f) {
 	return a + (b - a) * f;
 }
@@ -32046,7 +30390,7 @@ function resolvePreset(state, size) {
 	cache.set(key, resolved);
 	return resolved;
 }
-// node_modules/thinking-orbs/dist/index.es.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/thinking-orbs/dist/index.es.js
 function ancestorTheme(el) {
 	let node = el;
 	while (node) {
@@ -33277,6 +31621,387 @@ function FounderAssistant() {
 				]
 			})
 		})] })]
+	});
+}
+// frontend/src/features/today/MobileToday.jsx
+var isActiveChatProject = (project) => ![
+	"Completed",
+	"Abandoned",
+	"Setup",
+	"Needs setup"
+].includes(project.status) && !project.telegramSetupPending;
+function MobileToday({ projects = [], decisionRequests = [], founderProfile = null, onOpenActions, onOpenMeetings, onOpenQueries, onOpenChat, onOpenProject, onOpenAssistant }) {
+	const [founderTasks, setFounderTasks] = (0, import_react.useState)([]);
+	const [allTasks, setAllTasks] = (0, import_react.useState)([]);
+	const [meetings, setMeetings] = (0, import_react.useState)([]);
+	const [chatByProject, setChatByProject] = (0, import_react.useState)({});
+	const [loading, setLoading] = (0, import_react.useState)(true);
+	const [error, setError] = (0, import_react.useState)("");
+	const load = (0, import_react.useCallback)(async () => {
+		setError("");
+		try {
+			const [founderQueueRes, allQueueRes, meetingsRes, activityRes] = await Promise.allSettled([
+				request$1("/api/founder/work-queue?personId=founder&status=all"),
+				request$1("/api/founder/work-queue?personId=all&status=all"),
+				request$1("/api/founder/meetings"),
+				request$1("/api/founder/activity")
+			]);
+			if (founderQueueRes.status === "fulfilled") setFounderTasks(founderQueueRes.value.tasks || []);
+			if (allQueueRes.status === "fulfilled") setAllTasks(allQueueRes.value.tasks || []);
+			if (meetingsRes.status === "fulfilled") setMeetings(meetingsRes.value.meetings || []);
+			const activeProjects = projects.filter(isActiveChatProject);
+			const recentChatIds = [];
+			if (activityRes.status === "fulfilled") for (const row of activityRes.value.activity || []) {
+				if (row.action === "team_message" && row.projectId && !recentChatIds.includes(row.projectId) && activeProjects.some((p) => p.id === row.projectId)) recentChatIds.push(row.projectId);
+				if (recentChatIds.length >= 4) break;
+			}
+			for (const project of activeProjects) {
+				if (recentChatIds.length >= 4) break;
+				if (!recentChatIds.includes(project.id)) recentChatIds.push(project.id);
+			}
+			if (recentChatIds.length) {
+				const chats = await Promise.allSettled(recentChatIds.map((id) => request$1(`/api/founder/projects/${encodeURIComponent(id)}/team-chat`).then((res) => [id, res.messages || []])));
+				const map = {};
+				for (const result of chats) if (result.status === "fulfilled") {
+					const [id, messages] = result.value;
+					map[id] = messages;
+				}
+				setChatByProject(map);
+			} else setChatByProject({});
+			if (founderQueueRes.status === "rejected" && allQueueRes.status === "rejected" && meetingsRes.status === "rejected") setError("Could not load today’s summary. Please retry.");
+		} finally {
+			setLoading(false);
+		}
+	}, [projects]);
+	(0, import_react.useEffect)(() => {
+		load();
+		const timer = setInterval(() => {
+			if (document.visibilityState === "visible") load();
+		}, 2e4);
+		return () => clearInterval(timer);
+	}, [load]);
+	const now = /* @__PURE__ */ new Date();
+	const founderQueue = summarizeWorkQueue(founderTasks);
+	const studioQueue = summarizeWorkQueue(allTasks);
+	const useStudioFallback = founderQueue.total === 0 && studioQueue.urgentCount > 0;
+	const displayedQueue = useStudioFallback ? studioQueue : founderQueue;
+	const queuePerson = useStudioFallback ? "all" : "founder";
+	const meetingGroups = partitionMeetings(meetings, now);
+	const querySummary = summarizeQueries(decisionRequests, projects, now.getTime());
+	const recentActivity = buildRecentActivity({
+		projects,
+		decisionRequests,
+		chatMessagesByProject: chatByProject
+	});
+	const name = firstName(founderProfile?.name);
+	const greeting = name ? `${dayGreeting(now)}, ${name}` : dayGreeting(now);
+	const todayLabel = formatDate(now, { timeZone: STUDIO_TIME_ZONE });
+	const hasUrgentWork = displayedQueue.urgentCount > 0;
+	const attentionBreakdown = [
+		displayedQueue.overdue > 0 ? `${displayedQueue.overdue} overdue` : "",
+		displayedQueue.approvals > 0 ? `${displayedQueue.approvals} approval${displayedQueue.approvals === 1 ? "" : "s"}` : "",
+		displayedQueue.blocked > 0 ? `${displayedQueue.blocked} blocked` : ""
+	].filter(Boolean).join(" · ");
+	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("section", {
+		className: "mx-auto max-w-3xl space-y-6",
+		children: [
+			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("header", {
+				className: "flex items-start justify-between gap-3",
+				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+					className: "min-w-0",
+					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h1", { children: greeting }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+						className: "mt-1 text-xs text-muted-foreground",
+						children: todayLabel
+					})]
+				}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(RefreshButton, { onRefresh: load })]
+			}),
+			error && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+				role: "alert",
+				className: "card-box border-overdue-border bg-overdue-bg text-sm text-overdue",
+				children: error
+			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+				className: "space-y-3",
+				children: loading && !founderTasks.length && !allTasks.length ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Skeleton, { className: "h-24 w-full rounded-xl" }) : /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+					className: `overflow-hidden rounded-xl border ${displayedQueue.overdue > 0 ? "border-overdue-border bg-overdue-bg/40" : hasUrgentWork ? "border-warning-border bg-warning-bg/40" : "bg-card"}`,
+					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+						type: "button",
+						onClick: () => onOpenActions(queuePerson),
+						className: "flex min-h-12 w-full items-center justify-between gap-3 px-4 py-3 text-left transition-colors hover:bg-accent/50",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+							className: "flex min-w-0 items-center gap-3",
+							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+								className: `grid size-9 shrink-0 place-items-center rounded-lg ${displayedQueue.overdue > 0 ? "bg-overdue-bg text-overdue" : hasUrgentWork ? "bg-warning-bg text-warning" : "bg-success-bg text-success"}`,
+								children: displayedQueue.total > 0 ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(TriangleAlert, { className: "size-4" }) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)(CircleCheck, { className: "size-4" })
+							}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+								className: "min-w-0",
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+									className: "type-label-14-strong",
+									children: displayedQueue.total > 0 ? `${displayedQueue.total} ${displayedQueue.total === 1 ? "item needs" : "items need"} attention` : "No overdue or pending tasks"
+								}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+									className: "truncate text-xs text-muted-foreground",
+									children: useStudioFallback ? `Across active projects · ${attentionBreakdown}` : attentionBreakdown || "All active deliverables are on schedule"
+								})]
+							})]
+						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ChevronRight, { className: "size-4 shrink-0 text-muted-foreground" })]
+					}), displayedQueue.top.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+						className: "border-t bg-card divide-y",
+						children: displayedQueue.top.map(({ task, status }) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+							type: "button",
+							onClick: () => onOpenActions(queuePerson),
+							className: "flex min-h-12 w-full flex-col gap-2 px-4 py-3 text-left transition-colors hover:bg-muted/60 sm:flex-row sm:items-center sm:justify-between sm:gap-3",
+							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
+								className: "w-full min-w-0 sm:flex-1",
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+									className: "block truncate text-sm font-medium",
+									children: task.title
+								}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
+									className: "block truncate text-xs text-muted-foreground",
+									children: [task.projectName, task.stageName ? ` · ${task.stageName}` : ""]
+								})]
+							}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(StatusChip, {
+								status,
+								className: "self-start shrink-0 sm:self-center"
+							})]
+						}, task.id))
+					})]
+				})
+			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+				className: "space-y-3",
+				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+					className: "flex items-center justify-between gap-2",
+					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("h2", {
+						className: "type-heading-20 flex items-center gap-2",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(CalendarDays, {
+							className: "size-4 text-muted-foreground",
+							"aria-hidden": "true"
+						}), "Today’s meetings"]
+					}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Button, {
+						variant: "ghost",
+						size: "sm",
+						onClick: onOpenMeetings,
+						children: ["All meetings", /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ChevronRight, { className: "size-4" })]
+					})]
+				}), loading && !meetings.length ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Skeleton, { className: "h-20 w-full rounded-xl" }) : meetingGroups.today.length > 0 ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+					className: "overflow-hidden rounded-xl border bg-card divide-y",
+					children: meetingGroups.today.map((meeting) => {
+						const pastTime = Date.parse(meeting.startsAt) < now.getTime();
+						return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+							type: "button",
+							onClick: onOpenMeetings,
+							className: "flex min-h-12 w-full items-center justify-between gap-3 px-4 py-3 text-left transition-colors hover:bg-muted/60",
+							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+								className: "min-w-0 flex-1",
+								children: [
+									/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+										className: "flex items-center gap-2",
+										children: [
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+												className: "text-xs font-semibold tabular-nums text-primary",
+												children: formatTime(meeting.startsAt, { timeZone: STUDIO_TIME_ZONE })
+											}),
+											/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
+												className: "truncate text-xs text-muted-foreground",
+												children: ["· ", meeting.projectName]
+											}),
+											pastTime && /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Badge, {
+												variant: "secondary",
+												className: "px-1.5 py-0 text-xs",
+												children: "Earlier"
+											})
+										]
+									}),
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+										className: "mt-0.5 truncate text-sm font-medium",
+										children: meeting.title
+									}),
+									meeting.location && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+										className: "truncate text-xs text-muted-foreground",
+										children: meeting.location
+									})
+								]
+							}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ChevronRight, { className: "size-4 shrink-0 text-muted-foreground" })]
+						}, meeting.id);
+					})
+				}) : /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+					type: "button",
+					onClick: onOpenMeetings,
+					className: "flex min-h-12 w-full items-center justify-between gap-3 card-box bg-card text-left transition-colors hover:bg-muted/50",
+					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
+						className: "min-w-0",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+							className: "block text-sm font-medium",
+							children: "No meetings today"
+						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+							className: "block truncate text-xs text-muted-foreground",
+							children: meetingGroups.nextUpcoming ? `Next: ${meetingGroups.nextUpcoming.projectName} · ${formatDateTime(meetingGroups.nextUpcoming.startsAt, { timeZone: STUDIO_TIME_ZONE })}` : "Open a task to schedule a site visit or review."
+						})]
+					}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ChevronRight, { className: "size-4 shrink-0 text-muted-foreground" })]
+				})]
+			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+				className: "space-y-3",
+				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+					className: "flex items-center justify-between gap-2",
+					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("h2", {
+						className: "type-heading-20 flex items-center gap-2",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Inbox, {
+							className: "size-4 text-muted-foreground",
+							"aria-hidden": "true"
+						}), "Pending queries"]
+					}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Button, {
+						variant: "ghost",
+						size: "sm",
+						onClick: () => onOpenQueries(""),
+						children: ["Open inbox", /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ChevronRight, { className: "size-4" })]
+					})]
+				}), querySummary.total > 0 ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+					className: "overflow-hidden rounded-xl border bg-card",
+					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+						type: "button",
+						onClick: () => onOpenQueries(""),
+						className: "flex min-h-12 w-full flex-wrap items-center justify-between gap-2 border-b px-4 py-3 text-left transition-colors hover:bg-muted/50",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+							className: "flex flex-wrap items-center gap-2",
+							children: [
+								querySummary.over72h > 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Badge, {
+									variant: "outline",
+									className: "border-overdue-border bg-overdue-bg text-overdue",
+									children: [querySummary.over72h, " waiting > 72h"]
+								}),
+								querySummary.over24h > 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Badge, {
+									variant: "outline",
+									className: "border-warning-border bg-warning-bg text-warning",
+									children: [querySummary.over24h, " waiting > 24h"]
+								}),
+								querySummary.fresh > 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Badge, {
+									variant: "secondary",
+									children: [querySummary.fresh, " recent"]
+								})
+							]
+						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ChevronRight, { className: "size-4 shrink-0 text-muted-foreground" })]
+					}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+						className: "divide-y",
+						children: querySummary.top.map((query) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+							type: "button",
+							onClick: () => onOpenQueries(query.id),
+							className: "flex min-h-12 w-full items-start justify-between gap-3 px-4 py-3 text-left transition-colors hover:bg-muted/60",
+							children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+								className: "min-w-0 flex-1",
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									className: "flex items-center justify-between gap-2",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
+										className: "truncate text-xs font-medium text-muted-foreground",
+										children: [
+											query.projectName,
+											" · ",
+											query.originalSenderName
+										]
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Time, {
+										value: query.createdAt,
+										className: "shrink-0 text-xs text-muted-foreground"
+									})]
+								}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+									className: "mt-1 line-clamp-2 text-sm",
+									children: query.originalMessage || query.context || "Shared an attachment"
+								})]
+							})
+						}, query.id))
+					})]
+				}) : /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+					type: "button",
+					onClick: () => onOpenQueries(""),
+					className: "flex min-h-12 w-full items-center justify-between gap-3 card-box bg-card text-left transition-colors hover:bg-muted/50",
+					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
+						className: "min-w-0",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+							className: "block text-sm font-medium",
+							children: "All client queries handled"
+						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+							className: "block text-xs text-muted-foreground",
+							children: "New questions from linked Telegram groups appear here."
+						})]
+					}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ChevronRight, { className: "size-4 shrink-0 text-muted-foreground" })]
+				})]
+			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+				className: "space-y-3",
+				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+					className: "flex items-center justify-between gap-2",
+					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("h2", {
+						className: "type-heading-20 flex items-center gap-2",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(MessagesSquare, {
+							className: "size-4 text-muted-foreground",
+							"aria-hidden": "true"
+						}), "Recent activity"]
+					}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Button, {
+						variant: "ghost",
+						size: "sm",
+						onClick: () => onOpenChat(""),
+						children: ["Project chats", /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ChevronRight, { className: "size-4" })]
+					})]
+				}), loading && !recentActivity.length ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Skeleton, { className: "h-28 w-full rounded-xl" }) : recentActivity.length > 0 ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+					className: "overflow-hidden rounded-xl border bg-card divide-y",
+					children: recentActivity.map((item) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+						type: "button",
+						onClick: () => item.kind === "chat" ? onOpenChat(item.projectId) : item.queryId ? onOpenQueries(item.queryId) : onOpenProject(item.projectId),
+						className: "flex min-h-12 w-full items-start justify-between gap-3 px-4 py-3 text-left transition-colors hover:bg-muted/60",
+						children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+							className: "min-w-0 flex-1",
+							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+								className: "flex items-center justify-between gap-2",
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
+									className: "truncate text-xs font-medium text-muted-foreground",
+									children: [
+										item.projectName,
+										" · ",
+										item.kind === "chat" ? "Team chat" : "Client query"
+									]
+								}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Time, {
+									value: item.at,
+									className: "shrink-0 text-xs text-muted-foreground"
+								})]
+							}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
+								className: "mt-1 line-clamp-2 text-sm",
+								children: [
+									/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
+										className: "font-medium",
+										children: [item.sender, ":"]
+									}),
+									" ",
+									item.snippet
+								]
+							})]
+						})
+					}, item.id))
+				}) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+					className: "card-box bg-card text-sm text-muted-foreground",
+					children: "Recent team chat messages and client updates across ongoing projects appear here."
+				})]
+			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+				type: "button",
+				onClick: onOpenAssistant,
+				className: "flex min-h-12 w-full items-center justify-between gap-3 card-box bg-card text-left transition-colors hover:bg-muted/50",
+				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+					className: "flex min-w-0 items-center gap-3",
+					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+						className: "grid size-9 shrink-0 place-items-center rounded-lg bg-secondary text-primary",
+						children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Sparkles, { className: "size-4" })
+					}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+						className: "min-w-0",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+							className: "type-label-14-strong",
+							children: "Ask Iksha Assistant"
+						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+							className: "truncate text-xs text-muted-foreground",
+							children: "Summarize blockers, upcoming deadlines, or project status"
+						})]
+					})]
+				}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ChevronRight, { className: "size-4 shrink-0 text-muted-foreground" })]
+			})
+		]
 	});
 }
 // frontend/src/features/queries/SuggestReply.jsx
@@ -35135,19 +33860,6 @@ function DecisionInbox({ projects, onProjectsChanged }) {
 	const scrollRef = (0, import_react.useRef)(null);
 	const panelRef = (0, import_react.useRef)(null);
 	const [panelHeight, setPanelHeight] = (0, import_react.useState)(null);
-	(0, import_react.useLayoutEffect)(() => {
-		const fit = () => {
-			const panel = panelRef.current;
-			if (!panel) return;
-			const top = panel.getBoundingClientRect().top + window.scrollY;
-			const bottomGap = window.matchMedia("(min-width: 768px)").matches ? 32 : 104;
-			const next = Math.max(420, Math.floor(window.innerHeight - top - bottomGap));
-			setPanelHeight((current) => current === next ? current : next);
-		};
-		fit();
-		window.addEventListener("resize", fit);
-		return () => window.removeEventListener("resize", fit);
-	});
 	const load = async () => {
 		try {
 			const data = await api$3("/api/founder/decision-requests");
@@ -35202,6 +33914,26 @@ function DecisionInbox({ projects, onProjectsChanged }) {
 	const mobileThread = Boolean(navigation.queryId && selected);
 	const selectedProject = projects.find((item) => item.id === selected?.projectId);
 	const openCount = requests.filter((item) => needsQueryAttention(item)).length;
+	(0, import_react.useLayoutEffect)(() => {
+		const fit = () => {
+			const panel = panelRef.current;
+			if (!panel) return;
+			const top = panel.getBoundingClientRect().top + window.scrollY;
+			const mobileNav = document.querySelector("nav[aria-label=\"Mobile navigation\"]");
+			const navHeight = mobileNav ? mobileNav.getBoundingClientRect().height : 0;
+			const bottomGap = navHeight > 0 ? Math.ceil(navHeight) + 12 : 32;
+			const next = Math.max(navHeight > 0 ? 320 : 420, Math.floor(window.innerHeight - top - bottomGap));
+			setPanelHeight((current) => current === next ? current : next);
+		};
+		fit();
+		window.addEventListener("resize", fit);
+		return () => window.removeEventListener("resize", fit);
+	}, [
+		mobileThread,
+		settingsOpen,
+		error,
+		requests.length
+	]);
 	const text = selected ? mode === "internal" ? notes[selected.id] || "" : drafts[selected.id] || "" : "";
 	const followUps = selected ? [...(selected.comments || []).map((comment) => ({
 		type: "comment",
@@ -35281,7 +34013,7 @@ function DecisionInbox({ projects, onProjectsChanged }) {
 		className: "space-y-4",
 		children: [
 			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-				className: "flex flex-wrap items-start justify-between gap-3",
+				className: `${mobileThread ? "hidden lg:flex" : "flex"} flex-wrap items-start justify-between gap-3`,
 				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h1", { children: "Client queries" }), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
 					className: "mt-1 text-sm text-muted-foreground",
 					children: [
@@ -35343,7 +34075,7 @@ function DecisionInbox({ projects, onProjectsChanged }) {
 			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 				ref: panelRef,
 				style: panelHeight ? { height: panelHeight } : void 0,
-				className: "flex min-h-[420px] flex-col overflow-hidden rounded-2xl border bg-card shadow-sm",
+				className: "flex min-h-[320px] flex-col overflow-hidden rounded-2xl border bg-card shadow-sm lg:min-h-[420px]",
 				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Tabs, {
 					value: tab,
 					onValueChange: setTab,
@@ -35367,7 +34099,7 @@ function DecisionInbox({ projects, onProjectsChanged }) {
 						className: `${mobileThread ? "hidden lg:flex" : "flex"} min-h-0 min-w-0 flex-col border-r`,
 						"aria-label": "Decision conversations",
 						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-							className: "flex gap-2 border-b p-3",
+							className: "flex flex-col gap-2 border-b p-3 sm:flex-row",
 							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("label", {
 								className: "relative block min-w-0 flex-1",
 								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Search, { className: "pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2 text-muted-foreground" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Input, {
@@ -35381,7 +34113,7 @@ function DecisionInbox({ projects, onProjectsChanged }) {
 								value: projectFilter,
 								onChange: (event) => setProjectFilter(event.target.value),
 								"aria-label": "Filter by project",
-								className: "w-32 shrink-0",
+								className: "w-full shrink-0 sm:w-36",
 								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", { children: "All projects" }), projects.map((project) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
 									value: project.id,
 									children: project.name
@@ -35453,7 +34185,7 @@ function DecisionInbox({ projects, onProjectsChanged }) {
 							}) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Empty, {
 								kind: search.trim() ? "no-results" : "first-use",
 								className: "m-4",
-								icon: MessageSquare,
+								icon: MessageSquare$1,
 								title: search.trim() ? "No conversations match" : emptyTab[tab][0],
 								description: search.trim() ? "Try another search." : emptyTab[tab][1]
 							})
@@ -35748,7 +34480,7 @@ function DecisionInbox({ projects, onProjectsChanged }) {
 						] }) : /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 							className: "flex flex-1 flex-col items-center justify-center gap-2 p-8 text-center text-muted-foreground",
 							children: [
-								/* @__PURE__ */ (0, import_jsx_runtime.jsx)(MessageSquare, { className: "size-9 opacity-50" }),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsx)(MessageSquare$1, { className: "size-9 opacity-50" }),
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 									className: "text-sm font-medium",
 									children: "Select a conversation"
@@ -36646,7 +35378,7 @@ function ClientQueryCard({ query, project, onQueryChanged, onTaskCreated, onOpen
 								size: "sm",
 								onClick: () => setExpanded(!expanded),
 								children: [
-									/* @__PURE__ */ (0, import_jsx_runtime.jsx)(MessageSquare, { className: "size-3.5 mr-1 text-primary" }),
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)(MessageSquare$1, { className: "size-3.5 mr-1 text-primary" }),
 									"Discuss in thread (",
 									query.comments?.length || 0,
 									")",
@@ -37642,7 +36374,7 @@ function StageOrderGrip({ stage, reorder }) {
 		})
 	});
 }
-// node_modules/classcat/index.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/classcat/index.js
 function cc(names) {
 	if (typeof names === "string" || typeof names === "number") return "" + names;
 	let out = "";
@@ -37651,7 +36383,7 @@ function cc(names) {
 	} else for (let k in names) if (names[k]) out += (out && " ") + k;
 	return out;
 }
-// node_modules/d3-dispatch/src/dispatch.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-dispatch/src/dispatch.js
 var noop = { value: () => {} };
 function dispatch() {
 	for (var i = 0, n = arguments.length, _ = {}, t; i < n; ++i) {
@@ -37723,7 +36455,7 @@ var namespaces_default = {
 	xml: "http://www.w3.org/XML/1998/namespace",
 	xmlns: "http://www.w3.org/2000/xmlns/"
 };
-// node_modules/d3-selection/src/namespace.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/namespace.js
 function namespace_default(name) {
 	var prefix = name += "", i = prefix.indexOf(":");
 	if (i >= 0 && (prefix = name.slice(0, i)) !== "xmlns") name = name.slice(i + 1);
@@ -37732,7 +36464,7 @@ function namespace_default(name) {
 		local: name
 	} : name;
 }
-// node_modules/d3-selection/src/creator.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/creator.js
 function creatorInherit(name) {
 	return function() {
 		var document = this.ownerDocument, uri = this.namespaceURI;
@@ -37748,14 +36480,14 @@ function creator_default(name) {
 	var fullname = namespace_default(name);
 	return (fullname.local ? creatorFixed : creatorInherit)(fullname);
 }
-// node_modules/d3-selection/src/selector.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/selector.js
 function none() {}
 function selector_default(selector) {
 	return selector == null ? none : function() {
 		return this.querySelector(selector);
 	};
 }
-// node_modules/d3-selection/src/selection/select.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/selection/select.js
 function select_default$2(select) {
 	if (typeof select !== "function") select = selector_default(select);
 	for (var groups = this._groups, m = groups.length, subgroups = new Array(m), j = 0; j < m; ++j) for (var group = groups[j], n = group.length, subgroup = subgroups[j] = new Array(n), node, subnode, i = 0; i < n; ++i) if ((node = group[i]) && (subnode = select.call(node, node.__data__, i, group))) {
@@ -37764,11 +36496,11 @@ function select_default$2(select) {
 	}
 	return new Selection$1(subgroups, this._parents);
 }
-// node_modules/d3-selection/src/array.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/array.js
 function array(x) {
 	return x == null ? [] : Array.isArray(x) ? x : Array.from(x);
 }
-// node_modules/d3-selection/src/selectorAll.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/selectorAll.js
 function empty() {
 	return [];
 }
@@ -37777,7 +36509,7 @@ function selectorAll_default(selector) {
 		return this.querySelectorAll(selector);
 	};
 }
-// node_modules/d3-selection/src/selection/selectAll.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/selection/selectAll.js
 function arrayAll(select) {
 	return function() {
 		return array(select.apply(this, arguments));
@@ -37792,7 +36524,7 @@ function selectAll_default$1(select) {
 	}
 	return new Selection$1(subgroups, parents);
 }
-// node_modules/d3-selection/src/matcher.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/matcher.js
 function matcher_default(selector) {
 	return function() {
 		return this.matches(selector);
@@ -37803,7 +36535,7 @@ function childMatcher(selector) {
 		return node.matches(selector);
 	};
 }
-// node_modules/d3-selection/src/selection/selectChild.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/selection/selectChild.js
 var find = Array.prototype.find;
 function childFind(match) {
 	return function() {
@@ -37816,7 +36548,7 @@ function childFirst() {
 function selectChild_default(match) {
 	return this.select(match == null ? childFirst : childFind(typeof match === "function" ? match : childMatcher(match)));
 }
-// node_modules/d3-selection/src/selection/selectChildren.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/selection/selectChildren.js
 var filter = Array.prototype.filter;
 function children() {
 	return Array.from(this.children);
@@ -37829,17 +36561,17 @@ function childrenFilter(match) {
 function selectChildren_default(match) {
 	return this.selectAll(match == null ? children : childrenFilter(typeof match === "function" ? match : childMatcher(match)));
 }
-// node_modules/d3-selection/src/selection/filter.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/selection/filter.js
 function filter_default$1(match) {
 	if (typeof match !== "function") match = matcher_default(match);
 	for (var groups = this._groups, m = groups.length, subgroups = new Array(m), j = 0; j < m; ++j) for (var group = groups[j], n = group.length, subgroup = subgroups[j] = [], node, i = 0; i < n; ++i) if ((node = group[i]) && match.call(node, node.__data__, i, group)) subgroup.push(node);
 	return new Selection$1(subgroups, this._parents);
 }
-// node_modules/d3-selection/src/selection/sparse.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/selection/sparse.js
 function sparse_default(update) {
 	return new Array(update.length);
 }
-// node_modules/d3-selection/src/selection/enter.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/selection/enter.js
 function enter_default() {
 	return new Selection$1(this._enter || this._groups.map(sparse_default), this._parents);
 }
@@ -37865,13 +36597,13 @@ EnterNode.prototype = {
 		return this._parent.querySelectorAll(selector);
 	}
 };
-// node_modules/d3-selection/src/constant.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/constant.js
 function constant_default$3(x) {
 	return function() {
 		return x;
 	};
 }
-// node_modules/d3-selection/src/selection/data.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/selection/data.js
 function bindIndex(parent, group, enter, update, exit, data) {
 	var i = 0, node, groupLength = group.length, dataLength = data.length;
 	for (; i < dataLength; ++i) if (node = group[i]) {
@@ -37921,11 +36653,11 @@ function data_default(value, key) {
 function arraylike(data) {
 	return typeof data === "object" && "length" in data ? data : Array.from(data);
 }
-// node_modules/d3-selection/src/selection/exit.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/selection/exit.js
 function exit_default() {
 	return new Selection$1(this._exit || this._groups.map(sparse_default), this._parents);
 }
-// node_modules/d3-selection/src/selection/join.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/selection/join.js
 function join_default(onenter, onupdate, onexit) {
 	var enter = this.enter(), update = this, exit = this.exit();
 	if (typeof onenter === "function") {
@@ -37940,14 +36672,14 @@ function join_default(onenter, onupdate, onexit) {
 	else onexit(exit);
 	return enter && update ? enter.merge(update).order() : update;
 }
-// node_modules/d3-selection/src/selection/merge.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/selection/merge.js
 function merge_default$1(context) {
 	var selection = context.selection ? context.selection() : context;
 	for (var groups0 = this._groups, groups1 = selection._groups, m0 = groups0.length, m1 = groups1.length, m = Math.min(m0, m1), merges = new Array(m0), j = 0; j < m; ++j) for (var group0 = groups0[j], group1 = groups1[j], n = group0.length, merge = merges[j] = new Array(n), node, i = 0; i < n; ++i) if (node = group0[i] || group1[i]) merge[i] = node;
 	for (; j < m0; ++j) merges[j] = groups0[j];
 	return new Selection$1(merges, this._parents);
 }
-// node_modules/d3-selection/src/selection/order.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/selection/order.js
 function order_default() {
 	for (var groups = this._groups, j = -1, m = groups.length; ++j < m;) for (var group = groups[j], i = group.length - 1, next = group[i], node; --i >= 0;) if (node = group[i]) {
 		if (next && node.compareDocumentPosition(next) ^ 4) next.parentNode.insertBefore(node, next);
@@ -37955,7 +36687,7 @@ function order_default() {
 	}
 	return this;
 }
-// node_modules/d3-selection/src/selection/sort.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/selection/sort.js
 function sort_default(compare) {
 	if (!compare) compare = ascending;
 	function compareNode(a, b) {
@@ -37970,18 +36702,18 @@ function sort_default(compare) {
 function ascending(a, b) {
 	return a < b ? -1 : a > b ? 1 : a >= b ? 0 : NaN;
 }
-// node_modules/d3-selection/src/selection/call.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/selection/call.js
 function call_default() {
 	var callback = arguments[0];
 	arguments[0] = this;
 	callback.apply(null, arguments);
 	return this;
 }
-// node_modules/d3-selection/src/selection/nodes.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/selection/nodes.js
 function nodes_default() {
 	return Array.from(this);
 }
-// node_modules/d3-selection/src/selection/node.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/selection/node.js
 function node_default() {
 	for (var groups = this._groups, j = 0, m = groups.length; j < m; ++j) for (var group = groups[j], i = 0, n = group.length; i < n; ++i) {
 		var node = group[i];
@@ -37989,22 +36721,22 @@ function node_default() {
 	}
 	return null;
 }
-// node_modules/d3-selection/src/selection/size.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/selection/size.js
 function size_default() {
 	let size = 0;
 	for (const node of this) ++size;
 	return size;
 }
-// node_modules/d3-selection/src/selection/empty.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/selection/empty.js
 function empty_default() {
 	return !this.node();
 }
-// node_modules/d3-selection/src/selection/each.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/selection/each.js
 function each_default(callback) {
 	for (var groups = this._groups, j = 0, m = groups.length; j < m; ++j) for (var group = groups[j], i = 0, n = group.length, node; i < n; ++i) if (node = group[i]) callback.call(node, node.__data__, i, group);
 	return this;
 }
-// node_modules/d3-selection/src/selection/attr.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/selection/attr.js
 function attrRemove$1(name) {
 	return function() {
 		this.removeAttribute(name);
@@ -38047,11 +36779,11 @@ function attr_default$1(name, value) {
 	}
 	return this.each((value == null ? fullname.local ? attrRemoveNS$1 : attrRemove$1 : typeof value === "function" ? fullname.local ? attrFunctionNS$1 : attrFunction$1 : fullname.local ? attrConstantNS$1 : attrConstant$1)(fullname, value));
 }
-// node_modules/d3-selection/src/window.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/window.js
 function window_default(node) {
 	return node.ownerDocument && node.ownerDocument.defaultView || node.document && node || node.defaultView;
 }
-// node_modules/d3-selection/src/selection/style.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/selection/style.js
 function styleRemove$1(name) {
 	return function() {
 		this.style.removeProperty(name);
@@ -38075,7 +36807,7 @@ function style_default$1(name, value, priority) {
 function styleValue(node, name) {
 	return node.style.getPropertyValue(name) || window_default(node).getComputedStyle(node, null).getPropertyValue(name);
 }
-// node_modules/d3-selection/src/selection/property.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/selection/property.js
 function propertyRemove(name) {
 	return function() {
 		delete this[name];
@@ -38096,7 +36828,7 @@ function propertyFunction(name, value) {
 function property_default(name, value) {
 	return arguments.length > 1 ? this.each((value == null ? propertyRemove : typeof value === "function" ? propertyFunction : propertyConstant)(name, value)) : this.node()[name];
 }
-// node_modules/d3-selection/src/selection/classed.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/selection/classed.js
 function classArray(string) {
 	return string.trim().split(/^|\s+/);
 }
@@ -38157,7 +36889,7 @@ function classed_default(name, value) {
 	}
 	return this.each((typeof value === "function" ? classedFunction : value ? classedTrue : classedFalse)(names, value));
 }
-// node_modules/d3-selection/src/selection/text.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/selection/text.js
 function textRemove() {
 	this.textContent = "";
 }
@@ -38175,7 +36907,7 @@ function textFunction$1(value) {
 function text_default$1(value) {
 	return arguments.length ? this.each(value == null ? textRemove : (typeof value === "function" ? textFunction$1 : textConstant$1)(value)) : this.node().textContent;
 }
-// node_modules/d3-selection/src/selection/html.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/selection/html.js
 function htmlRemove() {
 	this.innerHTML = "";
 }
@@ -38193,28 +36925,28 @@ function htmlFunction(value) {
 function html_default(value) {
 	return arguments.length ? this.each(value == null ? htmlRemove : (typeof value === "function" ? htmlFunction : htmlConstant)(value)) : this.node().innerHTML;
 }
-// node_modules/d3-selection/src/selection/raise.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/selection/raise.js
 function raise() {
 	if (this.nextSibling) this.parentNode.appendChild(this);
 }
 function raise_default() {
 	return this.each(raise);
 }
-// node_modules/d3-selection/src/selection/lower.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/selection/lower.js
 function lower() {
 	if (this.previousSibling) this.parentNode.insertBefore(this, this.parentNode.firstChild);
 }
 function lower_default() {
 	return this.each(lower);
 }
-// node_modules/d3-selection/src/selection/append.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/selection/append.js
 function append_default(name) {
 	var create = typeof name === "function" ? name : creator_default(name);
 	return this.select(function() {
 		return this.appendChild(create.apply(this, arguments));
 	});
 }
-// node_modules/d3-selection/src/selection/insert.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/selection/insert.js
 function constantNull() {
 	return null;
 }
@@ -38224,7 +36956,7 @@ function insert_default(name, before) {
 		return this.insertBefore(create.apply(this, arguments), select.apply(this, arguments) || null);
 	});
 }
-// node_modules/d3-selection/src/selection/remove.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/selection/remove.js
 function remove() {
 	var parent = this.parentNode;
 	if (parent) parent.removeChild(this);
@@ -38232,7 +36964,7 @@ function remove() {
 function remove_default$1() {
 	return this.each(remove);
 }
-// node_modules/d3-selection/src/selection/clone.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/selection/clone.js
 function selection_cloneShallow() {
 	var clone = this.cloneNode(false), parent = this.parentNode;
 	return parent ? parent.insertBefore(clone, this.nextSibling) : clone;
@@ -38244,11 +36976,11 @@ function selection_cloneDeep() {
 function clone_default(deep) {
 	return this.select(deep ? selection_cloneDeep : selection_cloneShallow);
 }
-// node_modules/d3-selection/src/selection/datum.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/selection/datum.js
 function datum_default(value) {
 	return arguments.length ? this.property("__data__", value) : this.node().__data__;
 }
-// node_modules/d3-selection/src/selection/on.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/selection/on.js
 function contextListener(listener) {
 	return function(event) {
 		listener.call(this, event, this.__data__);
@@ -38310,7 +37042,7 @@ function on_default$1(typename, value, options) {
 	for (i = 0; i < n; ++i) this.each(on(typenames[i], value, options));
 	return this;
 }
-// node_modules/d3-selection/src/selection/dispatch.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/selection/dispatch.js
 function dispatchEvent(node, type, params) {
 	var window = window_default(node), event = window.CustomEvent;
 	if (typeof event === "function") event = new event(type, params);
@@ -38334,11 +37066,11 @@ function dispatchFunction(type, params) {
 function dispatch_default(type, params) {
 	return this.each((typeof params === "function" ? dispatchFunction : dispatchConstant)(type, params));
 }
-// node_modules/d3-selection/src/selection/iterator.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/selection/iterator.js
 function* iterator_default() {
 	for (var groups = this._groups, j = 0, m = groups.length; j < m; ++j) for (var group = groups[j], i = 0, n = group.length, node; i < n; ++i) if (node = group[i]) yield node;
 }
-// node_modules/d3-selection/src/selection/index.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/selection/index.js
 var root = [null];
 function Selection$1(groups, parents) {
 	this._groups = groups;
@@ -38388,17 +37120,17 @@ Selection$1.prototype = selection.prototype = {
 	dispatch: dispatch_default,
 	[Symbol.iterator]: iterator_default
 };
-// node_modules/d3-selection/src/select.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/select.js
 function select_default$1(selector) {
 	return typeof selector === "string" ? new Selection$1([[document.querySelector(selector)]], [document.documentElement]) : new Selection$1([[selector]], root);
 }
-// node_modules/d3-selection/src/sourceEvent.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/sourceEvent.js
 function sourceEvent_default(event) {
 	let sourceEvent;
 	while (sourceEvent = event.sourceEvent) event = sourceEvent;
 	return event;
 }
-// node_modules/d3-selection/src/pointer.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-selection/src/pointer.js
 function pointer_default(event, node) {
 	event = sourceEvent_default(event);
 	if (node === void 0) node = event.currentTarget;
@@ -38417,7 +37149,7 @@ function pointer_default(event, node) {
 	}
 	return [event.pageX, event.pageY];
 }
-// node_modules/d3-drag/src/noevent.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-drag/src/noevent.js
 var nonpassive = { passive: false };
 var nonpassivecapture = {
 	capture: true,
@@ -38430,7 +37162,7 @@ function noevent_default$1(event) {
 	event.preventDefault();
 	event.stopImmediatePropagation();
 }
-// node_modules/d3-drag/src/nodrag.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-drag/src/nodrag.js
 function nodrag_default(view) {
 	var root = view.document.documentElement, selection = select_default$1(view).on("dragstart.drag", noevent_default$1, nonpassivecapture);
 	if ("onselectstart" in root) selection.on("selectstart.drag", noevent_default$1, nonpassivecapture);
@@ -38453,9 +37185,9 @@ function yesdrag(view, noclick) {
 		delete root.__noselect;
 	}
 }
-// node_modules/d3-drag/src/constant.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-drag/src/constant.js
 var constant_default$2 = (x) => () => x;
-// node_modules/d3-drag/src/event.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-drag/src/event.js
 function DragEvent(type, { sourceEvent, subject, target, identifier, active, x, y, dx, dy, dispatch }) {
 	Object.defineProperties(this, {
 		type: {
@@ -38515,7 +37247,7 @@ DragEvent.prototype.on = function() {
 	var value = this._.on.apply(this._, arguments);
 	return value === this._ ? this : value;
 };
-// node_modules/d3-drag/src/drag.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-drag/src/drag.js
 function defaultFilter$1(event) {
 	return !event.ctrlKey && !event.button;
 }
@@ -38647,7 +37379,7 @@ function drag_default() {
 	};
 	return drag;
 }
-// node_modules/d3-color/src/define.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-color/src/define.js
 function define_default(constructor, factory, prototype) {
 	constructor.prototype = factory.prototype = prototype;
 	prototype.constructor = constructor;
@@ -38657,7 +37389,7 @@ function extend(parent, definition) {
 	for (var key in definition) prototype[key] = definition[key];
 	return prototype;
 }
-// node_modules/d3-color/src/color.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-color/src/color.js
 function Color() {}
 var darker = .7;
 var brighter = 1 / darker;
@@ -38983,9 +37715,9 @@ function clampt(value) {
 function hsl2rgb(h, m1, m2) {
 	return (h < 60 ? m1 + (m2 - m1) * h / 60 : h < 180 ? m2 : h < 240 ? m1 + (m2 - m1) * (240 - h) / 60 : m1) * 255;
 }
-// node_modules/d3-interpolate/src/constant.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-interpolate/src/constant.js
 var constant_default$1 = (x) => () => x;
-// node_modules/d3-interpolate/src/color.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-interpolate/src/color.js
 function linear(a, d) {
 	return function(t) {
 		return a + t * d;
@@ -39005,7 +37737,7 @@ function nogamma(a, b) {
 	var d = b - a;
 	return d ? linear(a, d) : constant_default$1(isNaN(a) ? b : a);
 }
-// node_modules/d3-interpolate/src/rgb.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-interpolate/src/rgb.js
 var rgb_default = (function rgbGamma(y) {
 	var color = gamma(y);
 	function rgb$1(start, end) {
@@ -39021,7 +37753,7 @@ var rgb_default = (function rgbGamma(y) {
 	rgb$1.gamma = rgbGamma;
 	return rgb$1;
 })(1);
-// node_modules/d3-interpolate/src/numberArray.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-interpolate/src/numberArray.js
 function numberArray_default(a, b) {
 	if (!b) b = [];
 	var n = a ? Math.min(b.length, a.length) : 0, c = b.slice(), i;
@@ -39033,7 +37765,7 @@ function numberArray_default(a, b) {
 function isNumberArray(x) {
 	return ArrayBuffer.isView(x) && !(x instanceof DataView);
 }
-// node_modules/d3-interpolate/src/array.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-interpolate/src/array.js
 function genericArray(a, b) {
 	var nb = b ? b.length : 0, na = a ? Math.min(nb, a.length) : 0, x = new Array(na), c = new Array(nb), i = 0;
 	for (; i < na; ++i) x[i] = value_default(a[i], b[i]);
@@ -39043,20 +37775,20 @@ function genericArray(a, b) {
 		return c;
 	};
 }
-// node_modules/d3-interpolate/src/date.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-interpolate/src/date.js
 function date_default(a, b) {
 	var d = /* @__PURE__ */ new Date();
 	return a = +a, b = +b, function(t) {
 		return d.setTime(a * (1 - t) + b * t), d;
 	};
 }
-// node_modules/d3-interpolate/src/number.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-interpolate/src/number.js
 function number_default(a, b) {
 	return a = +a, b = +b, function(t) {
 		return a * (1 - t) + b * t;
 	};
 }
-// node_modules/d3-interpolate/src/object.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-interpolate/src/object.js
 function object_default(a, b) {
 	var i = {}, c = {}, k;
 	if (a === null || typeof a !== "object") a = {};
@@ -39068,7 +37800,7 @@ function object_default(a, b) {
 		return c;
 	};
 }
-// node_modules/d3-interpolate/src/string.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-interpolate/src/string.js
 var reA = /[-+]?(?:\d+\.?\d*|\.?\d+)(?:[eE][-+]?\d+)?/g;
 var reB = new RegExp(reA.source, "g");
 function zero(b) {
@@ -39112,12 +37844,12 @@ function string_default(a, b) {
 		return s.join("");
 	});
 }
-// node_modules/d3-interpolate/src/value.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-interpolate/src/value.js
 function value_default(a, b) {
 	var t = typeof b, c;
 	return b == null || t === "boolean" ? constant_default$1(b) : (t === "number" ? number_default : t === "string" ? (c = color(b)) ? (b = c, rgb_default) : string_default : b instanceof color ? rgb_default : b instanceof Date ? date_default : isNumberArray(b) ? numberArray_default : Array.isArray(b) ? genericArray : typeof b.valueOf !== "function" && typeof b.toString !== "function" || isNaN(b) ? object_default : number_default)(a, b);
 }
-// node_modules/d3-interpolate/src/transform/decompose.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-interpolate/src/transform/decompose.js
 var degrees = 180 / Math.PI;
 var identity$2 = {
 	translateX: 0,
@@ -39142,7 +37874,7 @@ function decompose_default(a, b, c, d, e, f) {
 		scaleY
 	};
 }
-// node_modules/d3-interpolate/src/transform/parse.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-interpolate/src/transform/parse.js
 var svgNode;
 function parseCss(value) {
 	const m = new (typeof DOMMatrix === "function" ? DOMMatrix : WebKitCSSMatrix)(value + "");
@@ -39156,7 +37888,7 @@ function parseSvg(value) {
 	value = value.matrix;
 	return decompose_default(value.a, value.b, value.c, value.d, value.e, value.f);
 }
-// node_modules/d3-interpolate/src/transform/index.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-interpolate/src/transform/index.js
 function interpolateTransform(parse, pxComma, pxParen, degParen) {
 	function pop(s) {
 		return s.length ? s.pop() + " " : "";
@@ -39219,7 +37951,7 @@ function interpolateTransform(parse, pxComma, pxParen, degParen) {
 }
 var interpolateTransformCss = interpolateTransform(parseCss, "px, ", "px)", "deg)");
 var interpolateTransformSvg = interpolateTransform(parseSvg, ", ", ")", ")");
-// node_modules/d3-interpolate/src/zoom.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-interpolate/src/zoom.js
 var epsilon2 = 1e-12;
 function cosh(x) {
 	return ((x = Math.exp(x)) + 1 / x) / 2;
@@ -39263,7 +37995,7 @@ var zoom_default$1 = (function zoomRho(rho, rho2, rho4) {
 	};
 	return zoom;
 })(Math.SQRT2, 2, 4);
-// node_modules/d3-timer/src/timer.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-timer/src/timer.js
 var frame = 0;
 var timeout = 0;
 var interval = 0;
@@ -39361,7 +38093,7 @@ function sleep(time) {
 		frame = 1, setFrame(wake);
 	}
 }
-// node_modules/d3-timer/src/timeout.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-timer/src/timeout.js
 function timeout_default(callback, delay, time) {
 	var t = new Timer();
 	delay = delay == null ? 0 : +delay;
@@ -39371,7 +38103,7 @@ function timeout_default(callback, delay, time) {
 	}, delay, time);
 	return t;
 }
-// node_modules/d3-transition/src/transition/schedule.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-transition/src/transition/schedule.js
 var emptyOn = dispatch("start", "end", "cancel", "interrupt");
 var emptyTween = [];
 function schedule_default(node, name, id, index, group, timing) {
@@ -39466,7 +38198,7 @@ function create(node, id, self) {
 		delete node.__transition;
 	}
 }
-// node_modules/d3-transition/src/interrupt.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-transition/src/interrupt.js
 function interrupt_default$1(node, name) {
 	var schedules = node.__transition, schedule, active, empty = true, i;
 	if (!schedules) return;
@@ -39484,13 +38216,13 @@ function interrupt_default$1(node, name) {
 	}
 	if (empty) delete node.__transition;
 }
-// node_modules/d3-transition/src/selection/interrupt.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-transition/src/selection/interrupt.js
 function interrupt_default(name) {
 	return this.each(function() {
 		interrupt_default$1(this, name);
 	});
 }
-// node_modules/d3-transition/src/transition/tween.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-transition/src/transition/tween.js
 function tweenRemove(id, name) {
 	var tween0, tween1;
 	return function() {
@@ -39545,12 +38277,12 @@ function tweenValue(transition, name, value) {
 		return get(node, id).value[name];
 	};
 }
-// node_modules/d3-transition/src/transition/interpolate.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-transition/src/transition/interpolate.js
 function interpolate_default(a, b) {
 	var c;
 	return (typeof b === "number" ? number_default : b instanceof color ? rgb_default : (c = color(b)) ? (b = c, rgb_default) : string_default)(a, b);
 }
-// node_modules/d3-transition/src/transition/attr.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-transition/src/transition/attr.js
 function attrRemove(name) {
 	return function() {
 		this.removeAttribute(name);
@@ -39599,7 +38331,7 @@ function attr_default(name, value) {
 	var fullname = namespace_default(name), i = fullname === "transform" ? interpolateTransformSvg : interpolate_default;
 	return this.attrTween(name, typeof value === "function" ? (fullname.local ? attrFunctionNS : attrFunction)(fullname, i, tweenValue(this, "attr." + name, value)) : value == null ? (fullname.local ? attrRemoveNS : attrRemove)(fullname) : (fullname.local ? attrConstantNS : attrConstant)(fullname, i, value));
 }
-// node_modules/d3-transition/src/transition/attrTween.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-transition/src/transition/attrTween.js
 function attrInterpolate(name, i) {
 	return function(t) {
 		this.setAttribute(name, i.call(this, t));
@@ -39638,7 +38370,7 @@ function attrTween_default(name, value) {
 	var fullname = namespace_default(name);
 	return this.tween(key, (fullname.local ? attrTweenNS : attrTween)(fullname, value));
 }
-// node_modules/d3-transition/src/transition/delay.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-transition/src/transition/delay.js
 function delayFunction(id, value) {
 	return function() {
 		init(this, id).delay = +value.apply(this, arguments);
@@ -39653,7 +38385,7 @@ function delay_default(value) {
 	var id = this._id;
 	return arguments.length ? this.each((typeof value === "function" ? delayFunction : delayConstant)(id, value)) : get(this.node(), id).delay;
 }
-// node_modules/d3-transition/src/transition/duration.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-transition/src/transition/duration.js
 function durationFunction(id, value) {
 	return function() {
 		set(this, id).duration = +value.apply(this, arguments);
@@ -39668,7 +38400,7 @@ function duration_default(value) {
 	var id = this._id;
 	return arguments.length ? this.each((typeof value === "function" ? durationFunction : durationConstant)(id, value)) : get(this.node(), id).duration;
 }
-// node_modules/d3-transition/src/transition/ease.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-transition/src/transition/ease.js
 function easeConstant(id, value) {
 	if (typeof value !== "function") throw new Error();
 	return function() {
@@ -39679,7 +38411,7 @@ function ease_default(value) {
 	var id = this._id;
 	return arguments.length ? this.each(easeConstant(id, value)) : get(this.node(), id).ease;
 }
-// node_modules/d3-transition/src/transition/easeVarying.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-transition/src/transition/easeVarying.js
 function easeVarying(id, value) {
 	return function() {
 		var v = value.apply(this, arguments);
@@ -39691,20 +38423,20 @@ function easeVarying_default(value) {
 	if (typeof value !== "function") throw new Error();
 	return this.each(easeVarying(this._id, value));
 }
-// node_modules/d3-transition/src/transition/filter.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-transition/src/transition/filter.js
 function filter_default(match) {
 	if (typeof match !== "function") match = matcher_default(match);
 	for (var groups = this._groups, m = groups.length, subgroups = new Array(m), j = 0; j < m; ++j) for (var group = groups[j], n = group.length, subgroup = subgroups[j] = [], node, i = 0; i < n; ++i) if ((node = group[i]) && match.call(node, node.__data__, i, group)) subgroup.push(node);
 	return new Transition(subgroups, this._parents, this._name, this._id);
 }
-// node_modules/d3-transition/src/transition/merge.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-transition/src/transition/merge.js
 function merge_default(transition) {
 	if (transition._id !== this._id) throw new Error();
 	for (var groups0 = this._groups, groups1 = transition._groups, m0 = groups0.length, m1 = groups1.length, m = Math.min(m0, m1), merges = new Array(m0), j = 0; j < m; ++j) for (var group0 = groups0[j], group1 = groups1[j], n = group0.length, merge = merges[j] = new Array(n), node, i = 0; i < n; ++i) if (node = group0[i] || group1[i]) merge[i] = node;
 	for (; j < m0; ++j) merges[j] = groups0[j];
 	return new Transition(merges, this._parents, this._name, this._id);
 }
-// node_modules/d3-transition/src/transition/on.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-transition/src/transition/on.js
 function start(name) {
 	return (name + "").trim().split(/^|\s+/).every(function(t) {
 		var i = t.indexOf(".");
@@ -39724,7 +38456,7 @@ function on_default(name, listener) {
 	var id = this._id;
 	return arguments.length < 2 ? get(this.node(), id).on.on(name) : this.each(onFunction(id, name, listener));
 }
-// node_modules/d3-transition/src/transition/remove.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-transition/src/transition/remove.js
 function removeFunction(id) {
 	return function() {
 		var parent = this.parentNode;
@@ -39735,7 +38467,7 @@ function removeFunction(id) {
 function remove_default() {
 	return this.on("end.remove", removeFunction(this._id));
 }
-// node_modules/d3-transition/src/transition/select.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-transition/src/transition/select.js
 function select_default(select) {
 	var name = this._name, id = this._id;
 	if (typeof select !== "function") select = selector_default(select);
@@ -39746,7 +38478,7 @@ function select_default(select) {
 	}
 	return new Transition(subgroups, this._parents, name, id);
 }
-// node_modules/d3-transition/src/transition/selectAll.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-transition/src/transition/selectAll.js
 function selectAll_default(select) {
 	var name = this._name, id = this._id;
 	if (typeof select !== "function") select = selectorAll_default(select);
@@ -39757,12 +38489,12 @@ function selectAll_default(select) {
 	}
 	return new Transition(subgroups, parents, name, id);
 }
-// node_modules/d3-transition/src/transition/selection.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-transition/src/transition/selection.js
 var Selection = selection.prototype.constructor;
 function selection_default() {
 	return new Selection(this._groups, this._parents);
 }
-// node_modules/d3-transition/src/transition/style.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-transition/src/transition/style.js
 function styleNull(name, interpolate) {
 	var string00, string10, interpolate0;
 	return function() {
@@ -39802,7 +38534,7 @@ function style_default(name, value, priority) {
 	var i = (name += "") === "transform" ? interpolateTransformCss : interpolate_default;
 	return value == null ? this.styleTween(name, styleNull(name, i)).on("end.style." + name, styleRemove(name)) : typeof value === "function" ? this.styleTween(name, styleFunction(name, i, tweenValue(this, "style." + name, value))).each(styleMaybeRemove(this._id, name)) : this.styleTween(name, styleConstant(name, i, value), priority).on("end.style." + name, null);
 }
-// node_modules/d3-transition/src/transition/styleTween.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-transition/src/transition/styleTween.js
 function styleInterpolate(name, i, priority) {
 	return function(t) {
 		this.style.setProperty(name, i.call(this, t), priority);
@@ -39825,7 +38557,7 @@ function styleTween_default(name, value, priority) {
 	if (typeof value !== "function") throw new Error();
 	return this.tween(key, styleTween(name, value, priority == null ? "" : priority));
 }
-// node_modules/d3-transition/src/transition/text.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-transition/src/transition/text.js
 function textConstant(value) {
 	return function() {
 		this.textContent = value;
@@ -39840,7 +38572,7 @@ function textFunction(value) {
 function text_default(value) {
 	return this.tween("text", typeof value === "function" ? textFunction(tweenValue(this, "text", value)) : textConstant(value == null ? "" : value + ""));
 }
-// node_modules/d3-transition/src/transition/textTween.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-transition/src/transition/textTween.js
 function textInterpolate(i) {
 	return function(t) {
 		this.textContent = i.call(this, t);
@@ -39863,7 +38595,7 @@ function textTween_default(value) {
 	if (typeof value !== "function") throw new Error();
 	return this.tween(key, textTween(value));
 }
-// node_modules/d3-transition/src/transition/transition.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-transition/src/transition/transition.js
 function transition_default$1() {
 	var name = this._name, id0 = this._id, id1 = newId();
 	for (var groups = this._groups, m = groups.length, j = 0; j < m; ++j) for (var group = groups[j], n = group.length, node, i = 0; i < n; ++i) if (node = group[i]) {
@@ -39877,7 +38609,7 @@ function transition_default$1() {
 	}
 	return new Transition(groups, this._parents, name, id1);
 }
-// node_modules/d3-transition/src/transition/end.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-transition/src/transition/end.js
 function end_default() {
 	var on0, on1, that = this, id = that._id, size = that.size();
 	return new Promise(function(resolve, reject) {
@@ -39897,7 +38629,7 @@ function end_default() {
 		if (size === 0) resolve();
 	});
 }
-// node_modules/d3-transition/src/transition/index.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-transition/src/transition/index.js
 var id = 0;
 function Transition(groups, parents, name, id) {
 	this._groups = groups;
@@ -39944,11 +38676,11 @@ Transition.prototype = transition.prototype = {
 	end: end_default,
 	[Symbol.iterator]: selection_prototype[Symbol.iterator]
 };
-// node_modules/d3-ease/src/cubic.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-ease/src/cubic.js
 function cubicInOut(t) {
 	return ((t *= 2) <= 1 ? t * t * t : (t -= 2) * t * t + 2) / 2;
 }
-// node_modules/d3-transition/src/selection/transition.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-transition/src/selection/transition.js
 var defaultTiming = {
 	time: null,
 	delay: 0,
@@ -39967,12 +38699,12 @@ function transition_default(name) {
 	for (var groups = this._groups, m = groups.length, j = 0; j < m; ++j) for (var group = groups[j], n = group.length, node, i = 0; i < n; ++i) if (node = group[i]) schedule_default(node, name, id, i, group, timing || inherit(node, id));
 	return new Transition(groups, this._parents, name, id);
 }
-// node_modules/d3-transition/src/selection/index.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-transition/src/selection/index.js
 selection.prototype.interrupt = interrupt_default;
 selection.prototype.transition = transition_default;
-// node_modules/d3-zoom/src/constant.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-zoom/src/constant.js
 var constant_default = (x) => () => x;
-// node_modules/d3-zoom/src/event.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-zoom/src/event.js
 function ZoomEvent(type, { sourceEvent, target, transform, dispatch }) {
 	Object.defineProperties(this, {
 		type: {
@@ -39998,7 +38730,7 @@ function ZoomEvent(type, { sourceEvent, target, transform, dispatch }) {
 		_: { value: dispatch }
 	});
 }
-// node_modules/d3-zoom/src/transform.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-zoom/src/transform.js
 function Transform(k, x, y) {
 	this.k = k;
 	this.x = x;
@@ -40046,7 +38778,7 @@ function transform(node) {
 	while (!node.__zoom) if (!(node = node.parentNode)) return identity$1;
 	return node.__zoom;
 }
-// node_modules/d3-zoom/src/noevent.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-zoom/src/noevent.js
 function nopropagation(event) {
 	event.stopImmediatePropagation();
 }
@@ -40054,7 +38786,7 @@ function noevent_default(event) {
 	event.preventDefault();
 	event.stopImmediatePropagation();
 }
-// node_modules/d3-zoom/src/zoom.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/d3-zoom/src/zoom.js
 function defaultFilter(event) {
 	return (!event.ctrlKey || event.type === "wheel") && !event.button;
 }
@@ -40352,7 +39084,7 @@ function zoom_default() {
 	};
 	return zoom;
 }
-// node_modules/@xyflow/system/dist/esm/index.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/@xyflow/system/dist/esm/index.js
 var errorMessages = {
 	error001: (lib = "react") => `Seems like you have not used ${lib === "svelte" ? "SvelteFlowProvider" : "ReactFlowProvider"} as an ancestor. Help: https://${lib}flow.dev/error#001`,
 	error002: () => "It looks like you've created a new nodeTypes or edgeTypes object. If this wasn't on purpose please define the nodeTypes/edgeTypes outside of the component or memoize them.",
@@ -43177,7 +41909,7 @@ function XYResizer({ domNode, nodeId, getStoreItems, onChange, onEnd }) {
 		destroy
 	};
 }
-// node_modules/use-sync-external-store/cjs/use-sync-external-store-shim.production.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/use-sync-external-store/cjs/use-sync-external-store-shim.production.js
 /**
 * @license React
 * use-sync-external-store-shim.production.js
@@ -43236,11 +41968,11 @@ var require_use_sync_external_store_shim_production = /* @__PURE__ */ __commonJS
 	var shim = "undefined" === typeof window || "undefined" === typeof window.document || "undefined" === typeof window.document.createElement ? useSyncExternalStore$1 : useSyncExternalStore$2;
 	exports.useSyncExternalStore = void 0 !== React.useSyncExternalStore ? React.useSyncExternalStore : shim;
 }));
-// node_modules/use-sync-external-store/shim/index.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/use-sync-external-store/shim/index.js
 var require_shim = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	module.exports = require_use_sync_external_store_shim_production();
 }));
-// node_modules/use-sync-external-store/cjs/use-sync-external-store-shim/with-selector.production.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/use-sync-external-store/cjs/use-sync-external-store-shim/with-selector.production.js
 /**
 * @license React
 * use-sync-external-store-shim/with-selector.production.js
@@ -43311,7 +42043,7 @@ var require_with_selector_production = /* @__PURE__ */ __commonJSMin(((exports) 
 		return value;
 	};
 }));
-// node_modules/zustand/esm/vanilla.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/zustand/esm/vanilla.mjs
 var import_with_selector = /* @__PURE__ */ __toESM((/* @__PURE__ */ __commonJSMin(((exports, module) => {
 	module.exports = require_with_selector_production();
 })))(), 1);
@@ -43346,7 +42078,7 @@ var createStoreImpl = (createState) => {
 	return api;
 };
 var createStore$1 = (createState) => createState ? createStoreImpl(createState) : createStoreImpl;
-// node_modules/zustand/esm/traditional.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/zustand/esm/traditional.mjs
 var { useDebugValue } = import_react.default;
 var { useSyncExternalStoreWithSelector } = import_with_selector.default;
 var identity = (arg) => arg;
@@ -43362,7 +42094,7 @@ var createWithEqualityFnImpl = (createState, defaultEqualityFn) => {
 	return useBoundStoreWithEqualityFn;
 };
 var createWithEqualityFn = (createState, defaultEqualityFn) => createState ? createWithEqualityFnImpl(createState, defaultEqualityFn) : createWithEqualityFnImpl;
-// node_modules/zustand/esm/shallow.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/zustand/esm/shallow.mjs
 function shallow$1(objA, objB) {
 	if (Object.is(objA, objB)) return true;
 	if (typeof objA !== "object" || objA === null || typeof objB !== "object" || objB === null) return false;
@@ -43381,7 +42113,7 @@ function shallow$1(objA, objB) {
 	for (const keyA of keysA) if (!Object.prototype.hasOwnProperty.call(objB, keyA) || !Object.is(objA[keyA], objB[keyA])) return false;
 	return true;
 }
-// node_modules/@xyflow/react/dist/esm/index.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/@xyflow/react/dist/esm/index.js
 var StoreContext = (0, import_react.createContext)(null);
 var Provider$1 = StoreContext.Provider;
 var zustandErrorMessage = errorMessages["error001"]("react");
@@ -49476,7 +48208,7 @@ function TimelineStageDetails({ stage, items, members, projectId, namespace, onC
 								className: "iksha-detail-tabs",
 								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(TabsTrigger, {
 									value: "work",
-									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(MessageSquare, { size: 14 }), "Work & discussions"]
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(MessageSquare$1, { size: 14 }), "Work & discussions"]
 								}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(TabsTrigger, {
 									value: "references",
 									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(FileText, { size: 14 }), "Resources"]
@@ -49742,6 +48474,7 @@ function ProjectTimeline({ tasks = [], stages: suppliedStages = [], members = []
 	const [helpOpen, setHelpOpen] = (0, import_react.useState)(false);
 	const [helpModalOpen, setHelpModalOpen] = (0, import_react.useState)(false);
 	const [search, setSearch] = (0, import_react.useState)("");
+	const [mobileView, setMobileView] = (0, import_react.useState)("stages");
 	const [selectedStageId, setSelectedStageId] = (0, import_react.useState)(null);
 	const [drag, setDrag] = (0, import_react.useState)(null);
 	const [picked, setPicked] = (0, import_react.useState)(null);
@@ -50185,6 +48918,7 @@ function ProjectTimeline({ tasks = [], stages: suppliedStages = [], members = []
 	};
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 		className: "iksha-timeline",
+		"data-mobile-view": mobileView,
 		children: [
 			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 				className: "iksha-timeline-heading",
@@ -50195,6 +48929,25 @@ function ProjectTimeline({ tasks = [], stages: suppliedStages = [], members = []
 					items.length - scheduled.length,
 					" without dates"
 				] })]
+			}),
+			items.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+				className: "mb-3 flex flex-wrap items-center justify-between gap-2 sm:hidden",
+				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(SegmentedControl, {
+					label: "Schedule layout",
+					value: mobileView,
+					onValueChange: setMobileView,
+					options: [{
+						value: "stages",
+						label: "Stages"
+					}, {
+						value: "grid",
+						label: "Timeline grid"
+					}]
+				}), canPlan && mobileView === "stages" && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Button, {
+					size: "sm",
+					onClick: () => setAddStage({}),
+					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Plus, {}), "Add stage"]
+				})]
 			}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 				className: "iksha-timeline-toolbar",
@@ -50370,7 +49123,104 @@ function ProjectTimeline({ tasks = [], stages: suppliedStages = [], members = []
 				icon: Layers,
 				title: "No tasks yet",
 				description: editable ? "Link this project to its Telegram group to plan its stages here." : "The founder has not planned any stages yet."
-			}) : /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+			}) : /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(import_jsx_runtime.Fragment, { children: [mobileView === "stages" && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+				className: "space-y-3 sm:hidden",
+				"aria-label": "Project stages",
+				children: [allGroups.map((stage, index) => {
+					const group = visible.filter((item) => (item.stage?.id || "other") === stage.id);
+					if (!group.length) return null;
+					const scheduledGroup = group.filter((item) => item.start !== null && item.end !== null);
+					const groupStart = scheduledGroup.length ? Math.min(...scheduledGroup.map((item) => item.start)) : calendarDate(stage.startDate);
+					const groupEnd = scheduledGroup.length ? Math.max(...scheduledGroup.map((item) => item.end)) : null;
+					const lateCount = group.filter((item) => itemStatus(item, today).late).length;
+					const doneCount = group.filter((item) => complete(item.task)).length;
+					const isCollapsed = collapsed.has(stage.id) && !query;
+					const ordered = [...group].sort((a, b) => (Number(a.task.sourceSequence) || 0) - (Number(b.task.sourceSequence) || 0) || String(a.task.createdAt || "").localeCompare(String(b.task.createdAt || "")));
+					return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("section", {
+						className: `iksha-stage color-${index % 8} overflow-hidden rounded-xl border bg-card`,
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+							type: "button",
+							onClick: () => toggle(stage.id),
+							"aria-expanded": !isCollapsed,
+							className: "flex min-h-12 w-full items-center justify-between gap-3 px-4 py-3 text-left transition-colors hover:bg-muted/50",
+							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+								className: "flex min-w-0 items-center gap-3",
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+									className: "iksha-stage-number shrink-0",
+									children: String(index + 1).padStart(2, "0")
+								}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									className: "min-w-0",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("strong", {
+										className: "block truncate text-sm font-semibold",
+										children: stage.name
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
+										className: "mt-0.5 block truncate text-xs text-muted-foreground",
+										children: [
+											groupStart !== null && groupEnd !== null ? `${dateLabel(groupStart)} – ${dateLabel(groupEnd - 864e5)} · ` : "",
+											doneCount,
+											"/",
+											group.length,
+											" done",
+											lateCount > 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
+												className: "text-overdue",
+												children: [
+													" · ",
+													lateCount,
+													" overdue"
+												]
+											})
+										]
+									})]
+								})]
+							}), isCollapsed ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ChevronRight, { className: "size-4 shrink-0 text-muted-foreground" }) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ChevronDown, { className: "size-4 shrink-0 text-muted-foreground" })]
+						}), !isCollapsed && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+							className: "divide-y border-t",
+							children: [stage.id !== "other" && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+								className: "flex items-center justify-between bg-subtle px-4 py-2",
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+									className: "text-xs text-muted-foreground",
+									children: "Stage schedule"
+								}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Button, {
+									variant: "ghost",
+									size: "sm",
+									onClick: () => setSelectedStageId(stage.id),
+									children: ["Stage details", /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ArrowUpRight, { className: "size-3.5" })]
+								})]
+							}), ordered.map((item) => {
+								const status = itemStatus(item, today);
+								const hasDates = item.start !== null && item.end !== null;
+								return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+									type: "button",
+									onClick: () => onOpenTask(item.task),
+									className: "flex min-h-12 w-full items-center justify-between gap-3 px-4 py-3 text-left transition-colors hover:bg-muted/50",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+										className: "flex min-w-0 items-center gap-3",
+										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+											className: `iksha-task-state shrink-0 state-${status.key}`,
+											children: complete(item.task) && /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Check, { size: 10 })
+										}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+											className: "min-w-0",
+											children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("strong", {
+												className: "block truncate text-sm font-medium",
+												children: shortTitle(item.task, item.stage)
+											}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("small", {
+												className: "block truncate text-xs text-muted-foreground",
+												children: [ownerName(item.task), hasDates ? ` · ${dateLabel(item.start)} – ${dateLabel(item.end - 864e5)}` : " · No dates"]
+											})]
+										})]
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+										className: `shrink-0 text-xs font-medium ${status.late ? "text-overdue" : status.key === "waiting" || status.key === "blocked" ? "text-warning" : "text-muted-foreground"}`,
+										children: status.label
+									})]
+								}, `mobile-task-${item.task.id}`);
+							})]
+						})]
+					}, `mobile-${stage.id}`);
+				}), !visible.length && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+					className: "iksha-empty-search",
+					children: "No tasks match your search."
+				})]
+			}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 				className: `iksha-schedule-frame ${compactHeader ? "iksha-plan-fit" : ""} ${todayInView ? "has-today" : ""} ${drag ? "is-dragging-any" : ""}`,
 				style: gridStyle,
 				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
@@ -50651,7 +49501,7 @@ function ProjectTimeline({ tasks = [], stages: suppliedStages = [], members = []
 						})]
 					})
 				})]
-			}),
+			})] }),
 			undated.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("section", {
 				className: "iksha-undated",
 				"aria-labelledby": "iksha-undated-title",
@@ -51112,7 +49962,7 @@ function ProjectTimelineWorkspace({ tasks = [], stages = [], members = [], space
 		})
 	});
 }
-// node_modules/@dagrejs/dagre/dist/dagre.esm.js
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/@dagrejs/dagre/dist/dagre.esm.js
 var Te = Object.defineProperty;
 var In = (e, n, t) => n in e ? Te(e, n, {
 	enumerable: !0,
@@ -54151,7 +53001,7 @@ function ProjectTaskList({ project, tasks, stages, employees, filters, onOpenTas
 			className: "flex flex-wrap items-center gap-2",
 			children: [
 				/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-					className: "relative min-w-44 max-w-sm flex-1",
+					className: "relative w-full sm:w-auto sm:min-w-44 sm:max-w-sm sm:flex-1",
 					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Search, { className: "pointer-events-none absolute top-1/2 left-3 size-3.5 -translate-y-1/2 text-muted-foreground" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Input, {
 						value: filters.search,
 						onChange: (e) => filters.setSearch(e.target.value),
@@ -54171,7 +53021,7 @@ function ProjectTaskList({ project, tasks, stages, employees, filters, onOpenTas
 					]
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-					className: "ml-auto flex items-center gap-2",
+					className: "ml-auto flex flex-wrap items-center gap-2",
 					children: [
 						/* @__PURE__ */ (0, import_jsx_runtime.jsx)(SegmentedControl, {
 							label: "Task view",
@@ -54288,14 +53138,17 @@ function ProjectTaskList({ project, tasks, stages, employees, filters, onOpenTas
 				const isCompleted = t.status === "Completed" || t.status === "completed";
 				const stageName = stages.find((s) => s.id === t.stageId)?.name || t.stageName || "General";
 				return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-					className: `group grid items-center gap-x-3 gap-y-1 card-box bg-card transition-all hover:border-primary/40 ${canToggle ? "grid-cols-[32px_minmax(0,1fr)_auto] sm:grid-cols-[32px_minmax(0,1fr)_112px_136px_112px_auto]" : "grid-cols-[minmax(0,1fr)_auto] sm:grid-cols-[minmax(0,1fr)_112px_136px_112px_auto]"}`,
+					className: `group grid items-center gap-x-3 gap-y-2 card-box bg-card transition-all hover:border-primary/40 ${canToggle ? "grid-cols-[44px_minmax(0,1fr)_auto] sm:grid-cols-[32px_minmax(0,1fr)_112px_136px_112px_auto]" : "grid-cols-[minmax(0,1fr)_auto] sm:grid-cols-[minmax(0,1fr)_112px_136px_112px_auto]"}`,
 					children: [
 						canToggle && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
 							type: "button",
 							onClick: () => onToggleTask(t),
-							className: `grid size-8 place-items-center rounded-md border transition-colors ${isCompleted ? "bg-success-fill border-success-fill text-white" : "border-muted-foreground/30 hover:border-primary"}`,
+							className: "grid size-11 -ml-1.5 place-items-center rounded-md sm:ml-0 sm:size-8",
 							"aria-label": "Toggle task completion",
-							children: isCompleted && /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Check, { className: "size-4" })
+							children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+								className: `grid size-8 place-items-center rounded-md border transition-colors ${isCompleted ? "bg-success-fill border-success-fill text-white" : "border-muted-foreground/30 hover:border-primary"}`,
+								children: isCompleted && /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Check, { className: "size-4" })
+							})
 						}),
 						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 							className: "min-w-0",
@@ -54314,26 +53167,28 @@ function ProjectTaskList({ project, tasks, stages, employees, filters, onOpenTas
 							className: "justify-self-end sm:justify-self-start",
 							children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(StatusChip, { status: filters.statusOf(t) })
 						}),
-						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
-							className: `${canToggle ? "col-start-2" : "col-start-1"} flex min-w-0 items-center gap-1 truncate text-xs text-muted-foreground sm:col-start-auto`,
-							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(User, { className: "size-3 shrink-0" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
-								className: "truncate",
-								children: assigneeName(t.assigneeId) || t.assigneeName || t.role || t.sourceRole || "Unassigned"
+						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+							className: `${canToggle ? "col-start-2" : "col-start-1"} row-start-2 flex min-w-0 flex-wrap items-center gap-x-3 gap-y-1 sm:contents`,
+							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
+								className: "flex min-w-0 items-center gap-1 truncate text-xs text-muted-foreground",
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(User, { className: "size-3 shrink-0" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+									className: "truncate",
+									children: assigneeName(t.assigneeId) || t.assigneeName || t.role || t.sourceRole || "Unassigned"
+								})]
+							}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+								className: "whitespace-nowrap flex items-center gap-1 text-xs text-muted-foreground",
+								children: (t.deadline || t.dueDate) && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(import_jsx_runtime.Fragment, { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Calendar, { className: "size-3 shrink-0" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Time, {
+									value: t.deadline || t.dueDate,
+									format: "calendar"
+								})] })
 							})]
-						}),
-						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
-							className: "whitespace-nowrap flex items-center gap-1 text-xs text-muted-foreground",
-							children: (t.deadline || t.dueDate) && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(import_jsx_runtime.Fragment, { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Calendar, { className: "size-3 shrink-0" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Time, {
-								value: t.deadline || t.dueDate,
-								format: "calendar"
-							})] })
 						}),
 						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Button, {
 							variant: "outline",
 							size: "sm",
 							className: `${canToggle ? "col-start-3" : "col-start-2"} row-start-2 sm:col-start-auto sm:row-start-auto`,
 							onClick: () => onOpenTask(t),
-							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(MessageSquare, { className: "size-4 text-primary" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "Thread" })]
+							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(MessageSquare$1, { className: "size-4 text-primary" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "Thread" })]
 						})
 					]
 				}, t.id);
@@ -54486,6 +53341,13 @@ function ProjectDetailView({ project, allProjects = [], employees = [], decision
 	const navigation = useNavigation();
 	const activeTab = founderProjectTab(navigation.projectTab);
 	const setActiveTab = (projectTab) => navigate({ projectTab });
+	const tabsListRef = (0, import_react.useRef)(null);
+	(0, import_react.useEffect)(() => {
+		tabsListRef.current?.querySelector("[data-state=\"active\"]")?.scrollIntoView({
+			inline: "nearest",
+			block: "nearest"
+		});
+	}, [activeTab]);
 	const [templateModalOpen, setTemplateModalOpen] = (0, import_react.useState)(false);
 	const [taskSelection, setTaskSelection] = (0, import_react.useState)(null);
 	const selectedTask = tasks.find((task) => task.id === navigation.taskId) || (taskSelection?.id === navigation.taskId ? taskSelection : null);
@@ -54856,7 +53718,7 @@ function ProjectDetailView({ project, allProjects = [], employees = [], decision
 						})]
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
-						className: "truncate text-sm text-muted-foreground",
+						className: "break-words text-sm text-muted-foreground sm:truncate",
 						children: [
 							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
 								className: "font-medium text-foreground",
@@ -55064,15 +53926,18 @@ function ProjectDetailView({ project, allProjects = [], employees = [], decision
 				className: "space-y-4",
 				children: [
 					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(TabsList, {
+						ref: tabsListRef,
 						className: "iksha-project-tabs",
 						"aria-label": "Project sections",
 						children: [
 							/* @__PURE__ */ (0, import_jsx_runtime.jsx)(TabsTrigger, {
 								value: "schedule",
+								className: "max-sm:order-4",
 								children: "Timeline"
 							}),
 							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(TabsTrigger, {
 								value: "tasks",
+								className: "max-sm:order-1",
 								children: ["Tasks ", /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
 									className: "ml-1 font-normal tabular-nums",
 									children: tasks.length
@@ -55080,14 +53945,17 @@ function ProjectDetailView({ project, allProjects = [], employees = [], decision
 							}),
 							/* @__PURE__ */ (0, import_jsx_runtime.jsx)(TabsTrigger, {
 								value: "meetings",
+								className: "max-sm:order-5",
 								children: "Meetings"
 							}),
 							/* @__PURE__ */ (0, import_jsx_runtime.jsx)(TabsTrigger, {
 								value: "chat",
+								className: "max-sm:order-2",
 								children: "Team chat"
 							}),
 							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(TabsTrigger, {
 								value: "queries",
+								className: "max-sm:order-3",
 								children: ["Client queries", pendingQueriesCount > 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Badge, {
 									variant: "secondary",
 									className: "ml-2 h-5 min-w-5 justify-center bg-warning-bg px-1 text-xs text-warning",
@@ -55096,10 +53964,12 @@ function ProjectDetailView({ project, allProjects = [], employees = [], decision
 							}),
 							/* @__PURE__ */ (0, import_jsx_runtime.jsx)(TabsTrigger, {
 								value: "files",
+								className: "max-sm:order-6",
 								children: "Files"
 							}),
 							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(TabsTrigger, {
 								value: "team",
+								className: "max-sm:order-7",
 								children: ["Team ", /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
 									className: "ml-1 font-normal tabular-nums",
 									children: teamCount
@@ -55216,7 +54086,7 @@ function ProjectDetailView({ project, allProjects = [], employees = [], decision
 									if (found) openTask(found);
 								}
 							}, query.id)) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Empty, {
-								icon: MessageSquare,
+								icon: MessageSquare$1,
 								title: "No client queries",
 								description: "Questions from your linked Telegram group appear here for you to answer."
 							})
@@ -55250,38 +54120,37 @@ function ProjectDetailView({ project, allProjects = [], employees = [], decision
 								return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Card, {
 									className: "py-0",
 									children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(CardContent, {
-										className: "flex items-center justify-between gap-3 py-2",
+										className: "flex flex-col gap-3 py-3 sm:flex-row sm:items-center sm:justify-between sm:py-2",
 										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 											className: "flex min-w-0 items-center gap-3",
-											children: [
-												/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Avatar$1, {
-													className: "size-9",
-													children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(AvatarFallback, {
-														className: "bg-secondary text-xs font-semibold",
-														children: member.name?.slice(0, 2).toUpperCase() || "TM"
-													})
-												}),
-												/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-													className: "min-w-0",
-													children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
-														className: "text-xs font-semibold text-foreground",
-														children: member.name
-													}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
-														className: "text-xs text-muted-foreground",
-														children: member.designation || member.role || "Member"
-													})]
-												}),
-												/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Badge, {
-													variant: "secondary",
-													className: "ml-1 min-w-0 shrink text-xs",
-													children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
-														className: "truncate",
-														children: member.role || "Designer"
-													})
+											children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Avatar$1, {
+												className: "size-9 shrink-0",
+												children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(AvatarFallback, {
+													className: "bg-secondary text-xs font-semibold",
+													children: member.name?.slice(0, 2).toUpperCase() || "TM"
 												})
-											]
+											}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+												className: "min-w-0 flex-1",
+												children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+													className: "flex flex-wrap items-center gap-x-2 gap-y-1",
+													children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+														className: "truncate text-xs font-semibold text-foreground",
+														children: member.name
+													}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Badge, {
+														variant: "secondary",
+														className: "min-w-0 shrink text-xs",
+														children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+															className: "truncate",
+															children: member.role || "Designer"
+														})
+													})]
+												}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+													className: "truncate text-xs text-muted-foreground",
+													children: member.designation || member.role || "Member"
+												})]
+											})]
 										}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-											className: "flex shrink-0 items-center gap-3",
+											className: "flex shrink-0 items-center justify-between gap-3 sm:justify-end",
 											children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
 												className: "text-xs text-muted-foreground",
 												children: [
@@ -55402,7 +54271,7 @@ function ProjectDetailView({ project, allProjects = [], employees = [], decision
 							})]
 						}),
 						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-							className: "grid grid-cols-2 gap-3",
+							className: "grid grid-cols-1 gap-3 sm:grid-cols-2",
 							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("label", {
 								className: "grid gap-2 text-xs font-semibold",
 								children: ["Project stage", /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(NativeSelect, {
@@ -55439,7 +54308,7 @@ function ProjectDetailView({ project, allProjects = [], employees = [], decision
 							})]
 						}),
 						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-							className: "grid grid-cols-2 gap-3",
+							className: "grid grid-cols-1 gap-3 sm:grid-cols-2",
 							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("label", {
 								className: "grid gap-2 text-xs font-semibold",
 								children: ["Deadline", /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Input, {
@@ -55664,6 +54533,7 @@ function ProjectDirectoryView({ projects = [], decisionRequests = [], onSelectPr
 					label: "Filter projects by status",
 					value: filter,
 					onValueChange: setFilter,
+					className: "max-sm:flex-nowrap max-sm:overflow-x-auto max-sm:no-scrollbar",
 					options: [
 						{
 							value: "all",
@@ -55687,7 +54557,7 @@ function ProjectDirectoryView({ projects = [], decisionRequests = [], onSelectPr
 						}
 					]
 				}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-					className: "relative min-w-56 max-w-xs",
+					className: "relative w-full sm:w-auto sm:min-w-56 sm:max-w-xs",
 					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Search, { className: "pointer-events-none absolute top-1/2 left-3 size-3.5 -translate-y-1/2 text-muted-foreground" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Input, {
 						value: search,
 						onChange: (e) => setSearch(e.target.value),
@@ -55829,73 +54699,6 @@ var patch = (url, data = {}) => api$1(url, {
 	body: JSON.stringify(data)
 });
 var initials$1 = (name = "") => name.trim().split(/\s+/).map((part) => part[0]).slice(0, 2).join("").toUpperCase() || "P";
-var activityWho = {
-	client_link_claimed: "Client",
-	client_link_created: "Founder",
-	decision_request_received: "Client",
-	telegram_project_discovered: "Telegram"
-};
-var activityWhat = {
-	client_assigned: "assigned a client",
-	client_link_claimed: "opened the client link",
-	client_link_created: "created a client link",
-	decision_request_comment: "commented on a client query",
-	decision_request_received: "sent a query",
-	decision_request_resolved: "resolved a client query",
-	employee_assigned: "assigned a team member",
-	employee_created: "added an employee",
-	employee_updated: "updated an employee",
-	founder_invited: "invited a founder",
-	google_access_requested: "requested access",
-	member_added: "added a team member",
-	project_closed: "closed the project",
-	project_created: "created the project",
-	project_member_removed: "removed a team member",
-	project_moved_to_trash: "moved the project to trash",
-	project_restored: "restored the project",
-	project_reopened: "reopened the project",
-	project_spaces_updated: "updated the project spaces",
-	query_accepted: "accepted a client query",
-	reply_suggested: "drafted a reply",
-	schedule_changed: "changed the schedule",
-	stage_added: "added a stage",
-	stage_connections_updated: "updated stage links",
-	stage_order_changed: "reordered stages",
-	stage_renamed: "renamed a stage",
-	stage_task_added: "added a task to a stage",
-	task_created: "created a task",
-	task_deleted: "deleted a task",
-	task_message: "posted in a task thread",
-	task_message_published: "sent a task update",
-	task_plan_edited: "edited a task plan",
-	task_updated: "updated a task",
-	team_message: "posted in the project chat",
-	telegram_project_discovered: "found a new Telegram group",
-	workflow_started: "started the workflow"
-};
-function describeActivity(item, { projects, employees }) {
-	const details = item.details || {};
-	const action = item.action || "";
-	const person = (id) => employees.find((employee) => employee.id === id)?.name;
-	const who = details.sender || person(details.actorId) || activityWho[action] || (action.startsWith("google_access_") ? "A teammate" : "Founder");
-	let what = activityWhat[action] || (action.startsWith("query_") ? `${action.slice(6).replace(/_/g, " ")} a client query` : "") || action.replace(/_/g, " ");
-	if (action === "project_closed") what = details.outcome === "Completed" ? "marked the project complete" : "abandoned the project";
-	if (action === "project_update") {
-		const changes = details.changes;
-		const fields = Array.isArray(changes) ? changes : Object.keys(changes || {});
-		what = fields.length ? `changed ${fields.join(", ")}` : "edited project details";
-	}
-	if (action === "stage_renamed" && details.name) what = `renamed a stage to ${details.name}`;
-	if (action === "project_created" && details.name) what = `created ${details.name}`;
-	const target = person(details.employeeId || details.memberId);
-	if (target && /member|employee/.test(action)) what += `: ${target}`;
-	const project = projects.find((p) => p.id === item.projectId)?.name;
-	return {
-		who,
-		what,
-		project
-	};
-}
 function Brand({ compact = false }) {
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(IkshaBrand, { compact });
 }
@@ -55925,7 +54728,6 @@ function FounderApp() {
 	const currentTab = navigationState.section;
 	const selectedProjectId = navigationState.projectId;
 	const viewMode = selectedProjectId ? "detail" : "directory";
-	const [activities, setActivities] = (0, import_react.useState)([]);
 	const [workPerson, setWorkPerson] = (0, import_react.useState)("founder");
 	const [searchQuery, setSearchQuery] = (0, import_react.useState)("");
 	const [sidebarOpen, setSidebarOpen] = (0, import_react.useState)(false);
@@ -55970,14 +54772,6 @@ function FounderApp() {
 			const data = await api$1("/api/founder/decision-requests");
 			setDecisionRequests(data.requests || []);
 		} catch {}
-	};
-	const loadActivities = async () => {
-		try {
-			const data = await api$1("/api/founder/activity");
-			setActivities(data.activity || []);
-		} catch {
-			setActivities([]);
-		}
 	};
 	const loadEmployees = async () => {
 		try {
@@ -56036,21 +54830,27 @@ function FounderApp() {
 		navigate({ section: tab });
 		setSidebarOpen(false);
 	};
+	const initializedMobileLandingRef = (0, import_react.useRef)(false);
+	(0, import_react.useEffect)(() => {
+		if (authState !== "signed-in" || initializedMobileLandingRef.current) return;
+		initializedMobileLandingRef.current = true;
+		const isPhoneOrTablet = window.matchMedia?.("(max-width: 1023px)").matches;
+		const params = new URLSearchParams(window.location.search);
+		if (isPhoneOrTablet && !params.get("section") && !params.get("project") && !params.get("task") && !params.get("query") && !params.get("conversation")) navigate({ section: "today" }, { replace: true });
+	}, [authState]);
 	(0, import_react.useEffect)(() => {
 		if (authState !== "signed-in") return;
-		if (currentTab === "activity") {
-			loadActivities();
-			loadEmployees();
-		}
 		if (currentTab === "employees") loadEmployees();
 		if (currentTab === "trash") loadTrash();
 		if (currentTab === "decisions") loadDecisionRequests();
 		setSidebarOpen(false);
 	}, [currentTab, authState]);
 	const handleSelectProjectFromDir = (projectId) => {
+		const isMobile = window.matchMedia?.("(max-width: 1023px)").matches;
 		navigate({
 			section: "projects",
-			projectId
+			projectId,
+			...isMobile ? { projectTab: "tasks" } : {}
 		});
 		setSidebarOpen(false);
 	};
@@ -56144,15 +54944,16 @@ function FounderApp() {
 	});
 	if (authState === "signed-out") return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(WorkspaceAccess, {});
 	const sectionIcons = {
+		today: Sun,
 		actions: CircleCheck,
-		decisions: MessageSquare,
+		decisions: Inbox,
 		meetings: CalendarDays,
-		chats: MessageSquare,
+		chats: MessagesSquare,
 		assistant: Sparkles,
 		projects: FolderKanban,
 		groups: Send,
 		employees: Users,
-		activity: Clock3,
+		drive: HardDrive,
 		trash: Trash
 	};
 	const sectionBadges = { decisions: pendingDecisionsCount };
@@ -56187,7 +54988,7 @@ function FounderApp() {
 					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("nav", {
 						"aria-label": "Workspace",
 						className: "grid gap-3",
-						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(SidebarGroup, { children: founderSections.filter((s) => s.group === "main").map(renderSectionItem) }), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(SidebarGroup, { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(SidebarGroupLabel, { children: "Workspace" }), founderSections.filter((s) => s.group === "workspace").map(renderSectionItem)] })]
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(SidebarGroup, { children: founderSections.filter((s) => s.group === "main" && !s.mobileOnly).map(renderSectionItem) }), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(SidebarGroup, { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(SidebarGroupLabel, { children: "Workspace" }), founderSections.filter((s) => s.group === "workspace").map(renderSectionItem)] })]
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Separator, {}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
@@ -56244,9 +55045,61 @@ function FounderApp() {
 			})
 		]
 	});
-	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-		className: "iksha-workspace app-glow min-h-dvh bg-background pb-20 lg:pb-0",
+	const mobileNavigation = /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+		className: "iksha-navigation flex h-full min-h-0 flex-col",
 		children: [
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Brand, { compact: true }),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+				className: "iksha-nav-scroll -mx-1 min-h-0 flex-1 space-y-4 overflow-y-auto px-1 py-1",
+				children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("nav", {
+					"aria-label": "Workspace overflow",
+					className: "grid gap-4",
+					children: [
+						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(SidebarGroup, { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(SidebarGroupLabel, { children: "More" }), founderSections.filter((s) => [
+							"actions",
+							"meetings",
+							"assistant"
+						].includes(s.id)).map(renderSectionItem)] }),
+						/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Separator, {}),
+						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(SidebarGroup, { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(SidebarGroupLabel, { children: "Admin & workspace" }), founderSections.filter((s) => [
+							"employees",
+							"groups",
+							"drive",
+							"trash"
+						].includes(s.id)).map(renderSectionItem)] })
+					]
+				})
+			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+				className: "flex items-center gap-3 border-t pt-3",
+				children: [
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(InitialAvatar, { name: founderProfile?.name || "Project founder" }),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+						className: "min-w-0 flex-1",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+							className: "truncate text-xs font-semibold",
+							children: founderProfile?.name || "Project founder"
+						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+							className: "truncate text-xs text-muted-foreground",
+							children: founderProfile?.email || "Workspace founder"
+						})]
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
+						variant: "ghost",
+						size: "icon",
+						"aria-label": "Sign out",
+						onClick: handleLogout,
+						children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(LogOut, {})
+					})
+				]
+			})
+		]
+	});
+	const isFullHeightTab = currentTab === "assistant" || currentTab === "chats";
+	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+		className: `iksha-workspace app-glow min-h-dvh bg-background ${isFullHeightTab ? "" : "iksha-mobile-shell"}`,
+		children: [
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(BirthdayOverlay, {}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("aside", {
 				className: "iksha-sidebar fixed inset-y-0 left-0 hidden w-64 px-3 py-3 lg:block",
 				children: navigation
@@ -56259,8 +55112,8 @@ function FounderApp() {
 					className: "w-[min(88vw,19rem)] gap-0 px-3 py-3",
 					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(SheetHeader, {
 						className: "sr-only",
-						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(SheetTitle, { children: "Workspace navigation" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(SheetDescription, { children: "Choose a project or section" })]
-					}), navigation]
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(SheetTitle, { children: "Workspace navigation" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(SheetDescription, { children: "Overflow views and workspace administration" })]
+					}), mobileNavigation]
 				})
 			}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
@@ -56320,8 +55173,27 @@ function FounderApp() {
 							children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(InitialAvatar, { name: founderProfile?.name || "Project founder" })
 						})]
 					}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("main", {
-						className: currentTab === "assistant" ? "h-[calc(100dvh-9rem)] lg:h-[calc(100dvh-5rem)]" : "mx-auto w-full max-w-6xl space-y-6 px-4 py-6 sm:px-8 sm:py-8",
-						children: currentTab === "assistant" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(FounderAssistant, {}) : currentTab === "meetings" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(MeetingsView, {}) : currentTab === "chats" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ProjectConversations, { projects }) : currentTab === "actions" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(WorkQueue, {
+						className: isFullHeightTab ? "iksha-mobile-fullheight" : "mx-auto w-full max-w-6xl space-y-6 px-4 py-5 sm:px-8 sm:py-8",
+						children: currentTab === "today" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(MobileToday, {
+							projects,
+							decisionRequests,
+							founderProfile,
+							onOpenActions: (personId = "founder") => {
+								setWorkPerson(personId);
+								openTab("actions");
+							},
+							onOpenMeetings: () => openTab("meetings"),
+							onOpenQueries: (queryId = "") => queryId ? navigate({
+								section: "decisions",
+								queryId
+							}) : openTab("decisions"),
+							onOpenChat: (projectId = "") => projectId ? navigate({
+								section: "chats",
+								conversationId: projectId
+							}) : openTab("chats"),
+							onOpenProject: (projectId) => handleSelectProjectFromDir(projectId),
+							onOpenAssistant: () => openTab("assistant")
+						}) : currentTab === "assistant" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(FounderAssistant, {}) : currentTab === "meetings" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(MeetingsView, {}) : currentTab === "chats" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ProjectConversations, { projects }) : currentTab === "actions" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(WorkQueue, {
 							projects,
 							initialPersonId: workPerson,
 							onChanged: () => {
@@ -56390,52 +55262,7 @@ function FounderApp() {
 								title: "Trash is empty",
 								description: "Projects you move to trash stay here until you restore them."
 							})]
-						}) : currentTab === "activity" ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(import_jsx_runtime.Fragment, { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-							className: "flex items-start justify-between gap-3",
-							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h1", { children: "Activity" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
-								className: "mt-1 text-sm text-muted-foreground",
-								children: "Recent updates across your projects."
-							})] }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(RefreshButton, { onRefresh: loadActivities })]
-						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Card, { children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(CardContent, {
-							className: "divide-y",
-							children: activities.length ? activities.map((item, index) => {
-								const { who, what, project } = describeActivity(item, {
-									projects,
-									employees
-								});
-								return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-									className: "flex gap-3 py-4 first:pt-0",
-									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(InitialAvatar, {
-										name: who,
-										className: "size-8"
-									}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-										className: "min-w-0 flex-1",
-										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
-											className: "text-sm",
-											children: [
-												/* @__PURE__ */ (0, import_jsx_runtime.jsx)("strong", {
-													className: "font-semibold",
-													children: who
-												}),
-												" ",
-												what
-											]
-										}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
-											className: "mt-1 flex flex-wrap items-center gap-2 text-xs text-muted-foreground",
-											children: [project && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
-												className: "truncate",
-												children: project
-											}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Time, { value: item.at })]
-										})]
-									})]
-								}, item.id || index);
-							}) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Empty, {
-								className: "border-0",
-								icon: RotateCcwClock,
-								title: "No activity yet",
-								description: "Project changes appear here as they happen."
-							})
-						}) })] }) : currentTab === "projects" && viewMode === "directory" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ProjectDirectoryView, {
+						}) : currentTab === "drive" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(GoogleDrive, {}) : currentTab === "projects" && viewMode === "directory" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ProjectDirectoryView, {
 							projects,
 							decisionRequests,
 							onSelectProject: handleSelectProjectFromDir,
@@ -56472,34 +55299,43 @@ function FounderApp() {
 					})]
 				})
 			}),
-			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("nav", {
-				className: `safe-bottom fixed inset-x-0 bottom-0 z-30 grid ${selectedProject ? "grid-cols-4" : "grid-cols-3"} items-center overflow-visible border-t bg-card/95 px-2 pt-3 backdrop-blur lg:hidden`,
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("nav", {
+				className: "safe-bottom fixed inset-x-0 bottom-0 z-30 grid grid-cols-4 items-center border-t bg-card/95 px-2 pt-2 backdrop-blur lg:hidden",
 				"aria-label": "Mobile navigation",
-				children: [[
-					"projects",
+				children: [
+					"today",
 					"decisions",
-					"actions"
+					"chats",
+					"projects"
 				].map((id) => {
 					const Icon = sectionIcons[id];
-					const label = founderSections.find((section) => section.id === id).phone;
+					const section = founderSections.find((item) => item.id === id);
+					const label = section?.phone || section?.label || id;
+					const active = currentTab === id;
 					return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Button, {
 						variant: "ghost",
-						className: `relative h-12 flex-col gap-1 text-xs ${currentTab === id ? "text-primary font-semibold" : "text-muted-foreground"}`,
-						"aria-current": currentTab === id ? "page" : void 0,
+						className: `relative h-12 min-h-12 w-full flex-col gap-1 px-1 text-xs ${active ? "text-primary font-semibold" : "text-muted-foreground"}`,
+						"aria-current": active ? "page" : void 0,
 						onClick: () => openTab(id),
 						children: [
-							/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Icon, { className: "size-4" }),
-							label,
-							id === "decisions" && pendingDecisionsCount > 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "size-1.5 rounded-full bg-warning-fill absolute top-2 right-6" })
+							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
+								className: "relative inline-flex",
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Icon, {
+									className: "size-4",
+									"aria-hidden": "true"
+								}), id === "decisions" && pendingDecisionsCount > 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+									"aria-hidden": "true",
+									className: "size-2 rounded-full bg-warning-fill absolute -top-0.5 -right-1"
+								})]
+							}),
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: label }),
+							id === "decisions" && pendingDecisionsCount > 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
+								className: "sr-only",
+								children: [pendingDecisionsCount, " pending"]
+							})
 						]
 					}, id);
-				}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(GooeyNewButton, {
-					hasProject: !!selectedProject,
-					onAddMember: () => {
-						setMemberDialogLabel("Add team member");
-						setMemberOpen(true);
-					}
-				})]
+				})
 			}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(EmployeeDialog, {
 				open: memberOpen,
@@ -57009,7 +55845,7 @@ var EMPLOYEE_SECTIONS = [
 var sectionIcons = {
 	actions: CircleCheck,
 	meetings: CalendarDays,
-	chats: MessageSquare,
+	chats: MessagesSquare,
 	projects: FolderKanban
 };
 var initials = (name = "") => name.split(/\s+/).filter(Boolean).slice(0, 2).map((part) => part[0].toUpperCase()).join("");
@@ -57226,8 +56062,9 @@ function EmployeeApp() {
 		]
 	});
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-		className: "iksha-workspace app-glow min-h-dvh bg-background pb-[max(24px,env(safe-area-inset-bottom))] lg:pb-0",
+		className: `iksha-workspace app-glow min-h-dvh bg-background ${section === "chats" ? "" : "pb-[max(24px,env(safe-area-inset-bottom))] lg:pb-0"}`,
 		children: [
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(BirthdayOverlay, {}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("aside", {
 				className: "iksha-sidebar fixed inset-y-0 left-0 hidden w-64 px-3 py-3 lg:block",
 				children: sidebar
@@ -57300,7 +56137,7 @@ function EmployeeApp() {
 							children: initials(employee?.name)
 						}) })]
 					}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("main", {
-						className: "mx-auto w-full max-w-6xl space-y-6 px-4 py-6 sm:px-8 sm:py-8",
+						className: section === "chats" ? "h-[calc(100dvh-4rem)] lg:h-[calc(100dvh-5rem)]" : "mx-auto w-full max-w-6xl space-y-6 px-4 py-6 sm:px-8 sm:py-8",
 						children: [error && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 							role: "alert",
 							className: "card-box border-destructive/30 bg-destructive/10 text-sm text-destructive",
@@ -57397,10 +56234,12 @@ function EmployeeApp() {
 											children: [
 												/* @__PURE__ */ (0, import_jsx_runtime.jsx)(TabsTrigger, {
 													value: "timeline",
+													className: "max-sm:order-4",
 													children: "Timeline"
 												}),
 												/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(TabsTrigger, {
 													value: "tasks",
+													className: "max-sm:order-1",
 													children: ["Tasks ", /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
 														className: "ml-1 font-normal tabular-nums",
 														children: tasks.length
@@ -57408,6 +56247,7 @@ function EmployeeApp() {
 												}),
 												/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(TabsTrigger, {
 													value: "queries",
+													className: "max-sm:order-3",
 													children: ["Client queries", pendingQueriesCount > 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Badge, {
 														variant: "secondary",
 														className: "ml-2 h-5 min-w-5 justify-center bg-warning-bg px-1 text-xs text-warning",
@@ -57416,14 +56256,17 @@ function EmployeeApp() {
 												}),
 												/* @__PURE__ */ (0, import_jsx_runtime.jsx)(TabsTrigger, {
 													value: "chat",
+													className: "max-sm:order-2",
 													children: "Team chat"
 												}),
 												/* @__PURE__ */ (0, import_jsx_runtime.jsx)(TabsTrigger, {
 													value: "files",
+													className: "max-sm:order-5",
 													children: "Files"
 												}),
 												/* @__PURE__ */ (0, import_jsx_runtime.jsx)(TabsTrigger, {
 													value: "overview",
+													className: "max-sm:order-6",
 													children: "Overview"
 												})
 											]
@@ -57582,7 +56425,7 @@ function EmployeeApp() {
 		]
 	});
 }
-// node_modules/@vercel/analytics/dist/react/index.mjs
+// ../../../../../../../Users/parashrautela/Documents/studio iksha final boss/Global iska /node_modules/@vercel/analytics/dist/react/index.mjs
 var initQueue = () => {
 	if (window.va) return;
 	window.va = function a(...params) {
