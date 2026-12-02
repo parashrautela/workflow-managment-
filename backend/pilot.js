@@ -354,13 +354,13 @@ export function createPilotRoutes({ getState, founder, employeeSession, body, js
           if (['Completed','Abandoned'].includes(project.status)) fail('This project is closed.',409);
           if (project.telegramSetupPending) fail('Finish member setup before choosing a project type.',409);
           const roster = state.telegramGroups.find((group)=>group.groupChatId===project.telegramGroupChatId)?.members.filter((member)=>member.membershipStatus==='Active') || [];
-          if (roster.length<2 || roster.some((member)=>!member.assignedName || !member.assignedRole) || !roster.some(member=>hasRole(member.assignedRole,'Client')) || !roster.some(member=>isStaff(member.assignedRole))) fail('Finish all member profiles, including one client and at least one team member.',409);
+          if ((!project.noClient && (roster.length<2 || !roster.some(member=>hasRole(member.assignedRole,'Client')))) || roster.some((member)=>!member.assignedName || !member.assignedRole) || !roster.some(member=>isStaff(member.assignedRole))) fail('Finish all member profiles, including one client and at least one team member.',409);
           if (project.workflowStartedAt && project.workflowId !== input.workflowId) fail('This project already has a workflow.',409);
           const startDate=input.startDate || project.startDate || timestamp().slice(0,10);
           if (!validDate(startDate)) fail('Enter a valid start date.');
           const assigneeId=owner(state,project,input.assigneeId || 'founder');
           let result;
-          try { result=await callBotBridge('/api/integrations/web/projects/start',{groupChatId:project.telegramGroupChatId,workflowId:input.workflowId,startDate}); }
+          try { result=await callBotBridge('/api/integrations/web/projects/start',{groupChatId:project.telegramGroupChatId,workflowId:input.workflowId,startDate,withoutClient:Boolean(project.noClient)}); }
           catch(error){fail(error.message,502);}
           // A blank project has no tasks yet; every template must return its generated tasks.
           if (!Array.isArray(result.tasks) || (!result.tasks.length && input.workflowId !== BLANK_WORKFLOW_ID)) fail('The bot did not return its generated tasks.',502);

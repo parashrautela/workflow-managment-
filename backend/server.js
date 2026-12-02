@@ -131,7 +131,7 @@ async function body(req, maximum = 1_000_000) {
 function projectView(project) {
   const owner = (project.members || []).find((member) => member.id === project.internalOwnerMemberId);
   const telegramMembers = state.telegramGroups.find((group) => group.groupChatId === project.telegramGroupChatId)?.members.filter((member) => member.membershipStatus === 'Active') || [];
-  return { spaces:project.spaces || [], ...projectSummary(state, project), workflowName:project.workflowName || '',workflowAnnouncementStatus:project.workflowAnnouncementStatus || '',clientTelegramId: project.clientTelegramId || '', id: project.id, name: project.name, clientName: project.clientName, location: project.location, startDate: project.startDate || '', telegramGroupChatId: project.telegramGroupChatId || '', telegramProjectId: project.telegramProjectId || '', telegramSetupPending: Boolean(project.telegramSetupPending), telegramMembers, internalOwnerMemberId: project.internalOwnerMemberId || '', internalOwner: owner?.name || '', phase: project.phase, status: project.status, recentTask: project.recentTask, nextMilestone: project.nextMilestone, blocker: project.blocker, members: project.members || [], createdAt: project.createdAt, completedAt: project.completedAt || null };
+  return { spaces:project.spaces || [], ...projectSummary(state, project), workflowName:project.workflowName || '',workflowAnnouncementStatus:project.workflowAnnouncementStatus || '',clientTelegramId: project.clientTelegramId || '', id: project.id, name: project.name, clientName: project.clientName, location: project.location, startDate: project.startDate || '', telegramGroupChatId: project.telegramGroupChatId || '', telegramProjectId: project.telegramProjectId || '', telegramSetupPending: Boolean(project.telegramSetupPending), noClient: Boolean(project.noClient), telegramMembers, internalOwnerMemberId: project.internalOwnerMemberId || '', internalOwner: owner?.name || '', phase: project.phase, status: project.status, recentTask: project.recentTask, nextMilestone: project.nextMilestone, blocker: project.blocker, members: project.members || [], createdAt: project.createdAt, completedAt: project.completedAt || null };
 }
 function bindTelegramStaff(project, member) {
   if (!isStaff(member.assignedRole)) {
@@ -589,16 +589,19 @@ async function handleRequest(req, res) {
       if (existingProject && !existingProject.telegramSetupPending) return json(res, 409, { error: 'This group already has a completed project setup.' });
       const client = group.members.find((member) => member.membershipStatus === 'Active' && /\bclient\b/i.test(member.assignedRole));
       const active=group.members.filter((member)=>member.membershipStatus==='Active');
-      if (!client || !active.some(member=>hasRole(member.assignedRole,'Client')) || active.some((member)=>!member.assignedName || !member.assignedRole) || !active.some(member=>isStaff(member.assignedRole))) return json(res,409,{error:'Assign at least one client and one team member, and complete every active member profile.'});
-      const input = await body(req); const projectName = String(input.projectName || group.title).trim();
+      const input = await body(req);
+      // The founder ticked "Continue without a client"; it no longer applies once someone has the Client role.
+      const noClient = !client && input.withoutClient === true;
+      if ((!noClient && (!client || !active.some(member=>hasRole(member.assignedRole,'Client')))) || active.some((member)=>!member.assignedName || !member.assignedRole) || !active.some(member=>isStaff(member.assignedRole))) return json(res,409,{error:'Assign at least one client and one team member, and complete every active member profile.'});
+      const projectName = String(input.projectName || group.title).trim();
       const startDate = String(input.startDate || '').trim();
       if (!projectName || projectName.length > 120 || !validIsoDate(startDate) || !startDate) return json(res, 400, { error: 'Enter a project name and valid start date.' });
       if(active.some((member)=>isStaff(member.assignedRole) && state.employees.some((item)=>item.telegramUserId===member.telegramUserId && item.active===false))) return json(res,409,{error:'Open Employees and restore access for disabled team accounts before completing setup.'});
       let botProject;
-      try { botProject = await callBotBridge('/api/integrations/web/projects', { groupChatId: group.groupChatId, projectName, clientName: client.assignedName || client.telegramName, startDate }); }
+      try { botProject = await callBotBridge('/api/integrations/web/projects', { groupChatId: group.groupChatId, projectName, clientName: client ? client.assignedName || client.telegramName : '', withoutClient: noClient, startDate }); }
       catch (error) { return json(res, 502, { error: error.message }); }
       const project = existingProject || { id: `p_${randomBytes(8).toString('hex')}`, telegramGroupChatId: group.groupChatId, location: '', internalOwnerMemberId: '', recentTask: '', nextMilestone: '', blocker: '', members: [], createdAt: new Date().toISOString() };
-      Object.assign(project, { name: projectName, clientName: client.assignedName || client.telegramName, clientTelegramId: client.telegramUserId, clientTelegramIds:active.filter(member=>hasRole(member.assignedRole,'Client')).map(member=>member.telegramUserId), startDate, telegramProjectId: botProject.projectId, telegramSetupPending: false, phase: 'Setup', status: 'Setup' });
+      Object.assign(project, { name: projectName, clientName: client ? client.assignedName || client.telegramName : '', clientTelegramId: client?.telegramUserId || '', noClient, clientTelegramIds:active.filter(member=>hasRole(member.assignedRole,'Client')).map(member=>member.telegramUserId), startDate, telegramProjectId: botProject.projectId, telegramSetupPending: false, phase: 'Setup', status: 'Setup' });
       active.forEach(member=>bindTelegramStaff(project,member));
       if (!existingProject) state.projects.unshift(project);
       audit('project_created_from_telegram', project.id, { groupChatId: group.groupChatId, botProjectId: botProject.projectId }); await save();

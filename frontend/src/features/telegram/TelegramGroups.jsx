@@ -54,6 +54,7 @@ export function TelegramGroups({ projects = [], onProjectsChanged, project, embe
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
   const [memberId, setMemberId] = useState('');
+  const [withoutClient, setWithoutClient] = useState(false);
   const load = async () => {
     try {
       const data = await api('/api/founder/telegram-groups');
@@ -88,7 +89,12 @@ export function TelegramGroups({ projects = [], onProjectsChanged, project, embe
       memberValues(member, draftOf(member)).role,
   );
   const savedCount = activeMembers.filter(isMemberSaved).length;
-  const blocker = setupBlocker(activeMembers, draftOf);
+  const hasClient = activeMembers.some((member) => hasRole(member.assignedRole, 'Client'));
+  const blocker = setupBlocker(
+    activeMembers,
+    draftOf,
+    needsSetup ? withoutClient : Boolean(linkedProject?.noClient),
+  );
   const anySaving = savingAll || Object.values(cards).some((card) => card?.status === 'saving');
   const run = async (work, message) => {
     setBusy(true);
@@ -168,6 +174,7 @@ export function TelegramGroups({ projects = [], onProjectsChanged, project, embe
       return api(`/api/founder/telegram-groups/${group.groupChatId}/create-project`, 'POST', {
         projectName: projectName.trim() || group.title,
         startDate,
+        withoutClient: withoutClient && !hasClient,
       });
     }, 'Members saved. Choose the project type next.');
   const avatar = (
@@ -395,14 +402,10 @@ export function TelegramGroups({ projects = [], onProjectsChanged, project, embe
                 </span>
               </div>
             )}
-            {embedded && !needsSetup && blocker && (
+            {(embedded || needsSetup) && blocker && (
               <p role="status" className="text-sm text-warning">
-                To continue to the project type: {blocker}
-              </p>
-            )}
-            {group.discoveryWarning && (
-              <p role="status" className="text-sm text-warning">
-                {group.discoveryWarning}
+                {needsSetup ? 'You can’t finish setup yet: ' : 'To continue to the project type: '}
+                {blocker}
               </p>
             )}
             {activeMembers.length > 0 && (
@@ -460,10 +463,25 @@ export function TelegramGroups({ projects = [], onProjectsChanged, project, embe
                     Finish setup
                   </Button>
                 </div>
-                {blocker && (
-                  <p role="status" className="text-xs text-muted-foreground">
-                    {blocker}
-                  </p>
+                {(blocker || !hasClient) && (
+                  <div className="flex flex-wrap items-center gap-2">
+                    {blocker && (
+                      <p role="status" className="text-xs text-muted-foreground">
+                        {blocker}
+                      </p>
+                    )}
+                    {!hasClient && (
+                      <label className="ml-auto flex min-h-8 items-center gap-2 text-sm">
+                        <input
+                          type="checkbox"
+                          className="size-5 shrink-0 accent-primary"
+                          checked={withoutClient}
+                          onChange={(event) => setWithoutClient(event.target.checked)}
+                        />
+                        Continue without a client
+                      </label>
+                    )}
+                  </div>
                 )}
               </div>
             )}

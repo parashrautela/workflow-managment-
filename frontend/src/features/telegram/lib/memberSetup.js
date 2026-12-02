@@ -16,14 +16,15 @@ export function memberChanged(member, draft) {
 }
 
 // The one thing still stopping Finish setup, in plain words ('' when nothing is).
-export function setupBlocker(members, draftFor) {
+export function setupBlocker(members, draftFor, withoutClient = false) {
   const unsaved = members.filter((member) => !isMemberSaved(member)).length;
   if (unsaved) return `Save ${unsaved} more ${unsaved === 1 ? 'person' : 'people'} first.`;
   if (members.some((member) => memberChanged(member, draftFor(member))))
     return 'Save your changes first.';
-  if (members.length < 2) return 'A project needs at least two people: a client and a team member.';
-  if (!members.some((member) => hasRole(member.assignedRole, 'Client')))
-    return 'Give one person the Client role.';
+  if (!withoutClient && members.length < 2)
+    return 'A project needs at least two people: a client and a team member.';
+  if (!withoutClient && !members.some((member) => hasRole(member.assignedRole, 'Client')))
+    return 'No one has the Client role. Give someone the Client role, or tick “Continue without a client”.';
   if (!members.some((member) => isStaff(member.assignedRole)))
     return 'Give at least one person a team role, such as Supervisor or Designer.';
   return '';

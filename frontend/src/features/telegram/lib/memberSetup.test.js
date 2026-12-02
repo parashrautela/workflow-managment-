@@ -45,7 +45,9 @@ test('Finish setup names the one thing still missing, in order', () => {
     setupBlocker([person({ assignedName: 'Asha', assignedRole: 'Client, Designer' })], none),
     /at least two people/,
   );
-  assert.equal(setupBlocker([designer, designer], none), 'Give one person the Client role.');
+  assert.match(setupBlocker([designer, designer], none), /No one has the Client role/);
+  assert.equal(setupBlocker([designer], none, true), ''); // "Continue without a client" ticked
+  assert.match(setupBlocker([client], none, true), /team role/); // still needs a team member
   assert.match(setupBlocker([client, client], none), /team role/);
   assert.equal(setupBlocker([client, designer], none), '');
   const founder = person({ assignedName: 'Gousic', assignedRole: 'Founder' });
