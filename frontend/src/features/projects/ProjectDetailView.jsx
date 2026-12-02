@@ -426,9 +426,10 @@ export function ProjectDetailView({
 
   const roster = project.telegramMembers || [];
   const profilesReady =
-    roster.length >= 2 &&
+    (project.noClient ||
+      (roster.length >= 2 &&
+        roster.filter((member) => /\bclient\b/i.test(member.assignedRole)).length >= 1)) &&
     roster.every((member) => member.assignedName && member.assignedRole) &&
-    roster.filter((member) => /\bclient\b/i.test(member.assignedRole)).length >= 1 &&
     roster.some((member) => isStaff(member.assignedRole));
   if (
     !['Completed', 'Abandoned'].includes(project.status) &&
@@ -476,8 +477,8 @@ export function ProjectDetailView({
             </Button>
           </div>
           <p className="text-sm text-muted-foreground">
-            Members and client are ready. Choose the type of project to generate its tasks and
-            announce the start in the Telegram group.
+            {project.noClient ? 'Members are ready' : 'Members and client are ready'}. Choose the
+            type of project to generate its tasks and announce the start in the Telegram group.
           </p>
           <Button onClick={() => setTemplateModalOpen(true)}>Choose project type</Button>
         </div>

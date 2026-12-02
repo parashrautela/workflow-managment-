@@ -37,7 +37,7 @@ globalThis.fetch = async (url, options) => {
   const founderAccount=(n,employeeId)=>({id:`acct-${n}`,subject:`sub-${n}`,email:`${n}@gmail.com`,name:n,kind:'founder',status:'Approved',employeeId});
   await google.seed(path.join(root,'backend/data.json'),{employees:[{id:'emp-b',name:'Connected Founder',telegramUserId:'9001',telegramConnectedAt:'2026-11-01T00:00:00.000Z',active:true},{id:'emp-c',name:'Silent Founder',telegramUserId:'9002',active:true},{id:'emp-s',name:'Connected Staff',telegramUserId:'9003',telegramConnectedAt:'2026-11-01T00:00:00.000Z',active:true}],googleAccounts:[founderAccount('b','emp-b'),founderAccount('c','emp-c')]});
   const port = await freePort();
-  let starts=0,refreshSnapshot={groups:[]};const voiceCalls=[];
+  let starts=0,refreshSnapshot={groups:[]};const voiceCalls=[],startFlags=[];
   const bridge = http.createServer(async (req, res) => {
     assert.equal(req.headers.authorization, 'Bearer test-secret');
     let raw = ''; for await (const part of req) raw += part;
@@ -47,11 +47,11 @@ globalThis.fetch = async (url, options) => {
     else if(req.url.endsWith('/decisions/voice')) { voiceCalls.push(input);res.end(JSON.stringify({sent:1})); }
     else if(req.url.endsWith('/decisions/publish')) { assert.equal(input.response,'Approved');res.end(JSON.stringify({ok:true,result:{message_id:99}})); }
     else if(req.url.endsWith('/groups'))res.end(JSON.stringify(refreshSnapshot));
-    else if (req.url.endsWith('/group-members')) { assert.equal(input.groupChatId, '-456'); res.end(JSON.stringify({ ok: true, changed: true })); }
-    else if (req.url.endsWith('/projects')) { assert.equal(input.clientName, 'Asha Kumar'); res.end(JSON.stringify({ projectId: 'P999', projectName: input.projectName })); }
+    else if (req.url.endsWith('/group-members')) { assert.ok(['-456','-789'].includes(input.groupChatId)); res.end(JSON.stringify({ ok: true, changed: true })); }
+    else if (req.url.endsWith('/projects')) { assert.equal(input.clientName, input.withoutClient ? '' : 'Asha Kumar'); res.end(JSON.stringify({ projectId: input.withoutClient ? 'P998' : 'P999', projectName: input.projectName })); }
     else if(req.url.endsWith('/tasks/sync')) {res.end(JSON.stringify({tasks:input.updates.map(t=>({TaskID:t.taskId,TaskName:t.title,Status:t.status,Stage:t.stage,PlannedEnd:t.deadline}))}));}
     else if(req.url.endsWith('/workflows'))res.end(JSON.stringify({workflows:[{id:'RESTORATION-V1',name:'Restoration',stages:[]}]}));
-    else if(req.url.endsWith('/projects/start')){starts++;res.end(JSON.stringify({workflowId:'RESTORATION-V1',workflowName:'Restoration',announcementStatus:'Sent',tasks:[{TaskID:'P999-T001',TaskName:'Collect drawings',Stage:'Resources',Status:'Pending',PlannedStart:'2026-10-07',PlannedEnd:'2026-10-07'}]}));}
+    else if(req.url.endsWith('/projects/start')){starts++;startFlags.push(input.withoutClient);res.end(JSON.stringify({workflowId:'RESTORATION-V1',workflowName:'Restoration',announcementStatus:'Sent',tasks:[{TaskID:'P999-T001',TaskName:'Collect drawings',Stage:'Resources',Status:'Pending',PlannedStart:'2026-10-07',PlannedEnd:'2026-10-07'}]}));}
     else if(req.url.endsWith('/resources/content'))res.end(JSON.stringify({bytes:Buffer.from('FILE').toString('base64'),mimeType:'application/pdf'}));
     else { res.statusCode = 404; res.end('{}'); }
   });
@@ -169,6 +169,14 @@ globalThis.fetch = async (url, options) => {
     for (let i=0;i<20 && !voiceCalls.length;i++) await new Promise((resolve)=>setTimeout(resolve,100)); // the forward is not awaited by the request
     await new Promise((resolve)=>setTimeout(resolve,200));
     assert.deepEqual(voiceCalls,[{requestId:'REQ--777-20-question',groupChatId:'-777',telegramUserIds:['9001']}]);
+    // "Continue without a client": a group with only a team member can finish setup and start a plan.
+    assert.equal((await call('/api/integrations/telegram/groups/snapshot','POST',{groups:[{groupChatId:'-789',title:'No Client Site',status:'Available',members:[{telegramUserId:'125',telegramName:'Neha',membershipStatus:'Active',assignedName:'',assignedRole:''}]}]},bridgeHeaders)).status,200);
+    assert.equal((await call('/api/founder/telegram-groups/-789/members/125','POST',{name:'Neha',role:'Designer'},cookie)).status,200);
+    assert.equal((await call('/api/founder/telegram-groups/-789/create-project','POST',{projectName:'No Client Site',startDate:'2026-09-30'},cookie)).status,409);
+    const noClient=await call('/api/founder/telegram-groups/-789/create-project','POST',{projectName:'No Client Site',startDate:'2026-09-30',withoutClient:true},cookie);
+    assert.equal(noClient.status,201);assert.equal(noClient.data.project.noClient,true);assert.equal(noClient.data.project.clientName,'');
+    assert.equal((await call(`/api/founder/projects/${noClient.data.project.id}/workflow/start`,'POST',{workflowId:'RESTORATION-V1',startDate:'2026-10-07'},cookie)).status,200);
+    assert.equal(startFlags.at(-1),true);assert.equal(startFlags[0],false);
     // With the bot unreachable, Abandon says so in plain words and leaves the project open to retry.
     bridge.closeAllConnections();await new Promise((resolve) => bridge.close(resolve));
     const abandon=await call(`/api/founder/projects/${linkedId}/trash`,'POST',{},cookie);
