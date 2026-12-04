@@ -23406,14 +23406,14 @@ var __name$1 = (target, value) => __defProp$1(target, "name", {
 	value,
 	configurable: true
 });
-var NAME = "Toggle";
+var NAME$1 = "Toggle";
 var Toggle = /* @__PURE__ */ import_react.forwardRef(/* @__PURE__ */ __name$1(function Toggle2(props, forwardedRef) {
 	const { pressed: pressedProp, defaultPressed, onPressedChange, ...buttonProps } = props;
 	const [pressed, setPressed] = useControllableState({
 		prop: pressedProp,
 		onChange: onPressedChange,
 		defaultProp: defaultPressed ?? false,
-		caller: NAME
+		caller: NAME$1
 	});
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Primitive.button, {
 		type: "button",
@@ -28374,6 +28374,22 @@ function WorkspaceAccess({ children }) {
 			})]
 		})]
 	});
+}
+// frontend/src/lib/signedInFlag.js
+var NAME = "setx_in";
+var LIFETIME = {
+	founder: 28800,
+	employee: 604800
+};
+var flagDomain = (hostname) => /(^|\.)setx\.in$/i.test(hostname || "") ? ".setx.in" : null;
+var hasFlag = (doc, role) => new RegExp(`(?:^|;\\s*)${NAME}=${role}(?:;|$)`).test(doc.cookie || "");
+var attrs = (domain) => `Domain=${domain}; Path=/; SameSite=Lax; Secure`;
+function syncSignedInFlag(state, role, doc = globalThis.document, hostname = globalThis.location?.hostname) {
+	const domain = flagDomain(hostname);
+	if (!doc || !domain || !LIFETIME[role]) return;
+	const present = hasFlag(doc, role);
+	if (state === "signed-in" && !present) doc.cookie = `${NAME}=${role}; ${attrs(domain)}; Max-Age=${LIFETIME[role]}`;
+	else if (state === "signed-out" && present) doc.cookie = `${NAME}=; ${attrs(domain)}; Max-Age=0`;
 }
 // frontend/src/components/ui/sidebar.jsx
 function SidebarGroup({ className, ...props }) {
@@ -54747,6 +54763,11 @@ function FounderApp() {
 	const [trashConfirmOpen, setTrashConfirmOpen] = (0, import_react.useState)(false);
 	const [completeConfirmOpen, setCompleteConfirmOpen] = (0, import_react.useState)(false);
 	const [busy, setBusy] = (0, import_react.useState)(false);
+	const authRef = (0, import_react.useRef)(authState);
+	authRef.current = authState;
+	(0, import_react.useEffect)(() => {
+		syncSignedInFlag(authState, "founder");
+	}, [authState]);
 	const selectedProject = projects.find((p) => p.id === selectedProjectId) || null;
 	useDocumentTitle(founderPageTitle({
 		authState,
@@ -54802,8 +54823,10 @@ function FounderApp() {
 		loadProjects();
 		loadDecisionRequests();
 		const handleUnauthorized = () => {
+			const wasSignedIn = authRef.current === "signed-in";
+			authRef.current = "signed-out";
 			setAuthState("signed-out");
-			showNotice("Session expired. Please sign in again.", true);
+			if (wasSignedIn) showNotice("Session expired. Please sign in again.", true);
 		};
 		window.addEventListener("studio-iksha:unauthorized", handleUnauthorized);
 		return () => window.removeEventListener("studio-iksha:unauthorized", handleUnauthorized);
@@ -55885,6 +55908,9 @@ function EmployeeApp() {
 	const [loadingWorkspace, setLoadingWorkspace] = (0, import_react.useState)(false);
 	const [error, setError] = (0, import_react.useState)("");
 	const [revocationMessage, setRevocationMessage] = (0, import_react.useState)("");
+	(0, import_react.useEffect)(() => {
+		syncSignedInFlag(auth, "employee");
+	}, [auth]);
 	const load = async ({ background = false } = {}) => {
 		try {
 			const data = await request$1("/api/employee/me");
