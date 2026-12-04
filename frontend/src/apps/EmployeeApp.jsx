@@ -5,6 +5,7 @@ import { ProjectConversations } from '@/features/collaboration/ProjectConversati
 import { needsQueryAttention } from '@/features/queries/lib/queryStatus';
 import { WorkQueue } from '@/features/operations/WorkQueue';
 import { WorkspaceAccess, IkshaBrand } from '@/features/auth/WorkspaceAccess';
+import { syncSignedInFlag } from '../lib/signedInFlag';
 import { ProjectTimelineWorkspace as ProjectTimeline } from '@/features/timeline/ProjectTimelineWorkspace';
 import { ProjectFiles } from '@/features/projects/ProjectFiles';
 // frontend/src/EmployeeApp.jsx
@@ -101,6 +102,9 @@ export default function EmployeeApp() {
   const [loadingWorkspace, setLoadingWorkspace] = useState(false);
   const [error, setError] = useState('');
   const [revocationMessage, setRevocationMessage] = useState('');
+
+  // Lets the landing page on setx.in send signed-in people straight here.
+  useEffect(() => { syncSignedInFlag(auth, 'employee'); }, [auth]);
 
   const load = async ({ background = false } = {}) => {
     try {

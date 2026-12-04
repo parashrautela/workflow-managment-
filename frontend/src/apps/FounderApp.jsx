@@ -16,6 +16,7 @@ import {
 } from '@/lib/navigation';
 import { founderPageTitle, useDocumentTitle } from '@/lib/pageTitle';
 import { IkshaBrand, WorkspaceAccess } from '@/features/auth/WorkspaceAccess';
+import { syncSignedInFlag } from '../lib/signedInFlag';
 import {
   AlertTriangle,
   ArrowLeft,
@@ -155,6 +156,9 @@ export default function FounderApp() {
   const [trashConfirmOpen, setTrashConfirmOpen] = useState(false);
   const [completeConfirmOpen, setCompleteConfirmOpen] = useState(false);
   const [busy, setBusy] = useState(false);
+
+  // Lets the landing page on setx.in send signed-in people straight here.
+  useEffect(() => { syncSignedInFlag(authState, 'founder'); }, [authState]);
 
   const selectedProject = projects.find((p) => p.id === selectedProjectId) || null;
   useDocumentTitle(
