@@ -54763,6 +54763,8 @@ function FounderApp() {
 	const [trashConfirmOpen, setTrashConfirmOpen] = (0, import_react.useState)(false);
 	const [completeConfirmOpen, setCompleteConfirmOpen] = (0, import_react.useState)(false);
 	const [busy, setBusy] = (0, import_react.useState)(false);
+	const authRef = (0, import_react.useRef)(authState);
+	authRef.current = authState;
 	(0, import_react.useEffect)(() => {
 		syncSignedInFlag(authState, "founder");
 	}, [authState]);
@@ -54821,8 +54823,10 @@ function FounderApp() {
 		loadProjects();
 		loadDecisionRequests();
 		const handleUnauthorized = () => {
+			const wasSignedIn = authRef.current === "signed-in";
+			authRef.current = "signed-out";
 			setAuthState("signed-out");
-			showNotice("Session expired. Please sign in again.", true);
+			if (wasSignedIn) showNotice("Session expired. Please sign in again.", true);
 		};
 		window.addEventListener("studio-iksha:unauthorized", handleUnauthorized);
 		return () => window.removeEventListener("studio-iksha:unauthorized", handleUnauthorized);

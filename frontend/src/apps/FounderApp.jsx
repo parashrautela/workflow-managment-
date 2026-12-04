@@ -157,6 +157,9 @@ export default function FounderApp() {
   const [completeConfirmOpen, setCompleteConfirmOpen] = useState(false);
   const [busy, setBusy] = useState(false);
 
+  const authRef = useRef(authState);
+  authRef.current = authState;
+
   // Lets the landing page on setx.in send signed-in people straight here.
   useEffect(() => { syncSignedInFlag(authState, 'founder'); }, [authState]);
 
@@ -240,8 +243,12 @@ export default function FounderApp() {
     loadDecisionRequests();
 
     const handleUnauthorized = () => {
+      // Only someone who was signed in can have an expired session. A first visit gets two parallel 401s
+      // on load; neither should say "expired". Flip the ref now so parallel 401s toast at most once.
+      const wasSignedIn = authRef.current === 'signed-in';
+      authRef.current = 'signed-out';
       setAuthState('signed-out');
-      showNotice('Session expired. Please sign in again.', true);
+      if (wasSignedIn) showNotice('Session expired. Please sign in again.', true);
     };
     window.addEventListener('studio-iksha:unauthorized', handleUnauthorized);
     return () => window.removeEventListener('studio-iksha:unauthorized', handleUnauthorized);
