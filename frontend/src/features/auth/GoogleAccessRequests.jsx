@@ -74,9 +74,14 @@ export function GoogleAccessRequests({ employees, projects, onChanged }) {
   const founders = accounts.filter(
     (account) => account.kind === 'founder' && account.status === 'Approved',
   );
-  const requests = accounts.filter(
-    (account) => account.kind === 'employee' && account.status !== 'Approved',
-  );
+  // People waiting come first, newest on top; past rejections sit below them.
+  const requests = accounts
+    .filter((account) => account.kind === 'employee' && account.status !== 'Approved')
+    .sort(
+      (a, b) =>
+        (b.status === 'Pending') - (a.status === 'Pending') ||
+        String(b.requestedAt || '').localeCompare(String(a.requestedAt || '')),
+    );
   return (
     <section className="space-y-4 card-box bg-card">
       <div className="flex flex-wrap items-center justify-between gap-2">

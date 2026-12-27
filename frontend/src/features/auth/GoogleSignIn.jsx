@@ -29,6 +29,8 @@ export function GoogleSignIn({ mode = 'login', onComplete }) {
   complete.current = onComplete;
   useEffect(() => {
     let cancelled = false;
+    // The server forgets a sign-in after 10 minutes; renew it so a page left open still works.
+    const renew = setTimeout(() => setAttempt((value) => value + 1), 9 * 60 * 1000);
     (async () => {
       const config = await request('/api/auth/google/config');
       if (cancelled) return;
@@ -48,7 +50,6 @@ export function GoogleSignIn({ mode = 'login', onComplete }) {
         auto_select: false,
         ux_mode: 'popup',
         callback: async (response) => {
-          if (cancelled) return;
           setBusy(true);
           setError('');
           try {
@@ -84,6 +85,7 @@ export function GoogleSignIn({ mode = 'login', onComplete }) {
     });
     return () => {
       cancelled = true;
+      clearTimeout(renew);
     };
   }, [mode, attempt]);
   if (!enabled && !error) return null;

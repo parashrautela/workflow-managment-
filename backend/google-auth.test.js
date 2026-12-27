@@ -48,6 +48,14 @@ test('nonce is browser-bound, expires and cannot be replayed after a successful 
  const expired=await h.challenge();h.state.googleChallenges[0].expiresAt=1;
  assert.equal((await h.call('/api/auth/google/sign-in',{credential:'verified',nonce:expired.nonce},{cookie:expired.cookie})).status,401);
 });
+test('two sign-in tabs in one browser both work, and each nonce is still single-use',async()=>{
+ const h=fixture(),first=await h.challenge(),second=await h.challenge({cookie:first.cookie});
+ const signIn=(flow,cookie=second.cookie)=>h.call('/api/auth/google/sign-in',{credential:'verified',nonce:flow.nonce},{cookie});
+ assert.equal((await signIn(first)).data.status,'Pending');assert.equal((await signIn(first)).status,401);
+ assert.equal((await signIn(second)).status,200);
+ const other=await h.challenge();assert.equal((await signIn(other)).status,401,'another browser’s nonce is refused');
+ assert.notEqual((await h.challenge({cookie:'iksha_google=made-up'})).cookie,'iksha_google=made-up','an unknown id is never adopted');
+});
 test('only a founder can approve Google access, preserving existing profiles and selected project scope',async()=>{
  const h=fixture();await h.signIn();const id=h.state.googleAccounts[0].id,path=`/api/founder/google/accounts/${id}/decision`;
  h.state.employees.push({id:'existing',name:'Existing person',email:'person@example.com',active:true});
@@ -64,7 +72,7 @@ test('rejection and disabled staff profiles prevent Google access and revoke Goo
  await h.signIn();assert.equal(h.state.employeeSessions.length,1);
  h.state.employees[0].active=false;assert.equal((await h.signIn()).status,403);
  await h.call(path,{status:'Rejected'},{founder:true});assert.equal(h.state.employeeSessions.length,0);
- const denied=await h.signIn();assert.equal(denied.data.status,'Rejected');assert.equal(denied.data.redirect,'');
+ const again=await h.signIn();assert.equal(again.data.status,'Pending','signing in after a rejection asks the founder again');assert.equal(again.data.redirect,'');assert.equal(h.state.employeeSessions.length,0);assert.equal(h.state.googleAccounts.length,1);
 });
 test('email invitations claim only verified authoritative Google identities and keep employee IDs and project grants',async()=>{
  const h=fixture();h.state.employees.push({id:'staff',name:'Person',email:'person@example.com',active:true});

@@ -27715,6 +27715,7 @@ function GoogleSignIn({ mode = "login", onComplete }) {
 	complete.current = onComplete;
 	(0, import_react.useEffect)(() => {
 		let cancelled = false;
+		const renew = setTimeout(() => setAttempt((value) => value + 1), 54e4);
 		(async () => {
 			const config = await request$1("/api/auth/google/config");
 			if (cancelled) return;
@@ -27734,7 +27735,6 @@ function GoogleSignIn({ mode = "login", onComplete }) {
 				auto_select: false,
 				ux_mode: "popup",
 				callback: async (response) => {
-					if (cancelled) return;
 					setBusy(true);
 					setError("");
 					try {
@@ -27773,6 +27773,7 @@ function GoogleSignIn({ mode = "login", onComplete }) {
 		});
 		return () => {
 			cancelled = true;
+			clearTimeout(renew);
 		};
 	}, [mode, attempt]);
 	if (!enabled && !error) return null;
@@ -28506,7 +28507,7 @@ function GoogleAccessRequests({ employees, projects, onChanged }) {
 		}
 	};
 	const founders = accounts.filter((account) => account.kind === "founder" && account.status === "Approved");
-	const requests = accounts.filter((account) => account.kind === "employee" && account.status !== "Approved");
+	const requests = accounts.filter((account) => account.kind === "employee" && account.status !== "Approved").sort((a, b) => (b.status === "Pending") - (a.status === "Pending") || String(b.requestedAt || "").localeCompare(String(a.requestedAt || "")));
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("section", {
 		className: "space-y-4 card-box bg-card",
 		children: [
