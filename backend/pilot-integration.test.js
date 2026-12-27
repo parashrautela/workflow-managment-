@@ -235,7 +235,7 @@ test('founders pre-approve Google email, preserve profile history and revoke the
   const edited=await call(`/api/founder/employees/${id}`,'PATCH',{name:'Ravi Kumar',designation:'Senior designer',email:'new-ravi@gmail.com'});
   assert.equal(edited.status,200);
   assert.equal((await f.call('/api/employee/me','GET',undefined,signed.cookie)).status,401);
-  assert.equal((await f.signIn({sub:'ravi-google',email:'ravi@gmail.com',name:'Ravi'})).data.status,'Rejected');
+  assert.equal((await f.signIn({sub:'ravi-google',email:'ravi@gmail.com',name:'Ravi'})).data.status,'Pending','the old account gets no access, only a new request');
   const replacement=await f.signIn({sub:'ravi-new-google',email:'new-ravi@gmail.com',name:'Ravi'});
   assert.equal((await f.call('/api/employee/me','GET',undefined,replacement.cookie)).data.employee.id,id);
   const workspace=(await call(`/api/founder/projects/${p}/workspace`)).data;

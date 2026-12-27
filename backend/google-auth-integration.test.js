@@ -71,7 +71,7 @@ test('Google admission, linking, founder sign-in and sessions work over HTTP wit
  assert.equal((await call('/api/employee/login','POST',{employeeId:existing.id,password:'test-staff-password'})).status,410,'password sign-in has been removed');
  assert.equal((await call(review,'POST',{status:'Rejected'},ownerCookie)).status,200);
  assert.equal((await call('/api/employee/me','GET',undefined,staffCookie)).status,401,'rejecting access revokes Google sessions');
- assert.equal((await signIn()).data.status,'Rejected');
+ assert.equal((await signIn()).data.status,'Pending','a rejected person can ask again');
  await signIn({sub:'person-2',email:'second@example.com'});
  accounts=(await call('/api/founder/google/accounts','GET',undefined,ownerCookie)).data.accounts;
  const second=accounts.find(account=>account.email==='second@example.com');

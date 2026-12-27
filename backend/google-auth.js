@@ -143,14 +143,16 @@ export function createGoogleAuthRoutes({ getState, founder, body, json, save, au
       const mode = input.mode || 'login';
       if (!['login', 'link-founder'].includes(mode)) fail('Choose a valid sign-in action.');
       if (mode !== 'login') fail('Add founders by email from Team access.', 410);
-      state.googleChallenges = state.googleChallenges.filter(row => row.expiresAt > now && !equal(row.idHash, hash(cookieValue(req))));
+      state.googleChallenges = state.googleChallenges.filter(row => row.expiresAt > now);
       if (state.googleChallenges.length >= 1000) fail('Sign-in is busy. Try again shortly.', 429);
-      const id = token(), nonce = token();
+      // Tabs share one cookie, so a second sign-in tab keeps the browser's id instead of breaking the first tab.
+      const current = cookieValue(req), nonce = token();
+      const id = state.googleChallenges.some(row => equal(row.idHash, hash(current))) ? current : token();
       state.googleChallenges.push({ idHash: hash(id), nonceHash: hash(nonce), mode, expiresAt: now + 10 * 60 * 1000 });
       await save(); json(res, 200, { nonce }, { 'set-cookie': cookie('iksha_google', id, 600) }); return true;
     }
-    const challenge = state.googleChallenges.find(row => equal(row.idHash, hash(cookieValue(req))) && row.expiresAt > now);
-    if (!challenge || typeof input.nonce !== 'string' || !equal(challenge.nonceHash, hash(input.nonce))) fail('This sign-in expired. Refresh and try again.', 401);
+    const challenge = typeof input.nonce === 'string' && state.googleChallenges.find(row => equal(row.idHash, hash(cookieValue(req))) && equal(row.nonceHash, hash(input.nonce)) && row.expiresAt > now);
+    if (!challenge) fail('This sign-in expired. Refresh and try again.', 401);
     state.googleChallenges = state.googleChallenges.filter(row => row !== challenge);
     await save();
     const identity = await verify(input.credential, { clientId, nonce: input.nonce });
@@ -164,6 +166,8 @@ export function createGoogleAuthRoutes({ getState, founder, body, json, save, au
         state.googleAccounts.push(account); audit('google_access_requested', '', { accountId: account.id });
       }
     }
+    // Signing in again after a rejection asks the founder again; it grants nothing by itself.
+    if (account.status === 'Rejected') { Object.assign(account, { status: 'Pending', requestedAt: at }); audit('google_access_requested', '', { accountId: account.id }); }
     Object.assign(account, identity, { lastSignInAt: at });
     state.googleChallenges = state.googleChallenges.filter(row => row !== challenge);
     for (const [key, name] of [['founderSessions', 'iksha_founder'], ['employeeSessions', 'iksha_employee']]) state[key] = state[key].filter(row => !equal(row.idHash, hash(readCookie(req, name))));
@@ -179,7 +183,7 @@ export function createGoogleAuthRoutes({ getState, founder, body, json, save, au
       const id = token(); state.employeeSessions = state.employeeSessions.filter(row => row.expiresAt > now);
       state.employeeSessions.push({ idHash: hash(id), employeeId: employee.id, googleAccountId: account.id, expiresAt: now + 7 * 24 * 60 * 60 * 1000 });
       headers['set-cookie'] = [...headers['set-cookie'], cookie('iksha_employee', id, 604800)]; redirect = '/employee';
-    } else message = account.status === 'Rejected' ? 'Your access request was declined. Contact the founder.' : 'Your request is with the founder. Sign in again after they approve your account.';
+    } else message = 'Your request is with the founder. Sign in again after they approve your account.';
     await save(); json(res, 200, { status: account.status, kind: account.kind, redirect, message }, headers); return true;
   };
 }
