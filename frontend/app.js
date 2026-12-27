@@ -11654,7 +11654,7 @@ function createLucideIcon(iconDataOrName, iconNode = [], aliases = []) {
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$66 = {
+var __iconData$67 = {
 	name: "arrow-left",
 	size: 24,
 	node: [["path", {
@@ -11665,8 +11665,8 @@ var __iconData$66 = {
 		key: "x3x0zl"
 	}]]
 };
-__iconData$66.node;
-var ArrowLeft = createLucideIcon(__iconData$66);
+__iconData$67.node;
+var ArrowLeft = createLucideIcon(__iconData$67);
 // ../Global iska /node_modules/lucide-react/dist/esm/icons/arrow-right.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
@@ -11674,7 +11674,7 @@ var ArrowLeft = createLucideIcon(__iconData$66);
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$65 = {
+var __iconData$66 = {
 	name: "arrow-right",
 	size: 24,
 	node: [["path", {
@@ -11685,8 +11685,8 @@ var __iconData$65 = {
 		key: "xquz4c"
 	}]]
 };
-__iconData$65.node;
-var ArrowRight = createLucideIcon(__iconData$65);
+__iconData$66.node;
+var ArrowRight = createLucideIcon(__iconData$66);
 // ../Global iska /node_modules/lucide-react/dist/esm/icons/arrow-up-right.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
@@ -11694,7 +11694,7 @@ var ArrowRight = createLucideIcon(__iconData$65);
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$64 = {
+var __iconData$65 = {
 	name: "arrow-up-right",
 	size: 24,
 	node: [["path", {
@@ -11705,8 +11705,8 @@ var __iconData$64 = {
 		key: "1vkiza"
 	}]]
 };
-__iconData$64.node;
-var ArrowUpRight = createLucideIcon(__iconData$64);
+__iconData$65.node;
+var ArrowUpRight = createLucideIcon(__iconData$65);
 // ../Global iska /node_modules/lucide-react/dist/esm/icons/arrow-up.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
@@ -11714,7 +11714,7 @@ var ArrowUpRight = createLucideIcon(__iconData$64);
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$63 = {
+var __iconData$64 = {
 	name: "arrow-up",
 	size: 24,
 	node: [["path", {
@@ -11725,8 +11725,8 @@ var __iconData$63 = {
 		key: "x0mq9r"
 	}]]
 };
-__iconData$63.node;
-var ArrowUp = createLucideIcon(__iconData$63);
+__iconData$64.node;
+var ArrowUp = createLucideIcon(__iconData$64);
 // ../Global iska /node_modules/lucide-react/dist/esm/icons/building-complex.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
@@ -11734,7 +11734,7 @@ var ArrowUp = createLucideIcon(__iconData$63);
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$62 = {
+var __iconData$63 = {
 	name: "building-complex",
 	size: 24,
 	node: [
@@ -11761,8 +11761,8 @@ var __iconData$62 = {
 	],
 	aliases: ["building-2"]
 };
-__iconData$62.node;
-var BuildingComplex = createLucideIcon(__iconData$62);
+__iconData$63.node;
+var BuildingComplex = createLucideIcon(__iconData$63);
 // ../Global iska /node_modules/lucide-react/dist/esm/icons/calendar-days.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
@@ -11770,7 +11770,7 @@ var BuildingComplex = createLucideIcon(__iconData$62);
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$61 = {
+var __iconData$62 = {
 	name: "calendar-days",
 	size: 24,
 	node: [
@@ -11820,8 +11820,8 @@ var __iconData$61 = {
 		}]
 	]
 };
-__iconData$61.node;
-var CalendarDays = createLucideIcon(__iconData$61);
+__iconData$62.node;
+var CalendarDays = createLucideIcon(__iconData$62);
 // ../Global iska /node_modules/lucide-react/dist/esm/icons/calendar.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
@@ -11829,7 +11829,7 @@ var CalendarDays = createLucideIcon(__iconData$61);
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$60 = {
+var __iconData$61 = {
 	name: "calendar",
 	size: 24,
 	node: [
@@ -11855,8 +11855,8 @@ var __iconData$60 = {
 		}]
 	]
 };
-__iconData$60.node;
-var Calendar = createLucideIcon(__iconData$60);
+__iconData$61.node;
+var Calendar = createLucideIcon(__iconData$61);
 // ../Global iska /node_modules/lucide-react/dist/esm/icons/check.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
@@ -11864,7 +11864,7 @@ var Calendar = createLucideIcon(__iconData$60);
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$59 = {
+var __iconData$60 = {
 	name: "check",
 	size: 24,
 	node: [["path", {
@@ -11872,8 +11872,8 @@ var __iconData$59 = {
 		key: "1gmf2c"
 	}]]
 };
-__iconData$59.node;
-var Check = createLucideIcon(__iconData$59);
+__iconData$60.node;
+var Check = createLucideIcon(__iconData$60);
 // ../Global iska /node_modules/lucide-react/dist/esm/icons/chevron-down.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
@@ -11881,7 +11881,7 @@ var Check = createLucideIcon(__iconData$59);
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$58 = {
+var __iconData$59 = {
 	name: "chevron-down",
 	size: 24,
 	node: [["path", {
@@ -11889,8 +11889,8 @@ var __iconData$58 = {
 		key: "qrunsl"
 	}]]
 };
-__iconData$58.node;
-var ChevronDown = createLucideIcon(__iconData$58);
+__iconData$59.node;
+var ChevronDown = createLucideIcon(__iconData$59);
 // ../Global iska /node_modules/lucide-react/dist/esm/icons/chevron-right.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
@@ -11898,7 +11898,7 @@ var ChevronDown = createLucideIcon(__iconData$58);
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$57 = {
+var __iconData$58 = {
 	name: "chevron-right",
 	size: 24,
 	node: [["path", {
@@ -11906,8 +11906,8 @@ var __iconData$57 = {
 		key: "mthhwq"
 	}]]
 };
-__iconData$57.node;
-var ChevronRight = createLucideIcon(__iconData$57);
+__iconData$58.node;
+var ChevronRight = createLucideIcon(__iconData$58);
 // ../Global iska /node_modules/lucide-react/dist/esm/icons/chevron-up.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
@@ -11915,7 +11915,7 @@ var ChevronRight = createLucideIcon(__iconData$57);
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$56 = {
+var __iconData$57 = {
 	name: "chevron-up",
 	size: 24,
 	node: [["path", {
@@ -11923,8 +11923,8 @@ var __iconData$56 = {
 		key: "153udz"
 	}]]
 };
-__iconData$56.node;
-var ChevronUp = createLucideIcon(__iconData$56);
+__iconData$57.node;
+var ChevronUp = createLucideIcon(__iconData$57);
 // ../Global iska /node_modules/lucide-react/dist/esm/icons/circle-alert.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
@@ -11932,7 +11932,7 @@ var ChevronUp = createLucideIcon(__iconData$56);
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$55 = {
+var __iconData$56 = {
 	name: "circle-alert",
 	size: 24,
 	node: [
@@ -11959,8 +11959,8 @@ var __iconData$55 = {
 	],
 	aliases: ["alert-circle"]
 };
-__iconData$55.node;
-var CircleAlert = createLucideIcon(__iconData$55);
+__iconData$56.node;
+var CircleAlert = createLucideIcon(__iconData$56);
 // ../Global iska /node_modules/lucide-react/dist/esm/icons/circle-check.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
@@ -11968,7 +11968,7 @@ var CircleAlert = createLucideIcon(__iconData$55);
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$54 = {
+var __iconData$55 = {
 	name: "circle-check",
 	size: 24,
 	node: [["circle", {
@@ -11982,8 +11982,8 @@ var __iconData$54 = {
 	}]],
 	aliases: ["check-circle-2"]
 };
-__iconData$54.node;
-var CircleCheck = createLucideIcon(__iconData$54);
+__iconData$55.node;
+var CircleCheck = createLucideIcon(__iconData$55);
 // ../Global iska /node_modules/lucide-react/dist/esm/icons/circle-pause.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
@@ -11991,7 +11991,7 @@ var CircleCheck = createLucideIcon(__iconData$54);
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$53 = {
+var __iconData$54 = {
 	name: "circle-pause",
 	size: 24,
 	node: [
@@ -12018,8 +12018,8 @@ var __iconData$53 = {
 	],
 	aliases: ["pause-circle"]
 };
-__iconData$53.node;
-var CirclePause = createLucideIcon(__iconData$53);
+__iconData$54.node;
+var CirclePause = createLucideIcon(__iconData$54);
 // ../Global iska /node_modules/lucide-react/dist/esm/icons/circle-question-mark.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
@@ -12027,7 +12027,7 @@ var CirclePause = createLucideIcon(__iconData$53);
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$52 = {
+var __iconData$53 = {
 	name: "circle-question-mark",
 	size: 24,
 	node: [
@@ -12048,8 +12048,8 @@ var __iconData$52 = {
 	],
 	aliases: ["help-circle", "circle-help"]
 };
-__iconData$52.node;
-var CircleQuestionMark = createLucideIcon(__iconData$52);
+__iconData$53.node;
+var CircleQuestionMark = createLucideIcon(__iconData$53);
 // ../Global iska /node_modules/lucide-react/dist/esm/icons/circle-x.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
@@ -12057,7 +12057,7 @@ var CircleQuestionMark = createLucideIcon(__iconData$52);
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$51 = {
+var __iconData$52 = {
 	name: "circle-x",
 	size: 24,
 	node: [
@@ -12078,8 +12078,8 @@ var __iconData$51 = {
 	],
 	aliases: ["x-circle"]
 };
-__iconData$51.node;
-var CircleX = createLucideIcon(__iconData$51);
+__iconData$52.node;
+var CircleX = createLucideIcon(__iconData$52);
 // ../Global iska /node_modules/lucide-react/dist/esm/icons/circle.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
@@ -12087,7 +12087,7 @@ var CircleX = createLucideIcon(__iconData$51);
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$50 = {
+var __iconData$51 = {
 	name: "circle",
 	size: 24,
 	node: [["circle", {
@@ -12097,8 +12097,8 @@ var __iconData$50 = {
 		key: "1mglay"
 	}]]
 };
-__iconData$50.node;
-var Circle = createLucideIcon(__iconData$50);
+__iconData$51.node;
+var Circle = createLucideIcon(__iconData$51);
 // ../Global iska /node_modules/lucide-react/dist/esm/icons/clock-3.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
@@ -12106,7 +12106,7 @@ var Circle = createLucideIcon(__iconData$50);
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$49 = {
+var __iconData$50 = {
 	name: "clock-3",
 	size: 24,
 	node: [["circle", {
@@ -12119,8 +12119,8 @@ var __iconData$49 = {
 		key: "135r8i"
 	}]]
 };
-__iconData$49.node;
-var Clock3 = createLucideIcon(__iconData$49);
+__iconData$50.node;
+var Clock3 = createLucideIcon(__iconData$50);
 // ../Global iska /node_modules/lucide-react/dist/esm/icons/clock.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
@@ -12128,7 +12128,7 @@ var Clock3 = createLucideIcon(__iconData$49);
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$48 = {
+var __iconData$49 = {
 	name: "clock",
 	size: 24,
 	node: [["circle", {
@@ -12141,8 +12141,8 @@ var __iconData$48 = {
 		key: "mmk7yg"
 	}]]
 };
-__iconData$48.node;
-var Clock = createLucideIcon(__iconData$48);
+__iconData$49.node;
+var Clock = createLucideIcon(__iconData$49);
 // ../Global iska /node_modules/lucide-react/dist/esm/icons/copy.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
@@ -12150,7 +12150,7 @@ var Clock = createLucideIcon(__iconData$48);
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$47 = {
+var __iconData$48 = {
 	name: "copy",
 	size: 24,
 	node: [["rect", {
@@ -12166,8 +12166,8 @@ var __iconData$47 = {
 		key: "zix9uf"
 	}]]
 };
-__iconData$47.node;
-var Copy = createLucideIcon(__iconData$47);
+__iconData$48.node;
+var Copy = createLucideIcon(__iconData$48);
 // ../Global iska /node_modules/lucide-react/dist/esm/icons/ellipsis-vertical.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
@@ -12175,7 +12175,7 @@ var Copy = createLucideIcon(__iconData$47);
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
-var __iconData$46 = {
+var __iconData$47 = {
 	name: "ellipsis-vertical",
 	size: 24,
 	node: [
@@ -12200,8 +12200,42 @@ var __iconData$46 = {
 	],
 	aliases: ["more-vertical"]
 };
+__iconData$47.node;
+var EllipsisVertical = createLucideIcon(__iconData$47);
+// ../Global iska /node_modules/lucide-react/dist/esm/icons/ellipsis.mjs
+/**
+* @license lucide-react v1.48.0 - ISC
+*
+* This source code is licensed under the ISC license.
+* See the LICENSE file in the root directory of this source tree.
+*/
+var __iconData$46 = {
+	name: "ellipsis",
+	size: 24,
+	node: [
+		["circle", {
+			cx: "12",
+			cy: "12",
+			r: "1",
+			key: "41hilf"
+		}],
+		["circle", {
+			cx: "19",
+			cy: "12",
+			r: "1",
+			key: "1wjl8i"
+		}],
+		["circle", {
+			cx: "5",
+			cy: "12",
+			r: "1",
+			key: "1pcz8c"
+		}]
+	],
+	aliases: ["more-horizontal"]
+};
 __iconData$46.node;
-var EllipsisVertical = createLucideIcon(__iconData$46);
+var Ellipsis = createLucideIcon(__iconData$46);
 // ../Global iska /node_modules/lucide-react/dist/esm/icons/external-link.mjs
 /**
 * @license lucide-react v1.48.0 - ISC
@@ -27025,6 +27059,16 @@ var key = (role) => {
 var hasRole = (value, role) => rolesOf(value).some((item) => key(item) === key(role));
 var matchesRole = (value, role) => hasRole(value, role) || key(role) === "designheadadmin" && (hasRole(value, "Founder") || hasRole(value, "Design Head") || hasRole(value, "Admin"));
 var isStaff = (value) => rolesOf(value).some((role) => !hasRole(role, "Client"));
+// frontend/src/features/people/lib/roles.js
+var employeeRoles = [
+	"Designer",
+	"Site supervisor",
+	"Project admin",
+	"Site team",
+	"Contractor",
+	"Trade worker",
+	"Other"
+];
 // frontend/src/features/projects/LocationProjectPicker.jsx
 function LocationProjectPicker({ projects, selected, onChange }) {
 	const groups = /* @__PURE__ */ new Map();
@@ -28450,17 +28494,34 @@ function Separator({ className, orientation = "horizontal", decorative = true, .
 		...props
 	});
 }
+// frontend/src/features/auth/lib/accessRequests.js
+var newestFirst = (field) => (a, b) => String(b[field] || "").localeCompare(String(a[field] || ""));
+function groupRequests(accounts) {
+	const people = accounts.filter((account) => account.kind === "employee" && account.claimed);
+	return {
+		waiting: people.filter((a) => a.status === "Pending").sort(newestFirst("requestedAt")),
+		declined: people.filter((a) => a.status === "Rejected").sort(newestFirst("reviewedAt"))
+	};
+}
+var matchingProfile = (account, employees) => employees.find((employee) => employee.active !== false && employee.email?.toLowerCase() === account.email.toLowerCase());
+function askedLabel(value, now) {
+	const when = formatRelative(value, now);
+	if (!when) return "";
+	if (when === "Now") return "asked just now";
+	if (when === "Yesterday") return "asked yesterday";
+	return /^\d+[mhd]$/.test(when) ? `asked ${when} ago` : `asked ${when}`;
+}
 // frontend/src/features/auth/GoogleAccessRequests.jsx
 function GoogleAccessRequests({ employees, projects, onChanged }) {
-	const [accounts, setAccounts] = (0, import_react.useState)([]), [currentId, setCurrentId] = (0, import_react.useState)(""), [error, setError] = (0, import_react.useState)(""), [busy, setBusy] = (0, import_react.useState)(false), [confirm, setConfirm] = (0, import_react.useState)(null);
+	const [loaded, setLoaded] = (0, import_react.useState)(null), [loadError, setLoadError] = (0, import_react.useState)(""), [openId, setOpenId] = (0, import_react.useState)(""), [currentId, setCurrentId] = (0, import_react.useState)(""), [error, setError] = (0, import_react.useState)(""), [busy, setBusy] = (0, import_react.useState)(false), [confirm, setConfirm] = (0, import_react.useState)(null);
 	const load = async () => {
 		try {
 			const data = await request$1("/api/founder/google/accounts");
-			setAccounts(data.accounts);
+			setLoaded(data.accounts);
 			setCurrentId(data.currentAccountId);
-			setError("");
+			setLoadError("");
 		} catch (problem) {
-			setError(problem.message);
+			setLoadError(problem.message);
 		}
 	};
 	(0, import_react.useEffect)(() => {
@@ -28506,24 +28567,60 @@ function GoogleAccessRequests({ employees, projects, onChanged }) {
 			setBusy(false);
 		}
 	};
+	const accounts = loaded || [];
 	const founders = accounts.filter((account) => account.kind === "founder" && account.status === "Approved");
-	const requests = accounts.filter((account) => account.kind === "employee" && account.status !== "Approved").sort((a, b) => (b.status === "Pending") - (a.status === "Pending") || String(b.requestedAt || "").localeCompare(String(a.requestedAt || "")));
+	const { waiting, declined } = groupRequests(accounts);
+	const renderRequest = (account) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)(AccessRequest, {
+		account,
+		employees,
+		projects,
+		open: openId === account.id,
+		onToggle: () => setOpenId(openId === account.id ? "" : account.id),
+		onChanged: changed,
+		onFounder: () => setConfirm({
+			account,
+			action: "grant"
+		})
+	}, account.id);
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("section", {
 		className: "space-y-4 card-box bg-card",
 		children: [
 			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 				className: "flex flex-wrap items-center justify-between gap-2",
-				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", { children: "Google sign-in & team access" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("h2", { children: ["Waiting for access", loaded ? ` · ${waiting.length}` : ""] }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 					className: "text-xs text-muted-foreground",
-					children: "Founders have equal control. Employees see only their assigned projects."
-				})] }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
-					variant: "outline",
-					size: "sm",
-					onClick: load,
-					children: "Refresh requests"
+					children: "People who signed in with Google and need your approval."
+				})] }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(RefreshButton, { onRefresh: load })]
+			}),
+			loadError && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+				role: "alert",
+				className: "card-box border-destructive/30 text-sm",
+				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+					className: "font-medium text-destructive",
+					children: loaded ? "Could not refresh this list" : "Could not load access requests"
+				}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+					className: "text-muted-foreground",
+					children: loaded ? "You are seeing an earlier version. Someone new may be waiting." : "Someone may be waiting. Use Refresh to try again."
 				})]
 			}),
-			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("details", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("summary", { children: ["Founders · ", founders.length] }), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+			!loaded && !loadError && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+				role: "status",
+				"aria-label": "Loading access requests",
+				className: "space-y-2",
+				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Skeleton, { className: "h-12 w-full" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Skeleton, { className: "h-12 w-full" })]
+			}),
+			loaded && (waiting.length ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("ul", {
+				className: "list-none divide-y border-y p-0",
+				children: waiting.map(renderRequest)
+			}) : !loadError && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+				className: "text-sm text-muted-foreground",
+				children: "No one is waiting. New people show up here after they sign in with Google."
+			})),
+			declined.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("details", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("summary", { children: ["Declined · ", declined.length] }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("ul", {
+				className: "m-0 mt-2 list-none divide-y p-0",
+				children: declined.map(renderRequest)
+			})] }),
+			loaded && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("details", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("summary", { children: ["Founders · ", founders.length] }), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 				className: "mt-3 space-y-3",
 				children: [
 					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
@@ -28615,34 +28712,6 @@ function GoogleAccessRequests({ employees, projects, onChanged }) {
 					})
 				]
 			})] }),
-			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-				className: "space-y-3",
-				children: [
-					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("h3", {
-						className: "type-label-14-strong",
-						children: [
-							"Access requests · ",
-							requests.filter((account) => account.status === "Pending").length,
-							" ",
-							"pending"
-						]
-					}),
-					requests.map((account) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)(AccessRequest, {
-						account,
-						employees,
-						projects,
-						onChanged: changed,
-						onFounder: () => setConfirm({
-							account,
-							action: "grant"
-						})
-					}, account.id)),
-					!requests.length && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
-						className: "text-sm text-muted-foreground",
-						children: "No pending Google access requests."
-					})
-				]
-			}),
 			accounts.some((account) => account.kind === "employee" && account.status === "Approved" && account.claimed) && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("details", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("summary", { children: "Manage connected employee roles" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
 				className: "mt-3 space-y-2",
 				children: accounts.filter((account) => account.kind === "employee" && account.status === "Approved" && account.claimed).map((account) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
@@ -28665,11 +28734,6 @@ function GoogleAccessRequests({ employees, projects, onChanged }) {
 					})]
 				}, account.id))
 			})] }),
-			error && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
-				role: "alert",
-				className: "text-sm text-destructive",
-				children: error
-			}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Dialog, {
 				open: Boolean(confirm),
 				onOpenChange: (open) => {
@@ -28707,9 +28771,64 @@ function GoogleAccessRequests({ employees, projects, onChanged }) {
 		]
 	});
 }
-function AccessRequest({ account, employees, projects, onChanged, onFounder }) {
-	const [employeeId, setEmployeeId] = (0, import_react.useState)(employees.find((employee) => employee.email?.toLowerCase() === account.email && employee.active !== false)?.id || ""), [projectIds, setProjectIds] = (0, import_react.useState)([]), [role, setRole] = (0, import_react.useState)("Designer"), [busy, setBusy] = (0, import_react.useState)(false), [error, setError] = (0, import_react.useState)("");
+var initials$3 = (name) => name.split(/\s+/).filter(Boolean).slice(0, 2).map((part) => part[0].toUpperCase()).join("");
+function AccessRequest({ account, employees, projects, open, onToggle, onChanged, onFounder }) {
+	const waiting = account.status === "Pending";
+	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("li", {
+		className: "py-3",
+		children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+			className: "flex items-center gap-3",
+			children: [
+				/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Avatar$1, {
+					"aria-hidden": "true",
+					children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(AvatarFallback, { children: initials$3(account.name) })
+				}),
+				/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+					className: "min-w-0 flex-1",
+					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+						className: "truncate text-sm font-medium",
+						children: account.name
+					}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+						className: "text-xs break-words text-muted-foreground",
+						children: [account.email, waiting && askedLabel(account.requestedAt)].filter(Boolean).join(" · ")
+					})]
+				}),
+				/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
+					variant: "outline",
+					size: "sm",
+					"aria-expanded": open,
+					"aria-label": `${open ? "Close" : "Review"} ${account.name}`,
+					onClick: onToggle,
+					children: open ? "Close" : "Review"
+				})
+			]
+		}), open && /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ReviewForm, {
+			account,
+			employees,
+			projects,
+			onChanged,
+			onDone: onToggle,
+			onFounder: waiting ? onFounder : null
+		})]
+	});
+}
+function ReviewForm({ account, employees, projects, onChanged, onDone, onFounder }) {
+	const [chosenId, setChosenId] = (0, import_react.useState)(""), [chosenRole, setChosenRole] = (0, import_react.useState)(""), [projectIds, setProjectIds] = (0, import_react.useState)([]), [busy, setBusy] = (0, import_react.useState)(false), [error, setError] = (0, import_react.useState)("");
+	const match = matchingProfile(account, employees);
+	const profile = match || employees.find((employee) => employee.id === chosenId);
+	const role = chosenRole || profile?.designation || "";
+	const roles = [...new Set([profile?.designation, ...employeeRoles].filter(Boolean))];
+	const linkable = employees.filter((employee) => employee.active !== false && !employee.googleLinked);
+	const activeProjects = projects.filter((project) => !["Completed", "Abandoned"].includes(project.status));
+	const already = activeProjects.filter((project) => profile?.projectIds?.includes(project.id));
+	const choices = activeProjects.filter((project) => !already.includes(project));
+	const added = choices.filter((project) => projectIds.includes(project.id));
+	const total = already.length + added.length;
 	const decide = async (status) => {
+		if (status === "Approved" && !role) {
+			setError("Choose a role first.");
+			return;
+		}
 		setBusy(true);
 		setError("");
 		try {
@@ -28717,100 +28836,133 @@ function AccessRequest({ account, employees, projects, onChanged, onFounder }) {
 				method: "POST",
 				body: {
 					status,
-					employeeId,
-					projectIds,
+					employeeId: profile?.id || "",
+					projectIds: added.map((project) => project.id),
 					role,
 					designation: role
 				}
 			});
-			await onChanged();
+			toast(status === "Approved" ? `${account.name} can now sign in.` : `${account.name} was declined. You can still approve them under Declined.`);
+			onDone();
 		} catch (problem) {
 			setError(problem.message);
-		} finally {
-			setBusy(false);
 		}
+		await onChanged();
+		setBusy(false);
 	};
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-		className: "space-y-3 card-box",
+		className: "mt-3 space-y-4 sm:pl-11",
 		children: [
-			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
-				className: "text-sm font-medium",
+			match ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
+				className: "text-sm",
 				children: [
-					account.name,
-					" · ",
-					account.email
+					"Matches ",
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("strong", {
+						className: "font-medium",
+						children: match.name
+					}),
+					match.designation ? `, ${match.designation}` : "",
+					", already on your team."
 				]
-			}),
-			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
-				className: "text-xs text-muted-foreground",
-				children: account.status
-			}),
-			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("label", {
-				className: "grid gap-1 text-xs",
-				children: ["Employee profile", /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("select", {
-					value: employeeId,
-					onChange: (event) => setEmployeeId(event.target.value),
+			}) : linkable.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("label", {
+				className: "grid max-w-sm gap-1 text-xs",
+				children: ["Who is this?", /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(NativeSelect, {
+					value: chosenId,
+					onChange: (event) => setChosenId(event.target.value),
 					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
 						value: "",
-						children: "Create a new profile"
-					}), employees.filter((employee) => employee.active !== false && !employee.googleLinked).map((employee) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("option", {
+						children: "Someone new to the team"
+					}), linkable.map((employee) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
 						value: employee.id,
-						children: [
-							employee.name,
-							" · ",
-							employee.id
-						]
+						children: [employee.name, employee.designation].filter(Boolean).join(" · ")
 					}, employee.id))]
 				})]
 			}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("label", {
-				className: "grid gap-1 text-xs",
-				children: ["Role / designation", /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Input, {
+				className: "grid max-w-sm gap-1 text-xs",
+				children: ["Role", /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(NativeSelect, {
 					value: role,
-					maxLength: 120,
-					onChange: (event) => setRole(event.target.value)
+					"aria-invalid": Boolean(error) && !role,
+					onChange: (event) => {
+						setChosenRole(event.target.value);
+						setError("");
+					},
+					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+						value: "",
+						disabled: true,
+						children: "Choose a role…"
+					}), roles.map((name) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", { children: name }, name))]
 				})]
 			}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("fieldset", {
-				className: "space-y-1",
-				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("legend", {
-					className: "text-xs font-medium",
-					children: "Assigned projects"
-				}), projects.filter((project) => !["Completed", "Abandoned"].includes(project.status)).map((project) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("label", {
-					className: "flex items-center gap-2 text-sm",
-					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
-						type: "checkbox",
-						checked: projectIds.includes(project.id),
-						onChange: (event) => setProjectIds(event.target.checked ? [...projectIds, project.id] : projectIds.filter((id) => id !== project.id))
-					}), project.name]
-				}, project.id))]
-			}),
-			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-				className: "flex flex-wrap gap-2",
+				className: "space-y-2",
 				children: [
-					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
-						disabled: busy || !role.trim(),
-						onClick: () => decide("Approved"),
-						children: "Approve employee"
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("legend", {
+						className: "text-xs",
+						children: "Projects they can see"
 					}),
-					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
-						disabled: busy,
-						variant: "outline",
-						onClick: onFounder,
-						children: "Assign founder role"
+					already.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
+						className: "text-xs text-muted-foreground",
+						children: ["Already on ", already.map((project) => project.name).join(", ")]
 					}),
-					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
-						disabled: busy || account.status === "Rejected",
-						variant: "outline",
-						onClick: () => decide("Rejected"),
-						children: "Reject"
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+						className: "flex flex-wrap gap-2",
+						children: choices.map((project) => {
+							const selected = projectIds.includes(project.id);
+							return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Button, {
+								variant: "outline",
+								size: "sm",
+								"aria-pressed": selected,
+								className: `max-w-full ${selected ? "border-foreground" : ""}`,
+								onClick: () => setProjectIds(selected ? projectIds.filter((id) => id !== project.id) : [...projectIds, project.id]),
+								children: [selected && /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Check, { "aria-hidden": "true" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+									className: "truncate",
+									children: project.name
+								})]
+							}, project.id);
+						})
+					}),
+					!total && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+						className: "text-xs text-muted-foreground",
+						children: "With no project chosen, they can sign in but won’t see any work."
 					})
 				]
 			}),
-			error && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
-				role: "alert",
-				className: "text-sm text-destructive",
-				children: error
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(FieldError, { children: error }),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+				className: "flex flex-wrap items-center gap-2",
+				children: [
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
+						disabled: busy,
+						onClick: () => decide("Approved"),
+						children: total ? `Give access to ${total} project${total === 1 ? "" : "s"}` : "Approve without projects"
+					}),
+					account.status !== "Rejected" && /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
+						disabled: busy,
+						variant: "outline",
+						onClick: () => decide("Rejected"),
+						children: "Decline"
+					}),
+					onFounder && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Root2$1, { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Trigger$1, {
+						asChild: true,
+						children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
+							disabled: busy,
+							variant: "ghost",
+							size: "icon",
+							"aria-label": `More options for ${account.name}`,
+							children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Ellipsis, {})
+						})
+					}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Portal2, { children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Content2, {
+						align: "end",
+						sideOffset: 4,
+						className: "z-50 min-w-48 rounded-lg border bg-card p-1 shadow-md",
+						children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Item2, {
+							className: "flex h-9 cursor-pointer items-center rounded-md px-2 text-sm outline-none data-[highlighted]:bg-muted max-sm:h-11",
+							onSelect: onFounder,
+							children: "Make founder…"
+						})
+					}) })] })
+				]
 			})
 		]
 	});
@@ -28855,15 +29007,6 @@ function TabsContent({ className, ...props }) {
 	});
 }
 // frontend/src/features/people/EmployeeManager.jsx
-var roles = [
-	"Designer",
-	"Site supervisor",
-	"Project admin",
-	"Site team",
-	"Contractor",
-	"Trade worker",
-	"Other"
-];
 function EditEmployeeDialog({ employee, onOpenChange, onUpdated }) {
 	const [form, setForm] = (0, import_react.useState)({
 		name: "",
@@ -29129,7 +29272,7 @@ function EmployeeDialog({ open, onOpenChange, projects, employees = [], defaultP
 											className: "grid gap-1 text-xs",
 											children: ["Project role", /* @__PURE__ */ (0, import_jsx_runtime.jsx)(NativeSelect, {
 												name: "role",
-												children: roles.map((role) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", { children: role }, role))
+												children: employeeRoles.map((role) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", { children: role }, role))
 											})]
 										}),
 										/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(DialogFooter, { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
@@ -29175,7 +29318,7 @@ function EmployeeDialog({ open, onOpenChange, projects, employees = [], defaultP
 											className: "grid gap-1 text-xs",
 											children: ["Project role", /* @__PURE__ */ (0, import_jsx_runtime.jsx)(NativeSelect, {
 												name: "role",
-												children: roles.map((role) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", { children: role }, role))
+												children: employeeRoles.map((role) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", { children: role }, role))
 											})]
 										}),
 										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {

@@ -1,5 +1,5 @@
 import { GoogleAccessRequests } from '../auth/GoogleAccessRequests';
-import { matchesRole } from '@/features/people/lib/roles';
+import { employeeRoles, matchesRole } from '@/features/people/lib/roles';
 import { useEffect, useState } from 'react';
 import { Check, Copy, Pencil, UserPlus, Users, UserX, Loader2 } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
@@ -18,15 +18,6 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { disableEmployee, enableEmployee, updateEmployee, request } from '@/lib/api';
 import { SegmentedControl } from '@/components/ui/segmented-control';
 import { Empty } from '@/components/ui/empty';
-const roles = [
-  'Designer',
-  'Site supervisor',
-  'Project admin',
-  'Site team',
-  'Contractor',
-  'Trade worker',
-  'Other',
-];
 
 export function EditEmployeeDialog({ employee, onOpenChange, onUpdated }) {
   const [form, setForm] = useState({ name: '', designation: '', email: '', phone: '' }),
@@ -274,7 +265,7 @@ export function EmployeeDialog({
                   <label className="grid gap-1 text-xs">
                     Project role
                     <NativeSelect name="role">
-                      {roles.map((role) => (
+                      {employeeRoles.map((role) => (
                         <option key={role}>{role}</option>
                       ))}
                     </NativeSelect>
@@ -313,7 +304,7 @@ export function EmployeeDialog({
                   <label className="grid gap-1 text-xs">
                     Project role
                     <NativeSelect name="role">
-                      {roles.map((role) => (
+                      {employeeRoles.map((role) => (
                         <option key={role}>{role}</option>
                       ))}
                     </NativeSelect>
